@@ -25799,5 +25799,59 @@
     },
     "draft": false,
     "publishAt": "2027-09-15T19:30:00+08:00"
+  },
+  {
+    "id": "hot-things-winter-heater-circle",
+    "style": "cute",
+    "ageBands": [
+      "2-4"
+    ],
+    "setting": "home",
+    "title": {
+      "zh": "圈圈檢查員",
+      "en": "The Circle Checker"
+    },
+    "paragraphs": {
+      "zh": [
+        "呼呼呼，外面好冷喔。今天是第一個冷冷的晚上。爸爸搬出一台小暖氣。按一下，嗡嗡嗡。屋子慢慢變暖了。{name}抱著兔兔說：「好暖喔！」",
+        "兔兔的耳朵冰冰的。{name}想把兔兔放到暖氣旁邊。「兔兔，去烤一烤！」媽媽說：「等一等喔。」「暖氣燙燙的。」「兔兔不能貼著它。」",
+        "媽媽拿出黃色膠帶。撕、撕、撕！地上多了一個大圓圈。媽媽說：「圈圈裡，不放玩具。」「不放襪子，不放毯子。」「也不放小手手。」{name}點點頭：「圈圈是暖氣的家！」",
+        "那兔兔怎麼辦呢？{name}拿來小毯子。鑽進去，抱緊緊。兔兔窩在毯子裡。哇，兔兔暖起來了！兩隻長耳朵探出來。好像在說：「好舒服！」",
+        "廚房傳來嗶嗶嗶。水壺在叫！電鍋也噗噗冒煙。{name}停下來，往後退一步。「媽媽！熱熱的！」媽媽馬上走過來。「謝謝你叫我。」「水壺和爐子，大人來摸。」「電鍋的煙也是喔。」",
+        "晚餐有熱熱的玉米湯。湯在冒白煙。{name}看著碗，乖乖等。爸爸用湯匙試一試。「好，涼一點了。」「我們一起吹吹。」呼——呼——爸爸吹太用力。噗噗噗！大家都笑了。",
+        "睡前，{name}當起圈圈檢查員。「玩具，在外面！」「毯子，在外面！」咦？一隻臭襪子在圈圈邊。是爸爸的！「爸爸，襪子出去！」爸爸趕快撿起來。「是，檢查員！」",
+        "從那天起，每個冷冷的晚上，{name}都來檢查圈圈。暖氣嗡嗡唱。兔兔在毯子裡暖暖的。{name}也暖暖的。「晚安，暖氣。」「晚安，兔兔。」"
+      ],
+      "en": [
+        "Whoo, whoo! The wind is cold tonight. It is the first chilly night. Dad brings out a small heater. Click! Hmmm, hmmm. The room gets warm. {name} hugs Bunny. \"So cozy!\"",
+        "Bunny's ears feel cold. {name} wants to put Bunny by the heater. \"Warm up, Bunny!\" Mom says, \"Wait a moment. The heater gets very hot. Bunny can't touch it.\"",
+        "Mom gets yellow tape. Rip, rip, rip! A big circle sits on the floor. \"Nothing goes in the circle,\" says Mom. \"No toys. No socks. No blankets. And no little hands.\" {name} nods. \"It's the heater's house!\"",
+        "So how can Bunny get warm? {name} grabs a little blanket. In they go. Squeeze, squeeze! Soon Bunny is toasty. Two long ears poke out. They seem to say, \"Ahh, nice!\"",
+        "Beep, beep, beep! The kettle sings in the kitchen. The rice cooker puffs steam. {name} stops and steps back. \"Mom! Hot, hot!\" Mom comes right away. \"Thank you for calling me. The kettle and stove are for grown-ups. The steam is too.\"",
+        "Dinner is hot corn soup. White steam curls up. {name} waits and watches. Dad tests a spoonful. \"Okay, it's cooler now. Let's blow together.\" Whoo, whoo! Dad blows too hard. Pbbbt! Everyone giggles.",
+        "At bedtime, {name} is the circle checker. \"Toys, outside! Blanket, outside!\" Uh-oh. A stinky sock sits by the circle. It's Dad's! \"Dad, sock out!\" Dad grabs it fast. \"Yes, Checker!\"",
+        "From then on, every cold night, {name} checks the circle. The heater hums softly. Bunny is warm in the blanket. {name} is warm too. \"Goodnight, heater. Goodnight, Bunny.\""
+      ]
+    },
+    "theme": "hot-things",
+    "guide": {
+      "zh": {
+        "questions": [
+          "水壺嗶嗶叫、電鍋冒煙的時候，{name}做了什麼？",
+          "熱熱的湯來了，要等誰說「涼了」，再一起吹一吹？",
+          "家裡還有哪些燙燙的東西，是大人來摸的？"
+        ],
+        "tip": "今晚吃熱食時，一起練習一句話：「等大人說涼了，我們一起吹吹。」也可以讓孩子當「圈圈檢查員」，每天睡前檢查暖氣或爐子旁邊有沒有東西。"
+      },
+      "en": {
+        "questions": [
+          "What did {name} do when the kettle beeped and the rice cooker puffed steam?",
+          "When the hot soup came, who said it was cool enough, and what did everyone do together?",
+          "What hot things in our home are only for grown-ups to touch?"
+        ],
+        "tip": "At a warm meal tonight, practice this phrase together: \"We wait until a grown-up says it's cool, then we blow together.\" You can also make your child the \"circle checker\" who looks around the heater or stove each night."
+      }
+    },
+    "draft": true
   }
 ]
