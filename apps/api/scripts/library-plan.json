@@ -3519,5 +3519,334 @@
     "style": "adventure",
     "setting": "mountain",
     "premise": "In October the strong autumn wind blows along the coast near Hsinchu, where rice noodles and persimmons are dried in the sun. {name} visits a family farm with Mom and helps turn the persimmons on big bamboo trays in the wind. The farmer explains how the wind dries them sweet. {name} watches a long row of orange persimmons sparkle, then tastes a soft dried one."
+  },
+  {
+    "id": "hot-things-winter-heater-circle",
+    "theme": "hot-things",
+    "ageBands": ["2-4"],
+    "style": "cute",
+    "setting": "home",
+    "premise": "On the first cold night the family brings out a small electric heater. {name} wants to warm a stuffed bunny right against it. Mom tapes a big circle on the floor around the heater: nothing goes inside the circle, no toys, socks or blankets, and no little hands. {name} warms the bunny by hugging it under a blanket instead, and becomes the circle checker every night."
+  },
+  {
+    "id": "sockets-christmas-lights-plug",
+    "theme": "sockets",
+    "ageBands": ["4-6"],
+    "style": "cute",
+    "setting": "home",
+    "premise": "While decorating a small Christmas tree, {name} wants to plug in the twinkly lights all alone. The plug is behind the sofa. Dad explains that only grown-ups plug in and unplug, holding the plug and never pulling the cord, and that the lights go off before bedtime. {name} becomes the switch reminder who says \"Lights off!\" every night before sleep."
+  },
+  {
+    "id": "medicine-not-a-doctor-kit-toy",
+    "theme": "medicine",
+    "ageBands": ["2-4"],
+    "style": "cute",
+    "setting": "home",
+    "premise": "{name} plays doctor with a toy kit and spots Mom's real eye drops and cream on the table. {name} wants to use them on Teddy. Mom gently puts them up high and explains that real medicine is not a toy and is only for the person the doctor gave it to, and only a grown-up gives it. They fill an empty toy bottle with water instead, and Teddy gets pretend drops."
+  },
+  {
+    "id": "crossing-road-dark-evening-reflectors",
+    "theme": "crossing-road",
+    "ageBands": ["4-6"],
+    "style": "adventure",
+    "setting": "city",
+    "premise": "In winter it is already dark when {name} walks home from kindergarten with Dad. In a dark coat {name} is hard for drivers to see. At home they stick shiny reflector stars on the backpack and coat. On the way home {name} holds Dad's hand, waits for the green walking man at the crossing, and still looks left and right before stepping out."
+  },
+  {
+    "id": "getting-lost-christmas-light-festival",
+    "theme": "getting-lost",
+    "ageBands": ["6-8"],
+    "style": "adventure",
+    "setting": "city",
+    "premise": "The family visits a crowded Christmas light festival in the city. Before going in, they choose a meeting spot, the giant glowing reindeer, and {name} practices Mom's phone number. In the crowd {name} lets go of Mom's hand and cannot see her. {name} stops and stays put, then asks a staff member with a name badge for help. The staff call Mom, and they meet again by the reindeer."
+  },
+  {
+    "id": "strangers-mall-claw-machine-coins",
+    "theme": "strangers",
+    "ageBands": ["6-8"],
+    "style": "adventure",
+    "setting": "city",
+    "premise": "At a shopping mall, {name} watches the claw machines while Dad waits in a line a few steps away. A man {name} does not know offers free coins and says there is a better machine around the corner. {name} says, \"No thank you, I have to ask my dad,\" and walks straight back to Dad. Dad hugs {name} and they talk about the rule: never go anywhere with someone without asking your grown-up first."
+  },
+  {
+    "id": "windows-balcony-foggy-window-drawing",
+    "theme": "windows-balcony",
+    "ageBands": ["2-4"],
+    "style": "cute",
+    "setting": "home",
+    "premise": "On a cold morning the windows are foggy. {name} wants to climb onto the bed by the high window to draw on the glass. Mom explains that we never climb up to windows or lean on window screens. Instead she wipes the low glass of the balcony door, which stays closed, and they draw a smiling sun on it together while standing on the floor."
+  },
+  {
+    "id": "online-safety-fake-teacher-message",
+    "theme": "online-safety",
+    "ageBands": ["8-10"],
+    "style": "inspiring",
+    "setting": "home",
+    "premise": "During winter break, {name} gets a message in a game app from someone who says they are {name}'s teacher. It says {name} won a prize and asks for the home address and a photo. Something feels wrong. {name} does not answer and shows Dad. They check with the school's real contact, learn the teacher never sent it, then screenshot, block and report the account."
+  },
+  {
+    "id": "earthquake-bedtime-shake",
+    "theme": "earthquake",
+    "ageBands": ["4-6"],
+    "style": "bedtime",
+    "setting": "home",
+    "premise": "One night after lights out, the bed starts to shake. {name} remembers what to do: stay in bed, cover the head with the pillow, and hold on. {name} does not run. When the shaking stops, Mom comes with a flashlight and slippers, because there might be broken things on the floor. They check the house together, and {name} falls asleep in Mom's arms feeling brave."
+  },
+  {
+    "id": "potty-winter-layers-early-try",
+    "theme": "potty",
+    "ageBands": ["2-4"],
+    "style": "cute",
+    "setting": "home",
+    "premise": "In cold weather {name} wears many layers: pants, tights and a long sweater. One day the potty feeling comes, but taking off all the layers takes too long. Mom and {name} play a game: when the body gives a little knock, go early. They practice pulling layers down quickly, and the next time {name} makes it in time and does a happy dance."
+  },
+  {
+    "id": "potty-night-light-path",
+    "theme": "potty",
+    "ageBands": ["2-4"],
+    "style": "bedtime",
+    "setting": "home",
+    "premise": "{name} wakes up in the night needing the potty. It is a long winter night, and the hallway is dark. Dad sets up little night lights like stepping stones from the bed to the bathroom. {name} learns to follow the light path, and if it feels too hard, to call Dad. The next night {name} follows the glowing path, then snuggles back into the warm bed."
+  },
+  {
+    "id": "handwashing-sneeze-elbow-tissue",
+    "theme": "handwashing",
+    "ageBands": ["4-6"],
+    "style": "cute",
+    "setting": "home",
+    "premise": "In cold season everyone in the family sneezes. {name} learns the sneeze plan: sneeze into the elbow or a tissue, throw the tissue in the bin, then wash hands with soap. Dad shows why with a little glitter on his hand that spreads to cups and toys. Washing makes the glitter go away. {name} teaches the plan to Grandma."
+  },
+  {
+    "id": "doctor-shots-ear-check-cold",
+    "theme": "doctor-shots",
+    "ageBands": ["2-4"],
+    "style": "cute",
+    "setting": "city",
+    "premise": "{name} has a cold and visits the doctor. {name} is scared of the small ear flashlight and the wooden tongue stick. The doctor lets {name} look into Teddy's ear first and say \"ahh\" with Teddy. Then it is {name}'s turn. It does not hurt at all, and the doctor says {name} will feel better soon with rest and warm water."
+  },
+  {
+    "id": "dentist-xray-superhero-cape",
+    "theme": "dentist",
+    "ageBands": ["6-8"],
+    "style": "inspiring",
+    "setting": "city",
+    "premise": "At the dentist, {name} needs a tooth X-ray for the first time. The heavy apron feels like a superhero cape, and the little plastic tab feels strange in the mouth. The dentist explains that the picture helps see inside the teeth. {name} bites, holds still like a statue for a few seconds, and then sees the tooth picture on the screen."
+  },
+  {
+    "id": "tidying-toys-year-end-giving-box",
+    "theme": "tidying-toys",
+    "ageBands": ["4-6"],
+    "style": "cute",
+    "setting": "home",
+    "premise": "At the end of the year the family does a big house cleaning. {name} sorts toys into three boxes: keep, fix, and give. In the give box go toys {name} has outgrown. They wipe each one clean and give the box to a younger neighbor, whose big smile makes {name} feel proud. The toy shelf is neat and has room to breathe."
+  },
+  {
+    "id": "trying-food-turnip-cake-crispy-edge",
+    "theme": "trying-food",
+    "ageBands": ["2-4"],
+    "style": "cute",
+    "setting": "home",
+    "premise": "Grandma makes turnip cake for the cold season. {name} does not want to try the white, soft square. {name} helps wash the turnips, smells the steam, and watches Grandma fry a slice until the edge is golden and crispy. {name} tries a tiny crispy corner first, then a bigger bite, and asks for one more."
+  },
+  {
+    "id": "screen-time-rainy-weekend-board-game",
+    "theme": "screen-time",
+    "ageBands": ["6-8"],
+    "style": "inspiring",
+    "setting": "home",
+    "premise": "It is a cold, rainy weekend and {name} wants to play on the tablet all day. The family agrees on one screen time after lunch. In the morning they draw their own board game on a big paper: a trip around Taiwan with dice, cards and silly challenges. By the afternoon {name} is having so much fun that the tablet waits on the shelf."
+  },
+  {
+    "id": "manners-elevator-good-morning",
+    "theme": "manners",
+    "ageBands": ["2-4"],
+    "style": "cute",
+    "setting": "city",
+    "premise": "Every morning {name} rides the elevator in the apartment building with Mom. {name} is shy with the neighbors. Mom and {name} practice elevator manners: let people come out first, hold the door button for others, and say \"Good morning.\" One day {name} holds the door for the old man from upstairs and says good morning all alone."
+  },
+  {
+    "id": "manners-year-end-restaurant-dinner",
+    "theme": "manners",
+    "ageBands": ["4-6"],
+    "style": "cute",
+    "setting": "city",
+    "premise": "The whole family goes to a restaurant for a year-end dinner. The food takes a long time. {name} wants to run around. Instead {name} uses a quiet voice, plays a finger game with Uncle, says please and thank you to the server, and waits for Grandpa to take the first bite. Grandpa winks and gives {name} the first shrimp."
+  },
+  {
+    "id": "new-sibling-handmade-gift-for-baby",
+    "theme": "new-sibling",
+    "ageBands": ["4-6"],
+    "style": "cute",
+    "setting": "home",
+    "premise": "It is the baby's first Christmas, and {name} worries that all the presents will go to the baby. {name} decides to make a gift for the baby instead: a soft picture book with cloth pages. Mom and Dad plan a special afternoon for just {name}, and when the baby grabs the cloth book and laughs, {name} feels like a real big sibling."
+  },
+  {
+    "id": "fear-of-dark-five-oclock-sunset",
+    "theme": "fear-of-dark",
+    "ageBands": ["2-4"],
+    "style": "cute",
+    "setting": "city",
+    "premise": "In winter the sky gets dark at five o'clock. Walking home with Dad, {name} feels scared of the dark sky. Dad turns it into a game: find the night friends. The street lamps wake up, the bakery sign glows, a bus has bright eyes, and the moon peeks out. By the time they reach home, {name} has counted ten night friends."
+  },
+  {
+    "id": "honesty-board-game-extra-step",
+    "theme": "honesty",
+    "ageBands": ["6-8"],
+    "style": "inspiring",
+    "setting": "home",
+    "premise": "{name} plays a board game with Grandpa. When Grandpa goes to get tea, {name} secretly moves the piece two extra steps and wins. The win does not feel good. That night {name} tells Grandpa the truth. Grandpa says telling the truth was braver than winning, and they play again for real."
+  },
+  {
+    "id": "anger-tangled-sweater-stop-breathe",
+    "theme": "anger",
+    "ageBands": ["2-4"],
+    "style": "cute",
+    "setting": "home",
+    "premise": "On a cold morning {name} tries to put on a sweater alone, but the head gets stuck and the arms go in the wrong holes. {name} gets angry and throws the sweater on the floor. Mom shows the stop, breathe, ask plan: stop, take three slow breaths like blowing on hot soup, then ask for help. They find the tag at the back, and the sweater goes on."
+  },
+  {
+    "id": "empathy-cold-hands-spare-gloves",
+    "theme": "empathy",
+    "ageBands": ["4-6"],
+    "style": "cute",
+    "setting": "school",
+    "premise": "On a cold morning at kindergarten, {name} notices a classmate's hands are red and cold, and the classmate is not playing. {name} remembers the spare gloves in the backpack and offers them. They rub their hands together to make heat and blow warm air into them. The classmate smiles and joins the game."
+  },
+  {
+    "id": "caring-for-nature-black-faced-spoonbills",
+    "theme": "caring-for-nature",
+    "ageBands": ["6-8"],
+    "style": "adventure",
+    "setting": "sea",
+    "premise": "In winter {name} and Grandpa visit wetlands near Tainan, where black-faced spoonbills come from far away. They use a telescope from the bird hide, keep quiet voices and stay far away so the birds can rest and eat. A guide explains that the birds need clean wetlands. {name} draws a spoonbill and promises to help keep the wetlands clean."
+  },
+  {
+    "id": "caring-for-nature-cloth-gift-wrap",
+    "theme": "caring-for-nature",
+    "ageBands": ["4-6"],
+    "style": "cute",
+    "setting": "home",
+    "premise": "Before Christmas, {name} sees a big pile of used wrapping paper in the trash. Mom shows how to wrap gifts in cloth handkerchiefs and old newspaper decorated with drawings. {name} folds and ties the cloth like a bunny's ears. On gift day, the trash bin stays almost empty, and the cloth can be used again next year."
+  },
+  {
+    "id": "courage-christmas-play-one-line",
+    "theme": "courage",
+    "ageBands": ["4-6"],
+    "style": "inspiring",
+    "setting": "school",
+    "premise": "In the class Christmas play, {name} has one line to say on stage. {name} is nervous and practices in front of the mirror, the cat and Grandma. On the day, {name}'s legs feel wobbly. {name} looks at Mom in the audience, takes a deep breath, and says the line loud and clear."
+  },
+  {
+    "id": "courage-first-salon-haircut",
+    "theme": "courage",
+    "ageBands": ["2-4"],
+    "style": "cute",
+    "setting": "city",
+    "premise": "{name} goes to a hair salon for the first time. The clippers buzz like a bee, and {name} is scared. The hairdresser lets {name} touch the clippers when they are off and hear them buzz on a hand first. {name} holds a mirror, watches carefully, and sits still. Afterward {name} looks in the mirror and smiles at the new haircut."
+  },
+  {
+    "id": "teamwork-year-end-class-mural",
+    "theme": "teamwork",
+    "ageBands": ["6-8"],
+    "style": "inspiring",
+    "setting": "school",
+    "premise": "At the end of the year the class paints a big mural for the hallway. Everyone wants different colors and pictures, and the work gets messy. {name} suggests a plan: each group paints one season, and the edges connect with one long river. Working together, they finish a mural that shows the whole year."
+  },
+  {
+    "id": "responsibility-night-before-school-bag",
+    "theme": "responsibility",
+    "ageBands": ["6-8"],
+    "style": "inspiring",
+    "setting": "home",
+    "premise": "{name} forgets the PE clothes and has to sit out of the game. That night {name} makes a checklist and packs the school bag the night before, checking the timetable for the next day. Mom does not do it for {name}. After a week, {name} has not forgotten anything, and feels proud to be in charge."
+  },
+  {
+    "id": "keeping-promises-saturday-market-helper",
+    "theme": "keeping-promises",
+    "ageBands": ["6-8"],
+    "style": "inspiring",
+    "setting": "city",
+    "premise": "{name} promised to help Grandpa at his vegetable stall at the Saturday morning market. Then a friend invites {name} to a party at the same time. {name} keeps the promise, tells the friend honestly, and asks to come to the party later. At the market {name} helps weigh vegetables, and later still has fun at the party."
+  },
+  {
+    "id": "respecting-differences-sign-language-song",
+    "theme": "respecting-differences",
+    "ageBands": ["6-8"],
+    "style": "inspiring",
+    "setting": "school",
+    "premise": "A classmate in {name}'s class is Deaf and talks with sign language. For the class Christmas show, the classmate's mom teaches everyone to sign a song. {name} finds it hard at first, but learns to sign \"friend\" and \"thank you.\" On stage the whole class sings and signs together, and the audience waves their hands to clap."
+  },
+  {
+    "id": "respecting-differences-grandpas-taiwanese",
+    "theme": "respecting-differences",
+    "ageBands": ["4-6"],
+    "style": "cute",
+    "setting": "home",
+    "premise": "Grandpa speaks Taiwanese, and {name} only speaks Mandarin. Sometimes they do not understand each other. Grandpa teaches {name} words while they cook: rice, eat, thank you, delicious. {name} teaches Grandpa a Mandarin song. At dinner {name} says a whole sentence in Taiwanese, and Grandpa laughs with joy."
+  },
+  {
+    "id": "forgiveness-friend-forgot-birthday",
+    "theme": "forgiveness",
+    "ageBands": ["6-8"],
+    "style": "inspiring",
+    "setting": "school",
+    "premise": "{name}'s best friend forgets {name}'s birthday and plays with someone else all day. {name} feels hurt and stays quiet. The next day the friend remembers, says sorry and gives a homemade card. {name} decides to forgive, tells the friend how it felt, and they share a birthday cupcake at lunch."
+  },
+  {
+    "id": "perseverance-knitting-scarf-for-grandma",
+    "theme": "perseverance",
+    "ageBands": ["8-10"],
+    "style": "inspiring",
+    "setting": "home",
+    "premise": "{name} wants to knit a scarf for Grandma before the cold weather. The stitches drop, the yarn tangles, and the scarf gets holes. {name} wants to give up. Mom shows how to fix one stitch at a time and knit a little every day. After many weeks, the scarf is a bit crooked, but Grandma wears it every morning."
+  },
+  {
+    "id": "winter-maple-leaves-mountain-trip",
+    "ageBands": ["6-8"],
+    "style": "adventure",
+    "setting": "mountain",
+    "premise": "In December, {name}'s family drives up into the mountains to see the maple trees turn red. On a cool forest path, {name} collects leaves of red, orange and yellow, listens to a woodpecker, and sees mist rising between the trees. At a lookout, the whole valley glows red, and {name} presses one perfect leaf inside a notebook."
+  },
+  {
+    "id": "winter-geminid-meteor-night",
+    "ageBands": ["8-10"],
+    "style": "bedtime",
+    "setting": "night_sky",
+    "premise": "In mid-December {name} and Dad go to a dark field outside the city to watch the Geminid meteor shower. Wrapped in blankets with warm tea, they lie on a mat and wait. Dad explains that meteors are tiny bits of space dust burning in the sky. {name} counts twelve shooting stars before falling asleep in the car on the way home."
+  },
+  {
+    "id": "winter-orange-orchard-picking",
+    "ageBands": ["4-6"],
+    "style": "adventure",
+    "setting": "mountain",
+    "premise": "In winter, Grandpa's orange orchard on the hillside is full of bright orange fruit. {name} learns to cut the stem with small scissors and lay the oranges gently in the basket. They peel one under the trees and the juice drips down {name}'s chin. They carry a basket home to share with the neighbors."
+  },
+  {
+    "id": "winter-strawberry-farm-dahu",
+    "ageBands": ["4-6"],
+    "style": "cute",
+    "setting": "mountain",
+    "premise": "When the weather turns cold, strawberry season begins in the hills of Dahu. {name} and Mom visit a strawberry farm, walk between rows of green leaves, and pick only the red ones, holding the stem gently. {name} learns that white strawberries need more time. At home, they make strawberry milk together."
+  },
+  {
+    "id": "christmas-cardboard-sleigh-ride",
+    "ageBands": ["2-4"],
+    "style": "cute",
+    "setting": "home",
+    "premise": "On a rainy Christmas weekend, {name} and Dad turn a big cardboard box into a sleigh. They draw reindeer, add a bell, and fill it with stuffed animals. Dad pulls the sleigh slowly around the living room while {name} delivers paper presents to every family member, saying \"Merry Christmas!\" at every stop."
+  },
+  {
+    "id": "christmas-carols-for-building-neighbors",
+    "ageBands": ["6-8"],
+    "style": "inspiring",
+    "setting": "city",
+    "premise": "On Christmas Eve, {name} and the other kids in the apartment building practice two songs and visit their neighbors floor by floor, together with their parents. They sing at the door of an old lady who lives alone and give her a handmade card. She invites everyone in for warm tea and tells stories of Christmases long ago."
+  },
+  {
+    "id": "newyear-eve-time-capsule-letter",
+    "ageBands": ["8-10"],
+    "style": "bedtime",
+    "setting": "home",
+    "premise": "On the last nights of the year, {name} writes a letter to the future self who will open it next December. {name} writes about best friends, favorite songs, a hard thing that got easier, and a wish. With Mom, {name} puts the letter, a photo and a ticket stub in a tin box and hides it on the top shelf, to open next year."
   }
 ]
