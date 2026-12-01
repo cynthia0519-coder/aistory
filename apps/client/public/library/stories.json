@@ -25853,5 +25853,59 @@
       }
     },
     "draft": true
+  },
+  {
+    "id": "sockets-christmas-lights-plug",
+    "style": "cute",
+    "ageBands": [
+      "4-6"
+    ],
+    "setting": "home",
+    "title": {
+      "zh": "{name}是開關提醒員",
+      "en": "{name} the Switch Reminder"
+    },
+    "paragraphs": {
+      "zh": [
+        "星期六下午，家裡來了一棵小聖誕樹。小樹只比{name}高一點點。{name}掛上紅色的小球，又掛上金色的星星。小狗豆豆跑過來，尾巴一甩，彩帶掉到牠頭上。「豆豆也變成聖誕樹了！」{name}笑得咯咯咯。",
+        "最後要掛的，是一串亮晶晶的小燈。爸爸把燈繞在樹上，一圈又一圈。{name}拿起插頭說：「我來插電！」可是插座藏在沙發後面。{name}趴下去偷看，看到一個小小的插座，好像一張有兩個鼻孔的臉。",
+        "「它在對我笑耶！」{name}伸出一根手指頭。爸爸輕輕握住{his}小手。「插座不是玩具喔。手指頭不能放進去，鉛筆和髮夾也不行。插電和拔插頭，是大人的工作。」{name}點點頭，把小手藏到背後。",
+        "這時，{name}想到一件事。「小樹一定口渴了！」{he}端來一杯水，咚咚咚走過來。水灑出一點點，小手濕濕的。爸爸笑了：「這棵樹是塑膠的，不會口渴啦！」爸爸把杯子放得遠遠的，說：「水要離電線遠一點。濕濕的手，先擦乾喔。」",
+        "擦乾小手後，{name}幫爸爸檢查舊燈串。{name}的眼睛好尖。有一條電線破了一個洞，露出亮亮的細線。{name}馬上退後一步，大聲說：「爸爸，這條線破掉了！」爸爸豎起大拇指：「發現得真好！這條我們不用了。」",
+        "爸爸鑽到沙發後面。他握住插頭，不拉電線，穩穩地插進去。「三、二、一！」小燈一下子全亮了。紅的、綠的、黃的，一閃一閃，好像在跳舞。豆豆對著小燈「汪汪」叫，{name}開心地拍拍手。",
+        "慢慢地，天黑了。窗外的路燈一盞一盞亮起來。吃完晚餐，刷好牙，{name}抱著小熊來看樹。爸爸說：「睡覺前，燈要關掉。我們需要一位開關提醒員，誰要當？」「我！我！」{name}把小手舉得高高的。",
+        "{name}站得直直的，大聲喊：「關燈囉！」爸爸握住插頭，輕輕拔下來。小樹安靜地睡著了。豆豆打了一個大哈欠。{name}說：「明天晚上，我還要當提醒員！」爸爸笑著說：「晚安，開關提醒員。」"
+      ],
+      "en": [
+        "On Saturday afternoon, a little Christmas tree came home. It was just a bit taller than {name}. {name} hung red balls and golden stars. Then Bean the puppy ran by. Swish! Tinsel landed on his head. \"Bean is a Christmas tree too!\" {name} giggled.",
+        "Last came a string of twinkly lights. Dad wound them around the tree, round and round. {name} grabbed the plug. \"I'll plug it in!\" But the socket was hiding behind the sofa. {name} peeked down. The socket looked like a tiny face with two nostrils.",
+        "\"It's smiling at me!\" {name} reached out one finger. Dad gently held {his} hand. \"Sockets aren't toys. No fingers inside, and no pencils or hairpins either. Plugging in and unplugging is a grown-up job.\" {name} nodded and tucked both hands away.",
+        "Then {name} had an idea. \"The tree must be thirsty!\" Here came a cup of water. Splish! A little spilled, and {his} hands got wet. Dad laughed. \"This tree is plastic. It never gets thirsty!\" He set the cup far from the cord. \"Water stays away from cords. Let's dry those hands first.\"",
+        "With dry hands, {name} helped Dad check the old lights. {name} had sharp eyes. One cord had a hole, with shiny wires peeking out. {name} stepped back right away. \"Dad, this cord is broken!\" Dad gave a thumbs-up. \"Great spotting! We won't use that one.\"",
+        "Dad crawled behind the sofa. He held the plug, not the cord, and pushed it in. \"Three, two, one!\" The lights blinked on. Red, green, and yellow danced and twinkled. Bean barked, \"Woof! Woof!\" {name} clapped and cheered.",
+        "Slowly, evening came. Outside, the streetlights glowed one by one. After dinner and brushing teeth, {name} came to see the tree with Teddy. Dad said, \"Lights go off before bed. We need a switch reminder. Who wants the job?\" \"Me! Me!\" {name} called.",
+        "{name} stood up tall. \"Lights off!\" Dad held the plug and gently pulled it out. The little tree went to sleep. Bean gave a big yawn. \"I'll be the switch reminder tomorrow too!\" said {name}. Dad smiled. \"Goodnight, Switch Reminder.\""
+      ]
+    },
+    "theme": "sockets",
+    "guide": {
+      "zh": {
+        "questions": [
+          "{name}想把手指頭伸進插座時，爸爸說了什麼？",
+          "如果你看到電線破掉了，你會怎麼做？",
+          "為什麼手濕濕的時候，要先擦乾才能靠近電線？"
+        ],
+        "tip": "今晚睡前，請孩子當家裡的「開關提醒員」，由孩子喊「關燈囉！」，大人握住插頭示範正確拔插頭的方法。"
+      },
+      "en": {
+        "questions": [
+          "What did Dad say when {name} wanted to put a finger in the socket?",
+          "What would you do if you saw a broken cord?",
+          "Why should we dry wet hands before going near a cord?"
+        ],
+        "tip": "Tonight before bed, let your child be the family's \"switch reminder\" who calls \"Lights off!\" while you show how a grown-up unplugs by holding the plug, not the cord."
+      }
+    },
+    "draft": true
   }
 ]
