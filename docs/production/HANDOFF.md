@@ -124,3 +124,12 @@
 - 封面 44/44、算圖 44/44（中英）、上傳頁全部完成（2026-11-25，封面 session）。上傳頁 5 頁（10/16–10/31 共 12 集 268.7MB 超過單頁 256 MiB，拆成兩頁 6 集）：9/1–9/15（11 集）https://claude.ai/artifact/1UPatEuNdoMbVLWQqmZxfQ ；9/16–9/30（11 集）https://claude.ai/artifact/X185zFqzaxRomz1EJka9ad ；10/1–10/15（10 集）https://claude.ai/artifact/29fKMp5LxT4bdBZkFKuEPx ；10/16–10/23（6 集）https://claude.ai/artifact/CAsLdnLStYwzPiV3ixivYX ；10/24–10/31（6 集）https://claude.ai/artifact/AHPEe7eKLtJLMAuvfEHKdw 。檔案數都核對過（集數×8+1），stories.json 的 publishAt 都是播出日 19:30、非草稿。
 - 封面重畫：過馬路（第一版機車停在斑馬線上 → 祖孫在人行道牽手等紅燈、看路、馬路淨空）、烤地瓜（女孩離熱桶太近 → 離好幾步）、修補撕破的書（主角沒穿芥末黃）。睡前那張 prompt 改成 mustard yellow pajamas。
 - 教訓：Canva generate-image 這波後半冷卻變長，約一小時只能生一張；用 send_later 每 60 分鐘自動續畫。容器重啟會殺掉 render-loop，每次醒來先 `ps -eo args | grep -x 'bash docs/production/render-loop.sh wave5'` 確認，沒在跑就 nohup 重啟。上傳頁 12 集會超過 256 MiB，一頁最多 11 集。
+
+## 第六波（2026-12-01 開始）
+
+- 使用者說「繼續」。播出 2027-11-01～12-30 週一三四六日，43 集，`wave6-production.json`（日期手排在 `wave6-plan.py`）：11 月入冬（電暖器圈圈、天黑早貼反光星星、毛衣卡住、冷手借手套）、11/4 台南黑面琵鷺數鳥、11/6 橘子園、12/4 楓紅、12/11 大湖草莓、12/13 雙子座流星雨、12/15 阿里山雲海日出、12/16–12/25 聖誕（話劇台詞、聖誕燈插頭、聖誕派對食物小卡、燈光隧道走失、給寶寶的布書、報佳音、紙箱雪橇）、12/26–12/30 年底（大掃除送玩具、四季壁畫、年終聚餐、時光膠囊信）。
+- 43 則全部 2026-12-01 新寫（故事庫沒做過節目的只剩 sea-lighthouse-keeper-grandma，和第三波燈塔貓太像沒用）。陌生人主題已有 7 則，新寫兩版都被判和舊故事重複，這波不排。重寫並改 id：strangers-mall-claw-machine-coins → 刪、doctor-shots-ear-check-cold → doctor-shots-cold-stethoscope-hello、respecting-differences-sign-language-song → respecting-differences-party-food-choices（手語寫成美國手語、又和助聽器奶奶重複）。43 則都 AI 預審 ok、中英文讀過、安全類做法核對過（電暖器周圍不放東西、只有大人插拔插頭／破電線不碰／睡前關燈、真的藥放高、天黑貼反光＋綠燈也要看、走散了原地不動找工作人員、不爬窗邊、假冒老師不回覆截圖封鎖檢舉、睡覺時地震留在床上枕頭護頭、震後穿拖鞋），已 library:publish 排在播出日 19:30。
+- 主角：bo 25、mumu 18（mumu 已寫進 `apps/api/episode-heroes.json`）。沒有三兄妹原創集。
+- 封面 prompt 在 `wave6-cover-prompts.json`（播出順序；mumu ref MAHZNTKJt9I、bo null）。安全類 8 集（電暖器、聖誕燈插頭、藥、天黑過馬路、燈光隧道走失、霧窗、假老師訊息、睡覺地震）放進 Canva 前看全圖，只畫安全做法。Canva 頁數放圖前跟主控確認。
+- 算圖 `bash docs/production/render-loop.sh wave6`；上傳頁一頁最多 11 集：11/1–11/15、11/16–11/30、12/1–12/15、12/16–12/30（各約 10–11 集）。
+- 教訓：12 月播出的故事別寫「學期最後一天／期末」，台灣上學期 1 月才結束（派對、壁畫兩則已改成聖誕派對、年底）。

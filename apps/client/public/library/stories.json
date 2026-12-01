@@ -25852,7 +25852,8 @@
         "tip": "At a warm meal tonight, practice this phrase together: \"We wait until a grown-up says it's cool, then we blow together.\" You can also make your child the \"circle checker\" who checks that nothing is inside the heater circle each night."
       }
     },
-    "draft": true
+    "draft": false,
+    "publishAt": "2027-11-03T19:30:00+08:00"
   },
   {
     "id": "sockets-christmas-lights-plug",
@@ -25906,7 +25907,8 @@
         "tip": "Tonight before bed, let your child be the family's \"switch reminder\" who calls \"Lights off!\" while you show how a grown-up unplugs by holding the plug, not the cord."
       }
     },
-    "draft": true
+    "draft": false,
+    "publishAt": "2027-12-18T19:30:00+08:00"
   },
   {
     "id": "medicine-not-a-doctor-kit-toy",
@@ -25960,7 +25962,8 @@
         "tip": "Tonight, show your child the high place where medicine is kept, and practice saying together: \"See medicine? Don't taste it. Get a grown-up!\""
       }
     },
-    "draft": true
+    "draft": false,
+    "publishAt": "2027-11-22T19:30:00+08:00"
   },
   {
     "id": "crossing-road-dark-evening-reflectors",
@@ -26014,7 +26017,8 @@
         "tip": "This week, play \"Stop, Look, Listen\" at every curb: stop, hold hands, say \"left, right, left\" together, then listen for engines before crossing."
       }
     },
-    "draft": true
+    "draft": false,
+    "publishAt": "2027-11-07T19:30:00+08:00"
   },
   {
     "id": "windows-balcony-foggy-window-drawing",
@@ -26068,7 +26072,8 @@
         "tip": "This week, say \"Feet on the floor, grown-up beside me\" together whenever you look outside; also move beds, chairs, or boxes away from windows so there is nothing to climb."
       }
     },
-    "draft": true
+    "draft": false,
+    "publishAt": "2027-12-05T19:30:00+08:00"
   },
   {
     "id": "online-safety-fake-teacher-message",
@@ -26088,7 +26093,7 @@
         "{name}的手指懸在螢幕上方，遲遲沒有按下去。奇怪，林老師怎麼會知道遊戲裡的暱稱？而且{name}根本沒參加什麼繪畫比賽啊。第三則訊息又冒出來：「這是驚喜，先別告訴爸爸媽媽。或者我們約在公園，我親手交給你。」{name}心裡像吞了一顆冰塊，涼颼颼的。",
         "{name}沒有回覆，抱著平板走進廚房。爸爸正在跟一鍋黏成一團的湯圓奮戰。「爸爸，我……是不是做錯事了？」{name}小聲地說，把螢幕遞過去。爸爸放下湯杓，仔細讀完，蹲下來看著{name}的眼睛：「你沒有做錯，你做得非常對。先停下來，再來告訴我，這就是最聰明的做法。」",
         "爸爸翻出學校的聯絡簿，找到上面印著的導師信箱，寫信問林老師。不到半小時，回信來了：「我從來不用任何遊戲傳訊息，也沒有舉辦繪畫比賽。謝謝你們來問我！」{name}倒抽一口氣。原來那個人只是借用了老師的名字，就像披上一件假外套，裝得煞有其事。",
-        "「接下來，我們當一次網路小偵探。」爸爸說。{name}先把每一則訊息截圖存起來，當作證據；接著按下「封鎖」，再點「檢舉」，選擇「冒充他人」。按鈕一按下，那個帳號就從好友列表消失得無影無蹤。{name}長長地鬆了一口氣，覺得自己親手關上了一扇吱吱作響的門。",
+        "「接下來，我們當一次網路小偵探。」爸爸說。{name}先把每一則訊息截圖存起來，當作證據；接著按下「封鎖」，再點「檢舉」，選擇「冒充他人」。按鈕一按下，那個帳號就從訊息列表消失得無影無蹤。{name}長長地鬆了一口氣，覺得自己親手關上了一扇吱吱作響的門。",
         "晚上，林老師又寄來一封信，說會提醒全班家長，還想請{name}開學時跟同學分享是怎麼發現不對勁的。這下換爸爸不好意思了，他抓抓頭說：「老實說，上個月我差點點開一封假的包裹簡訊呢。」{name}噗哧一笑，拍拍爸爸的肩膀：「下次覺得怪怪的，記得先停下來，來告訴我喔。」"
       ],
       "en": [
@@ -26097,7 +26102,7 @@
         "{name}'s finger hovered over the screen and stayed there. Something felt off. How would Ms. Lin know a game nickname? And {name} had never even entered a drawing contest. A third message appeared: \"It's a surprise, so don't tell your parents yet. Or we could meet at the park, and I'll hand it to you.\" A chilly feeling slid into {name}'s stomach, like a swallowed ice cube.",
         "{name} didn't reply. Instead, {he} carried the tablet into the kitchen, where Dad was wrestling a pot of sticky rice balls. \"Dad, did I do something wrong?\" {name} asked quietly, holding out the screen. Dad set down the ladle, read every word, and crouched to look {name} in the eye. \"You didn't do anything wrong. You did exactly right. Stopping and telling me was the smartest move.\"",
         "Dad found the school contact book with the teacher's official email printed inside, and he wrote to Ms. Lin. In less than half an hour, she answered: \"I never send messages through games, and there is no drawing contest. Thank you for checking with me!\" {name} gasped. Someone had simply borrowed the teacher's name, like slipping on a fake coat.",
-        "\"Time to be internet detectives,\" Dad said. First, {name} took screenshots of every message to keep as evidence. Next came the Block button, then Report, then the choice \"Pretending to be someone else.\" Tap! The account vanished from the friends list without a trace. {name} let out a long breath. It felt like closing a creaky door for good.",
+        "\"Time to be internet detectives,\" Dad said. First, {name} took screenshots of every message to keep as evidence. Next came the Block button, then Report, then the choice \"Pretending to be someone else.\" Tap! The account vanished from the message list without a trace. {name} let out a long breath. It felt like closing a creaky door for good.",
         "That evening, Ms. Lin wrote again. She would warn every family in the class, and she hoped {name} would explain to everyone how the trick was spotted when school started. Dad scratched his head sheepishly. \"Honestly, last month I almost clicked on a fake package text.\" {name} giggled and patted Dad's shoulder. \"Next time something feels weird, stop first, and come tell me.\""
       ]
     },
@@ -26120,7 +26125,8 @@
         "tip": "Tonight, practice a family phrase together: \"Stop and tell a grown-up,\" and promise your child they will never be in trouble for telling you about something strange online."
       }
     },
-    "draft": true
+    "draft": false,
+    "publishAt": "2027-11-11T19:30:00+08:00"
   },
   {
     "id": "earthquake-bedtime-shake",
@@ -26174,7 +26180,8 @@
         "tip": "Tonight before bed, play a quick 'Drop, Cover, Hold On' game together, then place a pair of slippers and a flashlight beside the bed."
       }
     },
-    "draft": true
+    "draft": false,
+    "publishAt": "2027-11-17T19:30:00+08:00"
   },
   {
     "id": "potty-winter-layers-early-try",
@@ -26228,7 +26235,8 @@
         "tip": "This week, play the \"One, two, three, whoosh!\" game to practice pulling all the layers down together quickly. After each potty trip, say \"Flush, then soap and scrub!\" together while you wash hands."
       }
     },
-    "draft": true
+    "draft": false,
+    "publishAt": "2027-11-14T19:30:00+08:00"
   },
   {
     "id": "handwashing-sneeze-elbow-tissue",
@@ -26282,7 +26290,8 @@
         "tip": "Tonight, make up your own family hand-washing song together. Sing it twice while rubbing palms, backs, between fingers, thumbs, and nails."
       }
     },
-    "draft": true
+    "draft": false,
+    "publishAt": "2027-11-15T19:30:00+08:00"
   },
   {
     "id": "dentist-xray-superhero-cape",
@@ -26336,7 +26345,8 @@
         "tip": "At toothbrushing time tonight, play \"dentist\": count your child's teeth together and agree that a raised hand means pause, so your child can practice asking for a break."
       }
     },
-    "draft": true
+    "draft": false,
+    "publishAt": "2027-12-01T19:30:00+08:00"
   },
   {
     "id": "tidying-toys-year-end-giving-box",
@@ -26390,7 +26400,8 @@
         "tip": "Tonight before bed, sing a little \"Pick them up, toys go home!\" song together while you put each toy back in its own spot, and finish when the song ends."
       }
     },
-    "draft": true
+    "draft": false,
+    "publishAt": "2027-12-26T19:30:00+08:00"
   },
   {
     "id": "trying-food-turnip-cake-crispy-edge",
@@ -26444,7 +26455,8 @@
         "tip": "This week at mealtime, play \"Little Explorer\": when there's a new food, name its color, smell, and sound together, then try just one tiny bite—it's okay not to like it."
       }
     },
-    "draft": true
+    "draft": false,
+    "publishAt": "2027-11-25T19:30:00+08:00"
   },
   {
     "id": "screen-time-rainy-weekend-board-game",
@@ -26498,7 +26510,8 @@
         "tip": "This weekend, agree on screen time with your child before starting and set a timer together; when it rings, take one deep breath together and pick a family activity to do next."
       }
     },
-    "draft": true
+    "draft": false,
+    "publishAt": "2027-12-08T19:30:00+08:00"
   },
   {
     "id": "manners-elevator-good-morning",
@@ -26552,7 +26565,8 @@
         "tip": "This week, whenever you ride an elevator or go out together, practice saying \"please,\" \"thank you,\" and \"good morning,\" and let your child hold the door-open button for others while you stand close by."
       }
     },
-    "draft": true
+    "draft": false,
+    "publishAt": "2027-11-27T19:30:00+08:00"
   },
   {
     "id": "manners-year-end-restaurant-dinner",
@@ -26606,7 +26620,8 @@
         "tip": "At dinner tonight, play the \"magic words\" game: say \"please\" when asking and \"thank you\" when getting something, and count how many times the family uses them together."
       }
     },
-    "draft": true
+    "draft": false,
+    "publishAt": "2027-12-29T19:30:00+08:00"
   },
   {
     "id": "new-sibling-handmade-gift-for-baby",
@@ -26660,7 +26675,8 @@
         "tip": "This week, set aside fifteen minutes of \"big-kid time\" just for your child, and practice the phrase \"I want time with you\" so they know they can always say it."
       }
     },
-    "draft": true
+    "draft": false,
+    "publishAt": "2027-12-22T19:30:00+08:00"
   },
   {
     "id": "fear-of-dark-five-oclock-sunset",
@@ -26714,7 +26730,8 @@
         "tip": "Tonight, after lights out, find three \"night friends\" in the room together, like a night light, a cuddly toy, or the moon outside, and agree that your child can always call you."
       }
     },
-    "draft": true
+    "draft": false,
+    "publishAt": "2027-11-18T19:30:00+08:00"
   },
   {
     "id": "empathy-cold-hands-spare-gloves",
@@ -26768,7 +26785,8 @@
         "tip": "This week, play \"Guess the Feeling\": take turns making happy, sad, or chilly faces, then practice asking, \"Are you OK?\""
       }
     },
-    "draft": true
+    "draft": false,
+    "publishAt": "2027-11-10T19:30:00+08:00"
   },
   {
     "id": "caring-for-nature-black-faced-spoonbills",
@@ -26822,7 +26840,8 @@
         "tip": "On a walk this week, bring a small bag and carry your own trash home together, then say, \"We left it as beautiful as we found it!\""
       }
     },
-    "draft": true
+    "draft": false,
+    "publishAt": "2027-11-04T19:30:00+08:00"
   },
   {
     "id": "caring-for-nature-cloth-gift-wrap",
@@ -26876,7 +26895,8 @@
         "tip": "This week, find an old handkerchief or cloth with your child and practice tying \"bunny ears,\" then use it to wrap your next gift."
       }
     },
-    "draft": true
+    "draft": false,
+    "publishAt": "2027-12-12T19:30:00+08:00"
   },
   {
     "id": "courage-christmas-play-one-line",
@@ -26930,7 +26950,8 @@
         "tip": "Tonight, practice three slow breaths in and out together, and agree on a phrase to use when nervous: \"I feel a little scared, but I want to try.\""
       }
     },
-    "draft": true
+    "draft": false,
+    "publishAt": "2027-12-16T19:30:00+08:00"
   },
   {
     "id": "courage-first-salon-haircut",
@@ -26984,7 +27005,8 @@
         "tip": "This week, when something new comes up, practice saying together: \"I feel a little scared. Can you stay with me?\" Then take three deep breaths and try one small step."
       }
     },
-    "draft": true
+    "draft": false,
+    "publishAt": "2027-11-01T19:30:00+08:00"
   },
   {
     "id": "teamwork-year-end-class-mural",
@@ -26999,7 +27021,7 @@
     },
     "paragraphs": {
       "zh": [
-        "學期最後一週，林老師在走廊的牆上貼了一張好長好長的白紙。「這是我們班的告別禮物，」老師笑著說，「大家一起畫一幅大壁畫，讓明年的學弟妹也能看見。」{name}看著那張紙從教室門口一直延伸到樓梯邊，心裡又興奮又緊張。",
+        "一年的最後一週，林老師在走廊的牆上貼了一張好長好長的白紙。「這是我們班送給學校的年底禮物，」老師笑著說，「大家一起畫一幅大壁畫，讓明年的學弟妹也能看見。」{name}看著那張紙從教室門口一直延伸到樓梯邊，心裡又興奮又緊張。",
         "顏料一打開，大家就衝了上去。小美要畫藍藍的大海，阿傑要畫火箭，還有人想畫恐龍和蛋糕。紅色碰到綠色，黃色混進紫色，紙上很快就變成一團一團灰灰褐褐的顏色。阿傑的袖子沾滿了顏料，小美噘起嘴說：「我的海不見了！」",
         "{name}拿起刷子，想自己把亂掉的地方蓋過去。可是牆實在太長了，{he}刷完這一頭，那一頭又被擠得更亂。手臂越來越痠，{name}停下來，看著整面牆輕輕嘆了口氣：「這麼大的畫，一個人怎麼畫得完呢？」",
         "{name}放下刷子，走到大家中間。「我們先停一下，說說看，你們最喜歡一年裡的什麼？」小美說喜歡夏天和家人去海邊，阿傑說喜歡秋天踩落葉的沙沙聲，安安喜歡春天的花。浩浩小聲說：「我喜歡冬天的雪。」{name}的眼睛一亮。",
@@ -27009,7 +27031,7 @@
         "林老師拿來簽字筆，請大家把名字簽在河邊。{name}簽好以後，把筆遞給浩浩。隔壁班的同學經過，好奇地停下來問：「這是誰畫的呀？」{name}和朋友們互看一眼，一起大聲說：「是我們一起畫的！」"
       ],
       "en": [
-        "In the last week of school, Ms. Lin taped a long, long sheet of white paper along the hallway wall. \"This is our class's goodbye gift,\" she said with a smile. \"Let's paint a big mural together.\" {name} looked at the paper stretching all the way to the stairs, feeling excited and a little nervous.",
+        "In the last week of the year, Ms. Lin taped a long, long sheet of white paper along the hallway wall. \"This is our class's end-of-year gift to the school,\" she said with a smile. \"Let's paint a big mural together.\" {name} looked at the paper stretching all the way to the stairs, feeling excited and a little nervous.",
         "As soon as the paint jars opened, everyone rushed in. Mei wanted a blue ocean, Jay wanted a rocket, and others wanted dinosaurs and cake. Red bumped into green, and yellow swirled into purple, until the paper was covered in muddy brown blobs. \"My ocean disappeared!\" Mei pouted.",
         "{name} picked up a brush and tried to cover the mess alone. But the wall was so long! Every time {name} fixed one end, the other end got even messier. {his} arms grew tired. {name} stopped, looked at the whole wall, and sighed. \"This is way too big for one person.\"",
         "So {name} set the brush down and stepped into the middle of the group. \"Let's pause. What do you each love most about the year?\" Mei loved summer trips to the beach with her family. Jay loved crunching autumn leaves. Ann loved spring flowers. Quietly, Hao said, \"I love winter snow.\" {name}'s eyes lit up.",
@@ -27038,7 +27060,8 @@
         "tip": "This week, make a big family drawing where each person adds one part, then sign it together, and practice asking each other, \"What's your idea?\""
       }
     },
-    "draft": true
+    "draft": false,
+    "publishAt": "2027-12-27T19:30:00+08:00"
   },
   {
     "id": "responsibility-night-before-school-bag",
@@ -27092,7 +27115,8 @@
         "tip": "Tonight, look at tomorrow's timetable together and make a simple checklist your child can tick off alone; stay nearby to cheer, but let your child do the packing."
       }
     },
-    "draft": true
+    "draft": false,
+    "publishAt": "2027-12-06T19:30:00+08:00"
   },
   {
     "id": "keeping-promises-saturday-market-helper",
@@ -27146,7 +27170,8 @@
         "tip": "This week, practice pausing before saying yes with the phrase, \"Let me think, can I really do it?\" At dinner, share one small promise each of you kept that day."
       }
     },
-    "draft": true
+    "draft": false,
+    "publishAt": "2027-11-24T19:30:00+08:00"
   },
   {
     "id": "respecting-differences-grandpas-taiwanese",
@@ -27200,7 +27225,8 @@
         "tip": "At dinner this week, have a family member teach your child one word in Taiwanese or another language, like \"to-sia\" (thank you), then let your child teach the grown-ups a word back."
       }
     },
-    "draft": true
+    "draft": false,
+    "publishAt": "2027-11-13T19:30:00+08:00"
   },
   {
     "id": "forgiveness-friend-forgot-birthday",
@@ -27254,7 +27280,8 @@
         "tip": "This week, practice one sentence together: \"I forgive you, but I want you to know I felt ___.\" Try using it after small family bumps."
       }
     },
-    "draft": true
+    "draft": false,
+    "publishAt": "2027-12-09T19:30:00+08:00"
   },
   {
     "id": "perseverance-knitting-scarf-for-grandma",
@@ -27306,7 +27333,8 @@
         "tip": "This week, pick one thing your child wants to learn and agree to practice for just five minutes a day, marking each day on a calendar. At the weekend, look back together at how far you've come."
       }
     },
-    "draft": true
+    "draft": false,
+    "publishAt": "2027-11-29T19:30:00+08:00"
   },
   {
     "id": "winter-maple-leaves-mountain-trip",
@@ -27359,7 +27387,8 @@
         "tip": "After lights out tonight, take turns whispering a leaf color and what it reminds you of. Tomorrow, you could pick up a leaf together and press it flat inside a book."
       }
     },
-    "draft": true
+    "draft": false,
+    "publishAt": "2027-12-04T19:30:00+08:00"
   },
   {
     "id": "winter-geminid-meteor-night",
@@ -27410,7 +27439,8 @@
         "tip": "Tonight, after the lights are off, lie close together and take turns whispering one quiet sound you can hear. For each sound, gently draw a mark on each other's palm with a fingertip and see how many you count before sleep comes."
       }
     },
-    "draft": true
+    "draft": false,
+    "publishAt": "2027-12-13T19:30:00+08:00"
   },
   {
     "id": "winter-orange-orchard-picking",
@@ -27463,7 +27493,8 @@
         "tip": "Tonight, cuddle up, whisper \"snip, snip,\" and share your favourite part of the story. Tomorrow, slowly peel an orange together with {name} and smell how sweet it is."
       }
     },
-    "draft": true
+    "draft": false,
+    "publishAt": "2027-11-06T19:30:00+08:00"
   },
   {
     "id": "winter-strawberry-farm-dahu",
@@ -27516,7 +27547,8 @@
         "tip": "After lights out, curl up together under the covers like sleepy white strawberries, and whisper to each other, \"Take your time growing. Good night.\""
       }
     },
-    "draft": true
+    "draft": false,
+    "publishAt": "2027-12-11T19:30:00+08:00"
   },
   {
     "id": "christmas-cardboard-sleigh-ride",
@@ -27569,7 +27601,8 @@
         "tip": "At bedtime, cuddle {name} and whisper Grandpa's \"snore, snore\" together, then nod slowly like a sleepy reindeer. Tomorrow, you can draw a red-nosed reindeer together."
       }
     },
-    "draft": true
+    "draft": false,
+    "publishAt": "2027-12-25T19:30:00+08:00"
   },
   {
     "id": "christmas-carols-for-building-neighbors",
@@ -27622,7 +27655,8 @@
         "tip": "Tonight before lights out, cuddle up and softly hum a favorite song together, just like {name} on the way home. Tomorrow you could draw a little card together and take your time deciding who it's for."
       }
     },
-    "draft": true
+    "draft": false,
+    "publishAt": "2027-12-23T19:30:00+08:00"
   },
   {
     "id": "newyear-eve-time-capsule-letter",
@@ -27673,7 +27707,8 @@
         "tip": "Before lights out tonight, cuddle up and quietly share one little moment from this year you'd like to keep. Tomorrow, write it on a slip of paper together and tuck it into a box."
       }
     },
-    "draft": true
+    "draft": false,
+    "publishAt": "2027-12-30T19:30:00+08:00"
   },
   {
     "id": "getting-lost-christmas-light-festival",
@@ -27693,9 +27728,9 @@
         "媽媽笑著問：「那媽媽叫什麼名字？電話幾號？」{name}大聲說出媽媽的全名「林美華」，再一個數字一個數字，把手機號碼背了一遍。爸爸豎起大拇指：「探險隊員準備好了，出發！」{name}牽著媽媽的手，走進了光的隧道。",
         "隧道裡好像星星都掉下來了。頭頂上有發光的雪花，旁邊有一隻會眨眼的燈光麋鹿。{name}看得入迷，忍不住放開媽媽的手，往麋鹿那邊靠近一步。等{he}回過頭來，身邊全是陌生的大衣和背包，媽媽和爸爸都不見了。",
         "{name}的心怦怦跳，好想往前衝去找。可是剛才練習的規則跳進腦袋裡，{name}的雙腳像被釘住一樣，緊緊站在麋鹿旁邊。「停下來，站在原地。」{name}小聲說，深深吸一口氣，再慢慢吐出來，開始仔細往四周看。",
-        "就在麋鹿旁邊，有一位戴著紅帽子的姐姐，胸前掛著一張亮亮的名牌，上面寫著「工作人員 小雯」。{name}拉拉她的袖子說：「姐姐，我找不到媽媽了，可以幫我嗎？」小雯姐姐蹲下來，溫柔地說：「當然可以，你做得很好喔。」",
-        "「你知道媽媽的名字和電話嗎？」{name}點點頭，說出「林美華」，又把號碼一個一個背出來。小雯姐姐馬上撥電話：「林小姐您好，您的孩子在發光麋鹿這裡，我們一起等您。」掛上電話，她陪{name}數著頭頂上的雪花燈。",
-        "才數到第十二片雪花，就聽見熟悉的聲音：「{name}！」媽媽和爸爸急急忙忙從人群裡跑回來。媽媽緊緊抱住{name}：「你停在原地，還找對人幫忙，真是厲害的探險隊員！」大家向小雯姐姐說謝謝，然後手牽著手，一起走完閃閃發亮的隧道。"
+        "就在麋鹿旁邊，有一位戴著紅帽子的姊姊，胸前掛著一張亮亮的名牌，上面寫著「工作人員 小雯」。{name}拉拉她的袖子說：「姊姊，我找不到媽媽了，可以幫我嗎？」小雯姊姊蹲下來，溫柔地說：「當然可以，你做得很好喔。」",
+        "「你知道媽媽的名字和電話嗎？」{name}點點頭，說出「林美華」，又把號碼一個一個背出來。小雯姊姊馬上撥電話：「林小姐您好，您的孩子在發光麋鹿這裡，我們一起等您。」掛上電話，她陪{name}數著頭頂上的雪花燈。",
+        "才數到第十二片雪花，就聽見熟悉的聲音：「{name}！」媽媽和爸爸急急忙忙從人群裡跑回來。媽媽緊緊抱住{name}：「你停在原地，還找對人幫忙，真是厲害的探險隊員！」大家向小雯姊姊說謝謝，然後手牽著手，一起走完閃閃發亮的隧道。"
       ],
       "en": [
         "On a night just before Christmas, {name}, Mom, and Dad rode the train into the city for the Christmas Light Festival. The square was packed with people and sparkles everywhere. At the far end stood a long light tunnel, glowing blue, gold, and pink, like a shining dragon.",
@@ -27727,7 +27762,8 @@
         "tip": "Play a quick \"phone number quiz\" once a day this week: have your child say your full name and phone number, then act out \"stop, stay put, and find someone in a uniform or with a name badge.\""
       }
     },
-    "draft": true
+    "draft": false,
+    "publishAt": "2027-12-20T19:30:00+08:00"
   },
   {
     "id": "potty-night-light-path",
@@ -27783,7 +27819,8 @@
         "tip": "Tonight, walk the path from bed to the bathroom together with a night light on, and practice one simple phrase: \"I need to pee!\" Say it, and a grown-up will come to help."
       }
     },
-    "draft": true
+    "draft": false,
+    "publishAt": "2027-12-02T19:30:00+08:00"
   },
   {
     "id": "honesty-board-game-extra-step",
@@ -27837,7 +27874,8 @@
         "tip": "Tonight at bedtime, try a \"truth moment\": take turns sharing one true thing from the day, including a small mistake. Answer with \"Thank you for telling me,\" then think together about how to fix it."
       }
     },
-    "draft": true
+    "draft": false,
+    "publishAt": "2027-11-20T19:30:00+08:00"
   },
   {
     "id": "anger-tangled-sweater-stop-breathe",
@@ -27891,7 +27929,8 @@
         "tip": "Practice the plan once a day this week: stop, blow three slow 'hot soup' breaths, then say 'I'm angry because…'. When your child is really upset, breathe and count to three together first."
       }
     },
-    "draft": true
+    "draft": false,
+    "publishAt": "2027-11-08T19:30:00+08:00"
   },
   {
     "id": "doctor-shots-cold-stethoscope-hello",
@@ -27945,7 +27984,8 @@
         "tip": "Tonight, play \"doctor\" with a toy or spoon: take turns listening for heartbeats and saying \"ahh.\" Practice a phrase together: \"It's okay to feel scared, I'll hold your hand.\""
       }
     },
-    "draft": true
+    "draft": false,
+    "publishAt": "2027-11-21T19:30:00+08:00"
   },
   {
     "id": "respecting-differences-party-food-choices",
@@ -27955,26 +27995,26 @@
     ],
     "setting": "school",
     "title": {
-      "zh": "{name}和期末派對的小卡片",
+      "zh": "{name}和聖誕派對的小卡片",
       "en": "{name} and the Party Picture Cards"
     },
     "paragraphs": {
       "zh": [
-        "學期最後一天，教室裡好熱鬧。桌子拼成一張長長的餐桌，上面擺滿大家帶來的菜：香腸炒飯、炸雞塊、水餃、蔬菜捲，還有一大籃金黃的橘子。林老師拍拍手說：「期末派對開始囉！」{name}拿著盤子，開心地排進隊伍裡。",
+        "聖誕節快到了，班上要辦派對，教室裡好熱鬧。桌子拼成一張長長的餐桌，上面擺滿大家帶來的菜：香腸炒飯、炸雞塊、水餃、蔬菜捲，還有一大籃金黃的橘子。林老師拍拍手說：「聖誕派對開始囉！」{name}拿著盤子，開心地排進隊伍裡。",
         "{name}夾了好多菜，回到座位時，看見隔壁的阿米娜盤子裡只有一小匙白飯。「妳不餓嗎？」{name}問。阿米娜小聲說：「我家信的宗教不吃豬肉。可是我分不出來哪些菜裡有豬肉，只好先拿白飯。」",
         "坐在對面的阿哲探頭看了看，笑著說：「只吃白飯？好奇怪喔！」阿米娜的臉紅了，低下頭。{name}想了想，認真地說：「不奇怪呀，每個人家裡吃的東西本來就不一樣。」這時小禾也舉起手：「我只吃蔬菜，我也常常不知道該拿哪一盤。」",
         "{name}看著長桌上的菜，心裡冒出一個點子：「如果每道菜前面都有小牌子，畫上裡面有什麼，大家就能自己選了！」小禾眼睛一亮：「有豬肉就畫一隻小豬！」阿米娜也抬起頭：「全是蔬菜的，就畫一片綠葉子。」",
-        "林老師聽了，笑著拿來彩色紙和蠟筆。{name}負責問：「這道菜是誰帶來的？裡面有什麼？」小禾一盤一盤寫菜名，阿米娜把小豬畫得圓滾滾的。{name}畫葉子時，第一片畫得歪歪扭扭，{he}擦掉重畫，第二片就漂亮多了。",
+        "林老師聽了，笑著拿來彩色紙和蠟筆。{name}負責問：「這道菜是誰帶來的？裡面有什麼？」小禾一盤一盤寫菜名，阿米娜把小豬畫得圓滾滾的。{name}畫葉子時，第一片畫得歪歪扭扭，{he}換一張紙重畫，第二片就漂亮多了。",
         "阿哲走過來看了一會兒，有點不好意思地說：「我可以幫忙嗎？我知道雞塊是用雞肉做的。」{name}遞給他一支蠟筆：「好啊，那你畫一隻小雞！」沒多久，每道菜前面都立起一張可愛的小卡片，有小豬、小雞，也有綠葉子。",
         "阿米娜拿著盤子，沿著長桌慢慢走，看著小卡片一道一道挑。她夾了蔬菜捲、玉米、雞塊和蛋餅；小禾也找到好幾盤畫著葉子的菜。其他同學都說：「有卡片真方便，一看就知道！」阿米娜的盤子很快就裝得滿滿的。",
         "派對快結束時，阿米娜從籃子裡拿了一顆橘子，剝開來，香香的味道飄了出來。她把一半遞給{name}：「謝謝你們幫我。」{name}又分了幾瓣給小禾和阿哲。四個好朋友坐在一起，吃著甜甜的橘子，笑得好開心。"
       ],
       "en": [
-        "On the last day of the school year, the classroom buzzed with excitement. The desks were pushed into one long table, covered with sausage fried rice, chicken nuggets, dumplings, veggie rolls, and a big basket of mandarin oranges. \"Let the party begin!\" said Ms. Lin. {name} grabbed a plate and joined the line.",
+        "Christmas was coming, and the classroom buzzed with excitement for the class party. The desks were pushed into one long table, covered with sausage fried rice, chicken nuggets, dumplings, veggie rolls, and a big basket of mandarin oranges. \"Let the party begin!\" said Ms. Lin. {name} grabbed a plate and joined the line.",
         "With a plate piled high, {name} sat down and noticed that Amina's plate held only a spoonful of plain rice. \"Aren't you hungry?\" {name} asked. Amina said softly, \"Because of our religion, my family doesn't eat pork. But I can't tell which dishes have pork in them, so I just took rice.\"",
         "Across the table, Zhe leaned over and laughed. \"Only rice? That's so weird!\" Amina's cheeks turned pink, and she looked down. {name} thought for a moment and said, \"It's not weird. Every family eats different things.\" Then Ho raised a hand. \"I only eat vegetables. I never know which dishes I can take either.\"",
         "{name} looked along the long table, and an idea popped up. \"What if every dish had a little card with a picture of what's inside? Then everyone could choose!\" Ho's eyes lit up. \"A little pig for pork!\" Amina lifted her head. \"And a green leaf for dishes that are all vegetables.\"",
-        "Ms. Lin smiled and brought colored paper and crayons. {name} went around asking, \"Who brought this dish? What's in it?\" Ho wrote the name of each dish, and Amina drew round, chubby pigs. {name}'s first leaf came out crooked, so {he} erased it and tried again. The second leaf looked much better.",
+        "Ms. Lin smiled and brought colored paper and crayons. {name} went around asking, \"Who brought this dish? What's in it?\" Ho wrote the name of each dish, and Amina drew round, chubby pigs. {name}'s first leaf came out crooked, so {he} took a new piece of paper and tried again. The second leaf looked much better.",
         "Zhe wandered over and watched for a while. \"Can I help?\" he asked a little shyly. \"I know the nuggets are made of chicken.\" {name} handed him a crayon. \"Sure! You can draw a little chick!\" Soon a cheerful card stood in front of every dish: pigs, chicks, and green leaves.",
         "Amina carried her plate slowly along the table, reading each card. She chose veggie rolls, corn, chicken nuggets, and egg pancakes. Ho found lots of dishes with leaves. Other classmates said, \"These cards are so handy! You can tell right away!\" Before long, Amina's plate was full.",
         "As the party came to an end, Amina took a mandarin orange from the basket and peeled it. A sweet smell floated up. She handed half to {name}. \"Thank you all for helping me.\" {name} shared a few pieces with Ho and Zhe. The four friends sat together, eating sweet orange slices and smiling."
@@ -27999,7 +28039,8 @@
         "tip": "At a meal this week, talk with your child about what a friend or relative likes or doesn't eat, draw a little picture card together, and practice saying, \"Oh, you like that? How interesting!\""
       }
     },
-    "draft": true
+    "draft": false,
+    "publishAt": "2027-12-19T19:30:00+08:00"
   },
   {
     "id": "winter-alishan-sea-of-clouds-sunrise",
@@ -28052,7 +28093,8 @@
         "tip": "After lights out tonight, snuggle close and take turns whispering one sunrise color each, then close your eyes and imagine the sun slowly rising over a sea of clouds."
       }
     },
-    "draft": true
+    "draft": false,
+    "publishAt": "2027-12-15T19:30:00+08:00"
   },
   {
     "id": "tidying-toys-coat-hook-mittens",
@@ -28106,6 +28148,7 @@
         "tip": "Tonight, make up a tiny tidy-up song together, like \"Blocks, blocks, go home!\", and sing it each evening before bed."
       }
     },
-    "draft": true
+    "draft": false,
+    "publishAt": "2027-11-28T19:30:00+08:00"
   }
 ]
