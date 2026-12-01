@@ -25820,7 +25820,7 @@
         "廚房傳來嗶嗶嗶。水壺在叫！電鍋也噗噗冒煙。{name}停下來，往後退一步。「媽媽！熱熱的！」媽媽馬上走過來。「謝謝你叫我。」「水壺和爐子，大人來摸。」「電鍋的煙也是喔。」",
         "晚餐有熱熱的玉米湯。湯在冒白煙。{name}看著碗，乖乖等。爸爸用湯匙試一試。「好，涼一點了。」「我們一起吹吹。」呼——呼——爸爸吹太用力。噗噗噗！大家都笑了。",
         "睡前，{name}當起圈圈檢查員。「玩具，在外面！」「毯子，在外面！」咦？一隻臭襪子在圈圈邊。是爸爸的！「爸爸，襪子出去！」爸爸趕快撿起來。「是，檢查員！」",
-        "從那天起，每個冷冷的晚上，{name}都來檢查圈圈。暖氣嗡嗡唱。兔兔在毯子裡暖暖的。{name}也暖暖的。「晚安，暖氣。」「晚安，兔兔。」"
+        "從那天起，天冷的晚上，{name}都來檢查圈圈。睡覺前，爸爸把暖氣關掉。兔兔在毯子裡暖暖的。{name}也暖暖的。「晚安，暖氣。」「晚安，兔兔。」"
       ],
       "en": [
         "Whoo, whoo! The wind is cold tonight. It is the first chilly night. Dad brings out a small heater. Click! Hmmm, hmmm. The room gets warm. {name} hugs Bunny. \"So cozy!\"",
@@ -25830,7 +25830,7 @@
         "Beep, beep, beep! The kettle sings in the kitchen. The rice cooker puffs steam. {name} stops and steps back. \"Mom! Hot, hot!\" Mom comes right away. \"Thank you for calling me. The kettle and stove are for grown-ups. The steam is too.\"",
         "Dinner is hot corn soup. White steam curls up. {name} waits and watches. Dad tests a spoonful. \"Okay, it's cooler now. Let's blow together.\" Whoo, whoo! Dad blows too hard. Pbbbt! Everyone giggles.",
         "At bedtime, {name} is the circle checker. \"Toys, outside! Blanket, outside!\" Uh-oh. A stinky sock sits by the circle. It's Dad's! \"Dad, sock out!\" Dad grabs it fast. \"Yes, Checker!\"",
-        "From then on, every cold night, {name} checks the circle. The heater hums softly. Bunny is warm in the blanket. {name} is warm too. \"Goodnight, heater. Goodnight, Bunny.\""
+        "From then on, every cold night, {name} checks the circle. At bedtime, Dad turns the heater off. Bunny is warm in the blanket. {name} is warm too. \"Goodnight, heater. Goodnight, Bunny.\""
       ]
     },
     "theme": "hot-things",
@@ -25841,7 +25841,7 @@
           "熱熱的湯來了，要等誰說「涼了」，再一起吹一吹？",
           "家裡還有哪些燙燙的東西，是大人來摸的？"
         ],
-        "tip": "今晚吃熱食時，一起練習一句話：「等大人說涼了，我們一起吹吹。」也可以讓孩子當「圈圈檢查員」，每天睡前檢查暖氣或爐子旁邊有沒有東西。"
+        "tip": "今晚吃熱食時，一起練習一句話：「等大人說涼了，我們一起吹吹。」也可以讓孩子當「圈圈檢查員」，每天睡前檢查暖氣圈圈裡有沒有東西。"
       },
       "en": {
         "questions": [
@@ -25849,7 +25849,7 @@
           "When the hot soup came, who said it was cool enough, and what did everyone do together?",
           "What hot things in our home are only for grown-ups to touch?"
         ],
-        "tip": "At a warm meal tonight, practice this phrase together: \"We wait until a grown-up says it's cool, then we blow together.\" You can also make your child the \"circle checker\" who looks around the heater or stove each night."
+        "tip": "At a warm meal tonight, practice this phrase together: \"We wait until a grown-up says it's cool, then we blow together.\" You can also make your child the \"circle checker\" who checks that nothing is inside the heater circle each night."
       }
     },
     "draft": true
@@ -26017,60 +26017,6 @@
     "draft": true
   },
   {
-    "id": "strangers-mall-claw-machine-coins",
-    "style": "adventure",
-    "ageBands": [
-      "6-8"
-    ],
-    "setting": "city",
-    "title": {
-      "zh": "{name}的購物中心任務：先問爸爸！",
-      "en": "{name}'s Mall Mission: Ask Dad First!"
-    },
-    "paragraphs": {
-      "zh": [
-        "星期六下午，{name}和爸爸展開一場城市小冒險：到熱鬧的購物中心，替奶奶挑生日禮物。爸爸畫了一張任務地圖，上面有三顆星星：買蛋糕、挑卡片，還有找一份驚喜。{name}拿著地圖，覺得自己像個小探險家。",
-        "第一顆星星是蛋糕店。店門口排了一條長長的隊伍，爸爸說：「我在這裡排隊，你可以在旁邊看夾娃娃機，要待在我看得到的地方喔。」{name}點點頭，走到幾步外的機器前，隔著玻璃看裡面的毛毛兔、小恐龍和軟軟的熊。",
-        "夾子晃呀晃，一個小朋友差一點就夾到恐龍了，{name}忍不住屏住呼吸。這時，一位戴藍色帽子的叔叔走過來，笑咪咪地說：「你喜歡這個嗎？我有很多免費的代幣，還有糖果喔。轉角那邊有一台更好夾的機器，我帶你去。」",
-        "{name}看著那把亮亮的代幣，心裡有一點點想要。可是{name}不認識這位叔叔，爸爸也不認識他。{name}深吸一口氣，大聲說：「不用了，謝謝！我要先問我爸爸！」說完，就轉身直直走回蛋糕店的隊伍。",
-        "爸爸看見{name}走回來，立刻蹲下身。{name}說：「有個戴藍帽子的叔叔要給我代幣和糖果，還要帶我去轉角。」爸爸緊緊抱住{name}，說：「謝謝你馬上回來告訴我，你做得太好了！」接著，爸爸牽著{name}，把這件事告訴旁邊的商場服務人員。",
-        "服務人員阿姨點點頭，說她會去看看。爸爸和{name}一起坐在長椅上聊天。「那位叔叔也許只是想幫忙，」爸爸說，「大部分的人都很友善。可是，不管對方看起來多親切，你只能跟爸爸媽媽同意的大人走，像奶奶、林老師。」",
-        "{name}想了想，問：「如果有人給我好吃的點心呢？」爸爸笑著說：「點心、玩具、禮物都一樣，先問我們。」{name}把地圖翻過來，在背面畫了第四顆星星，旁邊寫上：「先問爸爸！」爸爸豎起大拇指。",
-        "蛋糕買好了，卡片也挑好了。最後，爸爸換了幾枚代幣，陪{name}一起玩夾娃娃機。夾子慢慢落下，竟然夾起一隻軟軟的小熊！「這就是給奶奶的驚喜！」{name}開心地說。四顆星星全部完成，冒險大成功。"
-      ],
-      "en": [
-        "On Saturday afternoon, {name} and Dad set off on a city adventure: a trip to the busy mall to find birthday presents for Grandma. Dad drew a mission map with three stars on it: buy a cake, pick a card, and find a surprise. Holding the map, {name} felt like a real explorer.",
-        "The first star was the cake shop. A long line stretched out the door. \"I'll wait here,\" Dad said. \"You can look at the claw machines right there, where I can see you.\" {name} nodded and walked a few steps over to peek at the fluffy bunnies, little dinosaurs, and squishy bears inside.",
-        "The claw swung back and forth. Another kid almost grabbed a dinosaur, and {name} held a breath. Just then, a man in a blue cap walked up with a big smile. \"Like these? I've got lots of free coins, and candy too. There's a better machine around the corner. Come with me.\"",
-        "{name} looked at the shiny coins and wanted them, just a little. But {name} didn't know this man, and neither did Dad. Taking a deep breath, {name} said in a loud, clear voice, \"No thank you! I have to ask my dad!\" Then {name} turned and walked straight back to the line.",
-        "Dad saw {name} coming and knelt down right away. \"A man in a blue cap offered me coins and candy, and he wanted to take me around the corner.\" Dad gave {name} a big hug. \"Thank you for coming straight back to tell me. You did exactly right!\" Then Dad took {name}'s hand and told a mall helper nearby.",
-        "The helper nodded and said she would go take a look. Then Dad and {name} sat on a bench to talk. \"Maybe that man only wanted to help,\" Dad said. \"Most people are kind. But no matter how nice someone seems, you only go with grown-ups Mom and I say yes to, like Grandma or Ms. Lin.\"",
-        "{name} thought about it. \"What if somebody offers me a yummy snack?\" Dad smiled. \"Snacks, toys, presents, they're all the same. Ask us first.\" {name} flipped the map over, drew a fourth star on the back, and wrote next to it: \"Ask Dad first!\" Dad gave a big thumbs-up.",
-        "Soon the cake was bought and the card was picked. Last of all, Dad got a few coins and played the claw machine with {name}. The claw slowly dropped and lifted up a squishy little bear! \"That's Grandma's surprise!\" {name} cheered. All four stars were done. Mission complete!"
-      ]
-    },
-    "theme": "strangers",
-    "guide": {
-      "zh": {
-        "questions": [
-          "戴藍帽子的叔叔說要帶{name}去轉角時，{name}說了什麼、做了什麼？",
-          "如果有你不認識的人要給你糖果或玩具，你會怎麼做？",
-          "除了爸爸媽媽，還有哪些大人是我們同意你可以跟著走的？"
-        ],
-        "tip": "今晚和孩子一起列出「可以跟著走的大人」名單，並用角色扮演練習大聲說：「不用了，謝謝！我要先問我爸爸（媽媽）！」然後走回大人身邊。"
-      },
-      "en": {
-        "questions": [
-          "What did {name} say and do when the man in the blue cap wanted to take {him} around the corner?",
-          "What would you do if someone you don't know offered you candy or a toy?",
-          "Besides Mom and Dad, which grown-ups have we said yes to for you to go with?"
-        ],
-        "tip": "Tonight, make a short list together of the grown-ups your child may go with, then role-play saying loudly, \"No thank you! I have to ask my dad (or mom)!\" and walking back to you."
-      }
-    },
-    "draft": true
-  },
-  {
     "id": "windows-balcony-foggy-window-drawing",
     "style": "cute",
     "ageBands": [
@@ -26085,9 +26031,9 @@
       "zh": [
         "冷冷的早上，呼——呼——。窗戶變得白白的。好像蓋了一條霧被子。{name}揉揉眼睛。「窗戶還在睡覺嗎？」媽媽笑了：「是起霧了啦。」",
         "{name}看看高高的窗戶。窗戶旁邊有一張床。「我要爬上床！」「我要在窗上畫畫！」{name}抓住床邊。嘿咻，嘿咻。",
-        "媽媽輕輕牽起{his}小手。「等一下喔，寶貝。」「我們不爬到窗戶邊。」「也不靠在紗窗上。」「小腳要踩在地上。」{name}點點頭：「小腳踩地上！」",
+        "媽媽輕輕牽起{his}小手。「等一下喔，寶貝。」「我們不爬到窗戶邊。」「小腳要踩在地上。」{name}點點頭：「小腳踩地上！」",
         "「那我要在哪裡畫？」{name}嘟起小嘴巴。媽媽眨眨眼：「跟我來！」兩個人走到陽台門前。門關得好好的。低低的玻璃，也白白的。",
-        "媽媽拿出小毛巾。唰唰唰，擦一擦。玻璃上變成畫紙了。{name}伸出小手指。畫一個圓，轉呀轉。再畫一個圓，轉呀轉。「這是太陽！」",
+        "媽媽蹲下來，指指白白的玻璃。「這裡可以畫喔！」白白的玻璃，好像一張畫紙。{name}伸出小手指。畫一個圓，轉呀轉。再畫一個圓，轉呀轉。「這是太陽！」",
         "太陽要有光。一條、兩條、三條！太陽要有眼睛。點一點，點一點！再畫彎彎的嘴巴。太陽笑嘻嘻。{name}也笑嘻嘻！",
         "從亮亮的圓圈看出去。陽台上有小盆栽。綠綠的葉，紅紅的花。啾啾啾！小麻雀來了。{his}小腳踩在地上。媽媽就在旁邊。「花花早安！小鳥早安！」",
         "窗外，真的太陽出來了。暖暖的光照進來。一個太陽在天上。一個太陽在門上。{name}抱緊媽媽。「兩個太陽，早安！」"
@@ -26095,9 +26041,9 @@
       "en": [
         "On a cold, cold morning, whoosh, whoosh! The window turned all white. It wore a foggy blanket. {name} rubbed sleepy eyes. \"Is the window still sleeping?\" Mom laughed. \"No, it's just foggy.\"",
         "{name} looked at the high window. The bed was right beside it. \"I'll climb up there!\" \"I'll draw on the window!\" {name} grabbed the edge of the bed. Heave-ho, heave-ho.",
-        "Mom gently took {his} little hand. \"Wait a moment, sweetie. We never climb up to windows. We don't lean on the screens. Feet stay on the floor.\" {name} nodded. \"Feet on the floor!\"",
+        "Mom gently took {his} little hand. \"Wait a moment, sweetie. We never climb up to windows. Feet stay on the floor.\" {name} nodded. \"Feet on the floor!\"",
         "\"Then where can I draw?\" {name} made a little pout. Mom winked. \"Come with me!\" They went to the balcony door. It was shut tight. Its low glass was foggy too.",
-        "Mom took out a small towel. Swish, swish, swish! Now the glass was like paper. {name} held up one finger. Draw a circle, round and round. Another circle, round and round. \"It's a sun!\"",
+        "Mom crouched down and pointed at the white glass. \"You can draw here!\" The foggy glass was like paper. {name} held up one finger. Draw a circle, round and round. Another circle, round and round. \"It's a sun!\"",
         "A sun needs bright rays. One, two, three! A sun needs eyes. Dot, dot! Then a curvy smile. The sun was grinning. {name} was grinning too!",
         "They peeked through the shiny circle. Little plants sat on the balcony. Green leaves and red flowers. Cheep, cheep! A sparrow landed. {name}'s feet stayed on the floor. Mom stood close by. \"Morning, flowers! Morning, birdie!\"",
         "Then the real sun came out. Warm light filled the room. One sun up in the sky. One sun on the door. {name} hugged Mom tight. \"Good morning, two suns!\""
@@ -26339,60 +26285,6 @@
     "draft": true
   },
   {
-    "id": "doctor-shots-ear-check-cold",
-    "style": "cute",
-    "ageBands": [
-      "2-4"
-    ],
-    "setting": "city",
-    "title": {
-      "zh": "{name}和泰迪去看醫生",
-      "en": "{name} and Teddy Visit the Doctor"
-    },
-    "paragraphs": {
-      "zh": [
-        "哈啾！哈啾！{name}感冒了。鼻子癢癢，喉嚨乾乾。媽媽牽著{name}的手。走過城市的人行道。叭叭！車子慢慢開。{name}抱著小熊泰迪。我們去看醫生囉！",
-        "診所裡亮亮的。護理師阿姨笑咪咪。「你好呀，{name}！」醫生伯伯來了。手上有小小手電筒。還有一根木頭小棒棒。{name}躲到媽媽背後。「我怕怕……」",
-        "醫生伯伯眨眨眼。「先看泰迪好不好？」{name}拿著小手電筒。照一照泰迪的耳朵。亮晶晶，照照照！「泰迪耳朵好乾淨！」{name}咯咯笑了。",
-        "「泰迪，張開嘴巴！」醫生伯伯說：「啊——」{name}也跟著說：「啊——」木頭小棒棒碰一碰。泰迪一點都不怕。{name}也不怕了。",
-        "「換{name}囉！」小手電筒照耳朵。癢癢的，不會痛。木頭小棒棒輕輕壓。「啊——」{name}好大聲。醫生伯伯說：「好棒！」「多休息，多喝溫開水。很快就會好起來。」",
-        "護理師阿姨拿來小針。「這是預防針喔。」「像小盾牌，保護身體。」「細菌來了，擋擋擋！」{name}抿抿小嘴巴。眼睛有點濕濕的。媽媽說：「怕怕沒關係。」「來，握著媽媽的手。」",
-        "{name}握緊媽媽的手。一、二、三！捏一下，好快喔！{name}哭了一下下。媽媽抱抱，拍拍。眼淚很快就乾了。阿姨貼上小貼布。泰迪也貼一個！",
-        "「謝謝醫生伯伯！」「謝謝護理師阿姨！」{name}揮揮小手。牽著媽媽，走回家。{name}喝溫溫的水。咕嚕咕嚕，好舒服。和泰迪窩在被子裡。休息休息，快快好起來。"
-      ],
-      "en": [
-        "Achoo! Achoo! {name} has a cold. Mama holds {name}'s hand. They walk down the city sidewalk. Beep, beep! Cars roll slowly by. {name} hugs Teddy tight. Off to the doctor!",
-        "The clinic is bright and cozy. A nurse smiles. \"Hello, {name}!\" The doctor has a tiny flashlight. He has a wooden stick, too. {name} hides behind Mama. \"I'm scared...\"",
-        "The doctor winks. \"Shall we check Teddy first?\" {name} holds the tiny flashlight. Shine, shine, into Teddy's ear. \"Teddy has very clean ears!\" {name} giggles.",
-        "\"Teddy, open wide!\" says the doctor. \"Ahh!\" says {name}. Tap, tap goes the wooden stick. Teddy is not scared. Now {name} is not scared either.",
-        "\"Your turn, {name}!\" The light peeks in. Tickle, tickle. No hurt at all! \"Ahh!\" {name} says, extra loud. \"Great job! Rest and drink warm water. You'll feel better soon.\"",
-        "The nurse brings a little shot. \"It's like a tiny shield. Germs come? Block, block!\" {name}'s eyes get a little wet. \"It's okay to feel scared,\" says Mama. \"Hold my hand.\"",
-        "{name} squeezes Mama's hand. One, two, three! Pinch! So quick! {name} cries a little. Mama hugs. Pat, pat. The nurse adds a bandage. Teddy gets one too!",
-        "\"Thank you, doctor! Thank you, nurse!\" Hand in hand, they walk home. {name} sips warm water. Glug, glug. Then {name} snuggles with Teddy. Rest, rest. Get well soon!"
-      ]
-    },
-    "theme": "doctor-shots",
-    "guide": {
-      "zh": {
-        "questions": [
-          "{name}害怕的時候，醫生伯伯先幫誰檢查？",
-          "打針的時候，{name}握著誰的手？你會想握誰的手呢？",
-          "預防針像什麼一樣保護我們的身體？"
-        ],
-        "tip": "今晚用絨毛娃娃玩「看醫生」遊戲，輪流當醫生說「啊——」，再練習握手數「一、二、三」。"
-      },
-      "en": {
-        "questions": [
-          "When {name} felt scared, who did the doctor check first?",
-          "Whose hand did {name} hold during the shot? Whose hand would you like to hold?",
-          "What is a shot like when it protects our body?"
-        ],
-        "tip": "Tonight, play doctor with a stuffed animal: take turns saying \"ahh,\" then practice holding hands and counting \"one, two, three.\""
-      }
-    },
-    "draft": true
-  },
-  {
     "id": "dentist-xray-superhero-cape",
     "style": "inspiring",
     "ageBands": [
@@ -26621,43 +26513,43 @@
     },
     "paragraphs": {
       "zh": [
-        "叮咚！電梯來了。每天早上，{name}都和媽媽搭電梯。門開了，門關了。電梯往下走，咻——咻——。{name}好喜歡電梯。可是，{name}有一點點害羞。",
-        "鄰居走進來了。{name}就躲起來。躲在媽媽後面，像一隻小烏龜。偷偷看一看，又縮回去。鄰居笑著揮揮手。{name}小小聲說：「嗯……」",
-        "晚上回到家，媽媽說：「我們來練習！」熊熊當鄰居，沙發當電梯。第一，先讓人出來。第二，按住開門鍵。第三，說聲早安。「熊熊早安！」{name}說。熊熊好像笑了。",
-        "第二天，叮咚！門開了。林阿姨要出來。{name}站好，等一等。先讓阿姨出來。林阿姨說：「謝謝你等我！」{name}點點頭。心裡暖暖的。",
-        "電梯裡，{name}跳呀跳。哎呀！踩到張叔叔的腳。「對不起！」{name}趕快說。{name}蹲下來，對著鞋子呼呼吹。張叔叔哈哈笑：「不痛了，謝謝你！」",
-        "{name}好想按按鈕。「媽媽，請讓我按，好嗎？」媽媽說：「好呀！」{name}按下一樓。叮！按鈕亮亮的。「謝謝媽媽！」{name}笑咪咪。",
-        "有一天，門開了。樓上的王爺爺來了。爺爺拄著拐杖，走得慢慢的。媽媽還沒開口，{name}先按住開門鍵。「王爺爺，早安！」是{name}自己說的喔！",
-        "王爺爺笑呵呵：「謝謝你，早安呀！」{name}的心咚咚跳，好開心。媽媽輕輕抱抱{him}。叮咚！一樓到了。大家一起說：「早安，早安！」"
+        "叮咚！電梯門開了。每天早上，{name}和媽媽一起搭電梯。電梯裡有好多鄰居。{name}有點害羞。{name}站得好好的，牽著媽媽的手。小手緊緊，嘴巴靜靜。",
+        "媽媽先停一停。「等一下，讓人先出來。」一位叔叔走出來。一隻小狗也走出來。小狗汪汪叫。媽媽笑笑說：「早安！」叔叔說：「早安！」{name}躲在媽媽後面，偷偷看。",
+        "進了電梯，媽媽按住開門鍵。「門門開開，等等別人。」一位大姊姊跑進來。「謝謝！」大姊姊說。媽媽說：「不客氣。」{name}看看那個小按鈕。按鈕圓圓的，好像一顆糖果！",
+        "{name}拉拉媽媽的手。「媽媽，請讓我按。」媽媽笑了：「好呀！」{name}按下一樓。叮！按鈕亮亮的。「謝謝媽媽！」電梯往下走，咻咻咻，咻咻咻。",
+        "有一天，電梯停在五樓。門開了，是陳奶奶！陳奶奶推著小推車。推車裡有蘋果，有青菜。輪子吱吱吱，吱吱吱。奶奶走得好慢好慢。哎呀，門快要關了！",
+        "{name}看看媽媽。媽媽正在拿包包。{name}伸出小手，按住開門鍵。門門開開，等等奶奶。{name}小小聲說：「陳奶奶，早安！」陳奶奶笑瞇瞇：「早安！謝謝你！」",
+        "推車進來了。{name}往旁邊站一站，讓出位子。哎呀，小背包碰到奶奶的手。「對不起，奶奶。」奶奶摸摸{name}的頭：「沒關係。」推車剛剛好放進來。叮！到一樓了。{name}按住開門鍵：「奶奶先走。」陳奶奶說：「謝謝你，小幫手！」",
+        "陳奶奶拿出一張貼紙。是一顆紅紅的小蘋果。「送給你。」{name}說：「謝謝奶奶！」{name}心裡暖暖的。奶奶也笑得甜甜的。媽媽輕輕握緊{his}小手。明天，{name}還要說早安！"
       ],
       "en": [
-        "Ding-dong! Here comes the elevator. Every morning, {name} rides it with Mom. The door opens. The door closes. Down, down it goes. Whoosh, whoosh! {name} loves the elevator. But {name} feels a little shy.",
-        "A neighbor steps inside. {name} hides fast. {name} hides behind Mom, like a tiny turtle. Peek! Then back again. The neighbor smiles and waves. {name} whispers, \"Mmm...\"",
-        "At home that night, Mom says, \"Let's practice!\" Teddy is the neighbor. The sofa is the elevator. One: let people out first. Two: hold the door button. Three: say good morning. \"Good morning, Teddy!\" says {name}. Teddy seems to smile.",
-        "Next day, ding-dong! The door opens. Auntie Lin wants to come out. {name} stands still and waits. Auntie Lin steps out first. \"Thank you for waiting!\" she says. {name} nods. It feels warm inside.",
-        "In the elevator, {name} hops and hops. Oops! A hop lands on Uncle Zhang's toe. \"Sorry!\" {name} says quickly. {name} bends down and blows on the shoe. Whoo, whoo! Uncle Zhang laughs. \"All better. Thank you!\"",
-        "{name} wants to press a button. \"Mom, may I press it, please?\" \"Yes, you may!\" says Mom. {name} presses the first floor. Ding! The button glows. \"Thank you, Mom!\" {name} grins.",
-        "One day, the door opens. Grandpa Wang from upstairs comes. He walks slowly with his cane. Before Mom can say a word, {name} holds the door button. \"Good morning, Grandpa Wang!\" {name} said it all alone!",
-        "Grandpa Wang chuckles. \"Thank you! Good morning to you!\" {name} feels happy and bouncy inside. Mom gives {him} a gentle hug. Ding-dong! First floor! Everyone says, \"Good morning, good morning!\""
+        "Ding-dong! The elevator doors open. Every morning, {name} rides with Mom. Lots of neighbors ride too. {name} feels a little shy. {name} stands very still and holds Mom's hand. Tight, tight. Quiet, quiet.",
+        "Mom stops and waits. \"Let people come out first.\" A man steps out. A little dog trots out too. \"Woof, woof!\" Mom smiles. \"Good morning!\" \"Good morning!\" says the man. {name} peeks from behind Mom.",
+        "Inside, Mom holds the door-open button. \"Doors stay open for others.\" A young woman hurries in. \"Thank you!\" she says. \"You're welcome,\" says Mom. {name} looks at the little button. It is round, like a candy!",
+        "{name} tugs Mom's hand. \"Mom, may I press it, please?\" Mom laughs. \"Yes, you may!\" {name} presses the first floor. Ding! It lights up. \"Thank you, Mom!\" Down, down, whoosh, whoosh!",
+        "One day, the elevator stops on floor five. The doors open. It's Grandma Chen! She pushes a little cart. Apples and greens peek out. Squeak, squeak go the wheels. Slow, slow, slow. Oh! The doors start to close!",
+        "{name} looks at Mom. Mom is busy with her bag. {name} reaches out and holds the door-open button. The doors wait for Grandma. \"Good morning, Grandma Chen,\" {name} says softly. Grandma smiles. \"Good morning! Thank you!\"",
+        "The cart rolls in. {name} scoots to the side to make room. Oops! {name}'s backpack bumps Grandma's arm. \"Sorry, Grandma.\" Grandma pats {name}'s head. \"That's okay.\" The cart fits just right. Ding! First floor. {name} holds the door-open button. \"You go first, Grandma.\" \"Thank you, little helper!\"",
+        "Grandma Chen holds out a sticker. A shiny red apple! \"This is for you.\" \"Thank you, Grandma!\" {name} feels warm inside. Grandma smiles a sweet smile. Mom squeezes {his} hand. Tomorrow, {name} will say good morning again!"
       ]
     },
     "theme": "manners",
     "guide": {
       "zh": {
         "questions": [
-          "{name}踩到張叔叔的腳時，說了什麼、做了什麼？",
-          "{name}想按按鈕時，怎麼跟媽媽說？你想要東西時會怎麼說？",
-          "{name}跟王爺爺說早安以後，心裡覺得怎麼樣？你跟別人說好聽的話時，覺得怎麼樣？"
+          "電梯門快要關的時候，{name}做了什麼？又對陳奶奶說了什麼？",
+          "陳奶奶說「謝謝你」的時候，你覺得{name}心裡是什麼感覺？",
+          "你想請誰幫忙的時候，可以怎麼說呢？"
         ],
-        "tip": "今晚用絨毛娃娃玩「電梯遊戲」，輪流練習說「請」、「謝謝」和「對不起」。明天搭電梯或出門時，陪孩子一起跟鄰居說一聲早安。"
+        "tip": "這個星期搭電梯或出門時，和孩子一起練習說「請」、「謝謝」和「早安」，並讓孩子試著幫別人按住開門鍵（在大人陪伴下）。"
       },
       "en": {
         "questions": [
-          "What did {name} say and do after stepping on Uncle Zhang's toe?",
-          "How did {name} ask Mom to press the button? How do you ask when you want something?",
-          "How did {name} feel after saying good morning to Grandpa Wang? How do you feel when you use kind words?"
+          "What did {name} do when the elevator doors started to close? What did {name} say to Grandma Chen?",
+          "How do you think {name} felt when Grandma Chen said \"Thank you\"?",
+          "What can you say when you want someone to help you?"
         ],
-        "tip": "Tonight, play an \"elevator game\" with stuffed animals and take turns saying \"please,\" \"thank you,\" and \"sorry.\" Tomorrow, say good morning to a neighbor together."
+        "tip": "This week, whenever you ride an elevator or go out together, practice saying \"please,\" \"thank you,\" and \"good morning,\" and let your child hold the door-open button for others while you stand close by."
       }
     },
     "draft": true
@@ -26886,48 +26778,48 @@
     ],
     "setting": "sea",
     "title": {
-      "zh": "{name}和爺爺去看黑面琵鷺",
-      "en": "{name} and Grandpa Visit the Spoonbills"
+      "zh": "{name}幫忙數琵鷺",
+      "en": "{name} Helps Count the Spoonbills"
     },
     "paragraphs": {
       "zh": [
-        "冬天的早晨，海風涼涼的。{name}和爺爺來到台南附近的濕地，遠遠就看見一大片亮晶晶的水，長長的蘆葦在風中輕輕搖擺。爺爺說：「今天我們要去找一群從很遠很遠的北方飛來過冬的客人。」",
-        "「是什麼客人呢？」{name}好奇地問。爺爺眨眨眼：「牠們有黑黑的臉，嘴巴像一支扁扁的湯匙，叫做黑面琵鷺。」{name}把背包背好，裡面有裝滿水的水壺、一小盒餅乾，還有爺爺準備的空袋子，專門用來裝垃圾。",
-        "祖孫倆沿著木頭步道走，{name}吃完餅乾，一陣風忽然吹來，把包裝紙吹走了！包裝紙在步道上翻滾，眼看就要飛進泥灘。{name}和爺爺快步追上去，{name}彎腰一抓，終於抓住了，把它收進垃圾袋裡。爺爺笑著豎起大拇指。",
-        "步道的盡頭是一間賞鳥屋，牆上有一排小小的窗戶。導覽員林阿姨輕聲說：「歡迎！這裡要小聲說話喔。鳥兒飛了好久好久才到這裡，需要好好休息和吃東西。」{name}點點頭，把聲音放得像小老鼠一樣輕。",
-        "林阿姨幫忙調好望遠鏡。{name}瞇起一隻眼睛往裡看，可是只看到水和泥巴。「牠們在哪裡呀？」爺爺悄悄說：「慢慢找，往右邊一點。」{name}把望遠鏡輕輕一轉，哇！好多白色的鳥站在淺水裡，黑黑的臉好清楚。",
-        "有幾隻黑面琵鷺把湯匙般的嘴巴伸進水裡，左右左右地掃來掃去，在找小魚和小蝦吃。還有一些把頭藏進翅膀裡，單腳站著打瞌睡。{name}小聲說：「牠們離我們好遠，可是看得好清楚！」林阿姨笑著說：「離遠一點，牠們才能安心。」",
-        "「為什麼牠們每年都來這裡？」{name}問。林阿姨說：「因為這片濕地的水很乾淨，有好多小魚小蝦。大家一起照顧它，鳥兒明年才會再回來。」{name}想起剛才那張包裝紙，輕輕摸了摸背包裡的垃圾袋，心裡暖暖的。",
-        "離開前，{name}坐在長椅上，打開畫本，畫了一隻黑臉、湯匙嘴的琵鷺，旁邊寫著：「明年見！我會幫忙讓濕地乾乾淨淨。」爺爺牽起{his}小手，祖孫倆帶著垃圾袋回家，只留下安安靜靜的濕地，和吃得飽飽的鳥兒。"
+        "冬天的早晨，{name}和媽媽坐車來到台南海邊的濕地。風吹過來，帶著一點鹹鹹的味道。媽媽說：「每年冬天，黑面琵鷺會從很遠很遠的北方飛來這裡休息，等天氣變暖再飛回去。」{name}睜大眼睛，好想快點見到牠們。",
+        "媽媽牽著{name}的手，走在長長的木頭步道上。步道兩旁是一大片亮晶晶的水，小螃蟹在泥巴上橫著走。忽然，一張糖果紙被風吹到{name}腳邊。{name}彎腰撿起來，摺好放進口袋，說：「等一下找到垃圾桶再丟。」媽媽笑著點點頭。",
+        "步道盡頭有一間小木屋，叫做賞鳥亭，牆上開著一排窄窄的窗戶。一位阿姨正貼著望遠鏡，手裡握著一個小小的計數器。「我是志工阿珠阿姨，」她輕聲說，「今天要數一數，今年冬天來了多少隻黑面琵鷺。」",
+        "阿珠阿姨把望遠鏡調低，讓{name}看。哇！遠遠的沙洲上，站著好多白白的鳥，臉是黑色的，嘴巴長長扁扁，像一支湯匙。牠們把頭藏進翅膀裡，只用一隻腳站著睡覺。{name}屏住呼吸，連腳步都放得好輕。",
+        "「你想幫我數小樹旁邊那一群嗎？」阿珠阿姨把計數器放在{name}手心，媽媽也靠過來陪著看。{name}從左邊開始，一隻按一下，喀、喀、喀。數到一半，有一隻琵鷺伸伸翅膀，換了位置。{name}不著急，從頭再數一次，一隻也沒漏掉。",
+        "「三十七隻！」{name}小聲的說。阿珠阿姨豎起大拇指：「你數得好仔細，也好安靜。我們說話輕輕的，牠們就能好好睡覺。這片濕地是大家的家，有鳥、有魚、有螃蟹，也有我們。」{name}點點頭，看見泥巴上一隻小螃蟹正忙著挖洞。",
+        "回到遊客中心，牆上有一塊好大的計數板。阿珠阿姨拿起筆，在小樹那一格寫下「37」，旁邊再寫上「{name}」。{name}看著自己的數字，心裡暖暖的。接著，{name}把口袋裡的糖果紙丟進垃圾桶。",
+        "傍晚，太陽把濕地染成橘紅色，媽媽和{name}準備回家了。走在步道上，{name}回頭一看，水還是亮亮的，琵鷺還在安心的睡，和來的時候一樣美。{name}輕輕揮揮手：「明年冬天，我還要來幫忙數你們喔！」"
       ],
       "en": [
-        "On a chilly winter morning, {name} and Grandpa arrived at the wetlands near Tainan. A wide sheet of shiny water stretched out ahead, and tall reeds swayed in the sea breeze. \"Today,\" said Grandpa, \"we're looking for some visitors who flew all the way from the far north.\"",
-        "\"Who are they?\" asked {name}. Grandpa winked. \"They have black faces and beaks shaped like flat spoons. They're called black-faced spoonbills.\" {name} put on a backpack holding a full water bottle, a small box of crackers, and an empty bag Grandpa had packed just for trash.",
-        "As they walked along the wooden path, {name} finished the crackers. Suddenly a gust of wind snatched the wrapper away! It tumbled down the path toward the mudflats. {name} and Grandpa hurried after it, and {name} bent down and grabbed it just in time. Into the trash bag it went. Grandpa gave a big thumbs-up.",
-        "At the end of the path stood a bird hide with a row of tiny windows. A guide named Ms. Lin whispered, \"Welcome! We use quiet voices here. The birds flew a very long way, and now they need to rest and eat.\" {name} nodded and spoke as softly as a little mouse.",
-        "Ms. Lin set up the telescope. {name} squinted through it but saw only water and mud. \"Where are they?\" Grandpa whispered, \"Take your time. Look a little to the right.\" {name} turned the telescope gently. Wow! Lots of white birds stood in the shallow water, their black faces easy to see.",
-        "Some spoonbills dipped their spoon-shaped beaks into the water and swept them side to side, hunting for tiny fish and shrimp. Others tucked their heads under their wings and dozed on one leg. \"They're so far away, but I can see them so well!\" whispered {name}. Ms. Lin smiled. \"Staying far away helps them feel safe.\"",
-        "\"Why do they come here every year?\" asked {name}. \"Because the water here is clean, with plenty of little fish and shrimp,\" said Ms. Lin. \"When everyone takes care of it, the birds come back again.\" {name} remembered the wrapper and patted the trash bag in the backpack, feeling warm inside.",
-        "Before leaving, {name} sat on a bench and drew a spoonbill with a black face and a spoon beak. Next to it, {name} wrote, \"See you next year! I'll help keep the wetlands clean.\" Grandpa took {his} hand, and they carried the trash bag home, leaving behind quiet wetlands and well-fed birds."
+        "One winter morning, {name} and Mom came to the wetlands by the sea near Tainan. The wind smelled a little salty. \"Every winter,\" Mom said, \"black-faced spoonbills fly here from far up north to rest until spring.\" {name} couldn't wait to see them.",
+        "Holding Mom's hand, {name} walked along a long wooden boardwalk. Shiny water spread out on both sides, and tiny crabs scuttled sideways across the mud. Then the wind blew a candy wrapper right to {name}'s feet. {name} picked it up, folded it, and tucked it away. \"I'll find a trash can later.\" Mom smiled.",
+        "At the end of the boardwalk stood a little wooden hut called a bird hide, with a row of narrow windows. A woman was peering through a telescope, holding a tiny clicker. \"I'm Auntie Ju, a volunteer,\" she whispered. \"Today we're counting how many spoonbills came this winter.\"",
+        "Auntie Ju lowered the telescope so {name} could look. Wow! On a faraway sandbar stood lots of white birds with black faces and long, flat bills shaped like spoons. They tucked their heads under their wings and slept standing on one leg. {name} held very still and stepped softly.",
+        "\"Would you like to count the group by the little tree?\" Auntie Ju placed the clicker in {name}'s hand, and Mom leaned close to watch. Starting on the left, {name} pressed once for each bird. Click, click, click. Halfway through, one spoonbill stretched and moved. {name} didn't hurry and started again from the beginning.",
+        "\"Thirty-seven!\" {name} whispered. Auntie Ju gave a thumbs-up. \"Such careful counting, and so quiet, too. When we speak softly, they can rest. This wetland is home to birds, fish, crabs, and us.\" {name} nodded and spotted a little crab busily digging a hole in the mud.",
+        "Back at the visitor center hung a giant count board. Auntie Ju wrote \"37\" in the box for the little tree, and beside it she wrote \"{name}.\" {name} felt warm inside. Then {name} dropped the candy wrapper into the trash can.",
+        "As evening fell, the sun painted the wetlands orange, and it was time to go home. On the boardwalk, {name} looked back. The water still sparkled, and the spoonbills still slept, just as lovely as before. {name} waved softly. \"Next winter, I'll come back and count you again!\""
       ]
     },
     "theme": "caring-for-nature",
     "guide": {
       "zh": {
         "questions": [
-          "包裝紙被風吹走時，{name}和爺爺做了什麼？為什麼這麼做很重要？",
-          "在賞鳥屋裡，大家為什麼要小聲說話、離鳥兒遠遠的？",
-          "我們在家附近或出去玩時，可以做哪些小事來照顧大自然？"
+          "糖果紙被風吹到腳邊時，{name}做了什麼？為什麼不丟在步道上？",
+          "在賞鳥亭裡，{name}為什麼要說話輕輕、腳步放慢？",
+          "如果你去公園或海邊玩，可以做哪一件小事，讓那裡和來的時候一樣美？"
         ],
-        "tip": "這個週末出門散步或玩耍時，帶一個小袋子裝自己的垃圾，回家前一起檢查：「我們把這裡留得跟來時一樣漂亮了嗎？」"
+        "tip": "這個星期出門散步時，帶一個小袋子，和孩子一起把自己的垃圾帶回家，回家後一起說：「我們讓那裡和來的時候一樣美！」"
       },
       "en": {
         "questions": [
-          "What did {name} and Grandpa do when the wind blew the wrapper away? Why did that matter?",
-          "Why did everyone use quiet voices and stay far from the birds in the bird hide?",
-          "What small things can we do near home or on outings to take care of nature?"
+          "What did {name} do when the candy wrapper blew over? Why not leave it on the boardwalk?",
+          "Why did {name} speak softly and step quietly in the bird hide?",
+          "When you visit a park or beach, what small thing could you do to leave it as beautiful as you found it?"
         ],
-        "tip": "This weekend, bring a small bag for your own trash when you go out, and before heading home, check together: \"Did we leave this place as beautiful as we found it?\""
+        "tip": "On a walk this week, bring a small bag and carry your own trash home together, then say, \"We left it as beautiful as we found it!\""
       }
     },
     "draft": true
@@ -26949,7 +26841,7 @@
         "媽媽走過來，看著紙山。「這些紙只用一次，就丟掉了。」{name}歪著頭想一想。「紙是從哪裡來的呀？」「很多紙是用樹做的喔。」{name}瞪大眼睛：「那大樹會不會很累？」媽媽笑了：「我們來試試別的方法吧！」",
         "媽媽打開抽屜，拿出幾條花手帕。還有一疊看完的舊報紙。「今年，我們用這些包禮物。」{name}眨眨眼睛，小聲地問：「手帕不是擦鼻涕的嗎？」媽媽哈哈大笑。「這幾條是洗乾淨的啦！」",
         "{name}拿出蠟筆，趴在桌上畫畫。舊報紙上多了雪人和星星。還有一隻圓滾滾的胖小鳥。小貓咪咪跳上桌，想踩蠟筆。{name}輕輕把咪咪抱下來。「咪咪乖，這是給爺爺的喔。」咪咪喵了一聲，乖乖躺在旁邊看。",
-        "媽媽教{name}折報紙。先把爺爺的新襪子放中間。兩邊折一折，再捲一捲。只要貼一小段膠帶就好。「看，報紙變成禮物了！」原本的新聞，現在都躲在雪人後面。{name}咯咯笑，好像在玩捉迷藏。",
+        "媽媽教{name}摺報紙。先把爺爺的新襪子放中間。兩邊摺一摺，再捲一捲。只要貼一小段膠帶就好。「看，報紙變成禮物了！」原本的新聞，現在都躲在雪人後面。{name}咯咯笑，好像在玩捉迷藏。",
         "接著輪到手帕了。{name}把手帕攤得平平的。放上一盒給奶奶的餅乾。四個角拉起來，打一個結。兩個角翹得高高的。「媽媽你看，像兔子耳朵！」媽媽拍拍手：「好可愛的兔子禮物！」咪咪伸出爪子，碰碰兔耳朵。",
         "聖誕節到了，大家圍著聖誕樹。爺爺打開報紙，看到胖小鳥。「這隻鳥好像我呀！」大家都笑了。奶奶拉一拉兔耳朵，手帕就鬆開了。拆完禮物，{name}把報紙放進回收箱。垃圾桶裡，幾乎空空的。",
         "奶奶把手帕摺好，還給{name}。「明年還可以再用喔！」{name}把手帕收進小盒子。窗外的麻雀在樹上啾啾叫。{name}對著大樹揮揮手。「大樹，明年我們也不浪費紙！」咪咪喵喵叫，好像也說好。"
@@ -26970,7 +26862,7 @@
       "zh": {
         "questions": [
           "{name}看到一大堆包裝紙時，媽媽想出了什麼新方法？",
-          "拆完禮物後，報紙和果皮各自被放到哪裡去了？",
+          "香蕉皮丟到哪裡？拆完禮物後，報紙又放到哪裡？",
           "我們家還有什麼東西，可以像手帕一樣再用一次？"
         ],
         "tip": "這個星期和孩子一起找一條舊手帕或布，練習綁出「兔子耳朵」，下次送禮物時就用它來包。"
@@ -26978,7 +26870,7 @@
       "en": {
         "questions": [
           "When {name} saw the big pile of wrapping paper, what new idea did Mom have?",
-          "After the gifts were opened, where did the newspaper and the banana peel go?",
+          "Where did the banana peel go? And after the gifts were opened, where did the newspaper go?",
           "What things in our home could we use again, just like the handkerchief?"
         ],
         "tip": "This week, find an old handkerchief or cloth with your child and practice tying \"bunny ears,\" then use it to wrap your next gift."
@@ -27257,60 +27149,6 @@
     "draft": true
   },
   {
-    "id": "respecting-differences-sign-language-song",
-    "style": "inspiring",
-    "ageBands": [
-      "6-8"
-    ],
-    "setting": "school",
-    "title": {
-      "zh": "{name}和米亞的手語聖誕歌",
-      "en": "{name} and Mia's Signing Christmas Song"
-    },
-    "paragraphs": {
-      "zh": [
-        "十二月到了，教室裡貼滿了雪花和星星。{name}的同學米亞聽不見聲音，她用手語說話，雙手動起來就像在跳舞。老師笑著宣布：「今年的聖誕表演，我們要一邊唱歌，一邊比手語！」大家都好期待。",
-        "第二天，米亞的媽媽來到教室。她一邊說話，一邊比手語，米亞在旁邊開心地點頭。媽媽說：「每個人說話的方式不一樣，有人用嘴巴，有人用雙手，都一樣棒。」她先教大家比「朋友」：兩根食指勾在一起，再翻過來勾一次。",
-        "{name}跟著比，可是手指老是勾錯邊，一下子還纏在一起。旁邊的阿哲噗哧一聲笑出來：「米亞的手好奇怪，好像在變魔術！」米亞低下頭，小手停在半空中。熱鬧的教室忽然變得好安靜。",
-        "{name}想起米亞平常總會把彩色筆借給大家。{name}走過去，坐在米亞身邊，對阿哲說：「這一點也不奇怪，這是米亞說話的方式。你看，她比得好漂亮。」接著，{name}慢慢伸出食指，請米亞再教一次。",
-        "米亞抬起頭，眼睛亮了起來。她輕輕握住{name}的手指，幫忙勾好，再翻過來。「朋友！」{name}開心地說。阿哲看了看，小聲地說：「對不起，可以也教我嗎？」米亞笑著點頭，三個人一起練習。",
-        "接下來要學「謝謝」：把指尖放在下巴，再往前送出去，像送出一份禮物。{name}回家後對著鏡子練，吃晚餐時比給媽媽看，睡覺前又對小熊比了好幾次。手不再僵硬，動作越來越順了。",
-        "聖誕表演那天，禮堂掛滿了亮晶晶的燈。全班站上舞台，一邊唱歌，一邊比手語。唱到「朋友」時，{name}和米亞一起勾起手指；唱到最後，大家把指尖從下巴送出去，對台下說「謝謝」。",
-        "歌聲停了，台下的爸爸媽媽高高舉起雙手，輕輕搖晃，像一片閃閃發光的小樹林。米亞的媽媽說，這就是手語的拍手。{name}看著米亞，兩個人都笑了，也一起舉起雙手搖呀搖，心裡暖暖的。"
-      ],
-      "en": [
-        "It was December, and the classroom was covered with paper snowflakes and stars. {name}'s classmate Mia was Deaf, and she talked with sign language. When she signed, her hands looked like they were dancing. \"This year,\" said the teacher, \"we'll sing and sign our Christmas song!\"",
-        "The next day, Mia's mom came to class. She talked and signed at the same time while Mia nodded happily. \"People talk in different ways,\" Mom said. \"Some use their voices, some use their hands, and both are wonderful.\" First, she taught the sign for \"friend\": hook two pointer fingers together, then flip and hook again.",
-        "{name} tried, but the fingers kept hooking the wrong way and even got tangled. Nearby, Ajay giggled. \"Mia's hands look so weird, like a magic trick!\" Mia looked down, and her hands stopped in the air. The busy classroom suddenly went quiet.",
-        "{name} remembered how Mia always shared her markers with everyone. {name} went over and sat right next to her. \"It's not weird,\" {name} told Ajay. \"It's how Mia talks. Look how beautiful her signs are.\" Then {name} held out a pointer finger and asked Mia to teach it again.",
-        "Mia looked up, and her eyes began to shine. She gently held {name}'s fingers, hooked them together, and flipped them over. \"Friend!\" {name} said with a big smile. Ajay watched, then said softly, \"Sorry. Can you teach me too?\" Mia nodded, and the three of them practiced together.",
-        "Next came \"thank you\": touch your fingertips to your chin, then move your hand forward, like giving a present. At home, {name} practiced in the mirror, signed it to Mom at dinner, and showed it to a teddy bear at bedtime. Little by little, the moves got smoother.",
-        "On the day of the Christmas show, the hall sparkled with twinkly lights. The whole class stood on stage, singing and signing together. At the word \"friend,\" {name} and Mia hooked their fingers. At the very end, everyone moved their fingertips from their chins to say \"thank you.\"",
-        "When the song ended, the moms and dads raised their hands high and waved them, like a sparkly little forest. Mia's mom smiled and said it was how you clap in sign language. {name} and Mia grinned at each other and waved their hands too, feeling warm inside."
-      ]
-    },
-    "theme": "respecting-differences",
-    "guide": {
-      "zh": {
-        "questions": [
-          "阿哲笑米亞的時候，{name}做了什麼？如果你是米亞，你會有什麼感覺？",
-          "你身邊有沒有人說話、吃飯或做事的方式跟你不一樣？你覺得那裡有什麼有趣的地方？",
-          "如果看到有朋友被笑，你可以怎麼幫忙？"
-        ],
-        "tip": "這個星期和孩子一起學會用手語比「朋友」和「謝謝」，每天找一個機會比給家人看。"
-      },
-      "en": {
-        "questions": [
-          "What did {name} do when Ajay laughed at Mia? How do you think Mia felt?",
-          "Do you know someone who talks, eats, or does things differently from you? What is interesting about it?",
-          "If you saw a friend being laughed at, what could you do to help?"
-        ],
-        "tip": "This week, learn the signs for \"friend\" and \"thank you\" together, and find one chance each day to sign them to someone in the family."
-      }
-    },
-    "draft": true
-  },
-  {
     "id": "respecting-differences-grandpas-taiwanese",
     "style": "cute",
     "ageBands": [
@@ -27503,6 +27341,24 @@
         "Just then, a breeze swirled by, and a small red leaf spun down and landed right on {name}'s notebook. It had five pointy tips and not a single hole. {name} carefully opened the notebook, laid the leaf inside, and pressed it flat. \"Now I can take the whole valley home!\" Mom and Dad smiled at each other."
       ]
     },
+    "guide": {
+      "zh": {
+        "questions": [
+          "聽到樹林裡「叩叩叩」的聲音時，你猜啄木鳥在樹皮裡找到了什麼？",
+          "如果你也走進那片白白的霧裡，你覺得摸起來像什麼？",
+          "如果你也有一本小筆記本，你最想把什麼東西夾進去帶回家？"
+        ],
+        "tip": "今晚關燈後，可以輪流小聲說出一種葉子的顏色，再說說它讓你們想到什麼。明天有空時，再一起撿一片葉子，夾進書裡壓平。"
+      },
+      "en": {
+        "questions": [
+          "When you heard the tap-tap-tap in the trees, what do you think the woodpecker found inside the bark?",
+          "If you walked into that soft white mist too, what do you think it would feel like?",
+          "If you had a little notebook too, what would you most like to press inside and bring home?"
+        ],
+        "tip": "After lights out tonight, take turns whispering a leaf color and what it reminds you of. Tomorrow, you could pick up a leaf together and press it flat inside a book."
+      }
+    },
     "draft": true
   },
   {
@@ -27513,28 +27369,46 @@
     ],
     "setting": "night_sky",
     "title": {
-      "zh": "{name}和十二顆流星",
-      "en": "{name} and the Twelve Shooting Stars"
+      "zh": "{name}和十四顆流星",
+      "en": "{name} and the Fourteen Shooting Stars"
     },
     "paragraphs": {
       "zh": [
-        "十二月中旬的夜晚，爸爸開車載著{name}，把城市的燈火遠遠甩在後面，來到郊外一片黑漆漆的草地。引擎一熄，四周萬籟俱寂，只剩風輕輕梳過枯草的沙沙聲。爸爸小聲說：「今晚是雙子座流星雨最熱鬧的時候喔。」{name}迫不及待地仰起頭，天上卻安安靜靜，一顆流星也沒有。",
-        "爸爸在草地上鋪好軟墊，又抖開兩條厚厚的毛毯，把{name}裹得像一捲暖呼呼的春捲。保溫瓶一打開，熱茶的香氣就飄了出來，白白的霧氣在手電筒的光裡慢慢打轉。{name}捧著杯子，小口小口地喝，暖意從指尖一路流到腳趾。兩人並肩躺下，靜靜望著滿天星斗。",
-        "等了好一會兒，{name}忍不住嘀咕：「流星是不是迷路了？」話才說完，一道光就慢吞吞地滑過天空。「第一顆！」{name}興奮地坐了起來。爸爸瞇眼一看，噗哧笑出聲：「那是飛機啦，你看，它還在眨紅燈呢。」{name}也笑了，又縮回毛毯裡，這次決定耐著性子，目不轉睛地等。",
-        "「流星到底是什麼呢？」{name}輕聲問。爸爸指著夜空說，那其實是太空裡細小的塵埃，有的比沙粒還小，衝進地球上空的時候會變得很燙，一下子就燒得發亮。「這麼小，卻那麼亮？」爸爸點點頭：「每年這個時候，地球都會穿過同一片塵埃帶，就像走進一場看不見的毛毛雨。」",
-        "忽然，一道銀白的光從雙子座附近劃開夜空，稍縱即逝。「一！」{name}屏住了呼吸。沒多久，又一道、再一道，有的短得像眨眼，有的拖著淡淡的綠尾巴。{name}一顆一顆慢慢數著：五、六、七……每數一顆，就在心裡悄悄許一個願，聲音也越來越輕，越來越軟。",
-        "第十二顆流星又長又亮，像有人拿粉筆在黑板上緩緩畫過一條線。{name}打了個大大的哈欠，眼皮重得像掛了小鉛塊。爸爸收好軟墊，把毛毯連同{name}一起抱進車裡，仔細扣好安全帶。「你許了什麼願呀？」爸爸問。{name}迷迷糊糊地說：「明年……還要跟爸爸一起來。」",
-        "車子慢慢開上回家的路，窗外的星星一顆一顆往後退。爸爸輕聲說：「好巧，剛才每看到一顆流星，我都許了同一個願：明年還要帶你來。」可是{name}已經聽不見了。毛毯裡傳來又輕又勻的呼吸，嘴角還掛著笑，好像夢裡正有第十三顆流星，悄悄劃過。晚安。"
+        "十二月中旬的夜晚，寒氣沁人。爸爸開著車，載著{name}離開燈火通明的城市，來到一片遼闊的田野。車燈一熄，四周頓時漆黑一片，只剩下風輕輕掠過枯草的沙沙聲。爸爸在草地上鋪好墊子，又把兩條厚毛毯裹在{name}身上，裹得像一顆圓滾滾的飯糰。{name}忍不住咯咯笑，呼出的白氣在黑暗中慢慢散開。",
+        "「流星呢？」{name}迫不及待地問，眼睛在天空裡東張西望。爸爸笑著說：「別急，眼睛要先跟黑夜交朋友。」於是兩人靜靜躺著，耐心等待。漸漸地，星星一顆接一顆冒出來，從稀稀落落變成密密麻麻，好像有人在黑絨布上撒了一把細鹽。遠處傳來一兩聲狗吠，又很快安靜下來。",
+        "爸爸舉起手指，在夜空中慢慢描畫。「看，那兩顆並肩的亮星，就是雙子座的雙胞胎星。今晚的流星，看起來都是從那裡出發的。」{name}瞇起眼睛，找了好半天，終於看見兩顆星星像手牽著手。「它們好像在說悄悄話。」{name}小聲說。爸爸點點頭：「也許在商量今晚要送我們幾顆流星吧。」",
+        "就在這時，一道銀白的光一閃而過，快得像有人劃亮了一根火柴。「哇！」{name}差點坐起來。爸爸說，流星其實是太空裡細小的塵埃，比沙粒還小，衝進空氣時摩擦發熱，燒出一道亮光。{name}從口袋裡掏出一張小卡片和一枝短鉛筆，鄭重其事地畫下第一條直線。",
+        "接下來，{name}不再東張西望，而是耐心地守著那對雙胞胎星附近。一道、兩道、三道……有的流星拖著長長的尾巴，有的只輕輕一眨眼。每看見一顆，{name}就在卡片上添一筆，四條直線再斜劃一條，湊成整整齊齊的一束。保溫瓶裡的熱可可冒著香氣，暖暖地流進肚子裡。",
+        "夜越來越深，風也停了。田野安靜得能聽見爸爸緩慢的呼吸聲。{name}的眼皮愈來愈重，鉛筆在手裡輕輕晃著。「十三……」{name}喃喃數著，毛毯好溫暖，星星好像也在打哈欠。後來是怎麼回到車上的，又是怎麼被抱進被窩的，{name}一點也想不起來了。",
+        "第二天早上，{name}拿出卡片仔細一數，竟然有十四條線！最後一條歪歪扭扭，像一條睡著的小蟲。「這條是誰畫的？」爸爸眨眨眼：「你閉上眼睛前，輕輕說了一聲『十四』，手就自己畫下去了。」{name}笑得合不攏嘴，把卡片貼在冰箱上。那天晚上睡覺前，{name}又看了它一眼，彷彿聽見雙胞胎星在說晚安。"
       ],
       "en": [
-        "On a cold night in mid-December, Dad drove {name} far past the glowing city to a wide, dark field. When the engine clicked off, everything went hushed. Only the wind whispered through the dry grass. \"Tonight is the peak of the Geminid meteor shower,\" Dad murmured. {name} tipped back eagerly to look up, but the sky stayed perfectly still. Not one shooting star.",
-        "Dad unrolled a soft mat on the grass and shook out two thick blankets. He bundled {name} up as snug as a burrito. When he opened the thermos, the smell of warm tea drifted out, and steam curled slowly through the flashlight beam. {name} took small, careful sips, feeling the warmth travel from fingertips all the way down to toes. Then they lay side by side, gazing up.",
-        "They waited, and waited some more. \"Maybe the meteors got lost,\" {name} grumbled. Just then, a light glided lazily across the sky. \"There's one!\" {name} cried, sitting bolt upright. Dad squinted and chuckled. \"That's an airplane, kiddo. See its red light blinking?\" {name} giggled and burrowed back under the blanket, deciding this time to wait patiently, eyes fixed on the sky.",
-        "\"What are meteors, really?\" {name} asked softly. Dad pointed upward. They were tiny specks of space dust, he explained, some smaller than a grain of sand. When they rushed into the air high above Earth, they got very hot and burned bright for a moment. \"Something that tiny can glow like that?\" Dad nodded. \"Every December, Earth passes through the same trail of dust, like walking into an invisible drizzle.\"",
-        "Suddenly, a silver streak sliced across the sky near the Gemini stars and vanished in a blink. \"One!\" {name} breathed. Soon came another, and another. Some were as quick as a wink; others trailed a faint green tail. {name} counted them one by one: five, six, seven… With each one came a quiet, secret wish, and {his} voice grew softer and softer.",
-        "The twelfth meteor was long and bright, as if someone had drawn a slow chalk line across a blackboard. {name} gave an enormous yawn. Eyelids felt as heavy as tiny weights. Dad rolled up the mat, carried {name}, blankets and all, to the car, and buckled the seatbelt snugly. \"What did you wish for?\" he asked. \"To come back next year… with you,\" {name} mumbled.",
-        "The car rolled gently onto the road home, and the stars slipped past the window one by one. \"Funny thing,\" Dad said quietly. \"Every time I saw a meteor, I made the very same wish: to bring you back next year.\" But {name} was already asleep, breathing slow and even, smiling as if a thirteenth shooting star were drifting through a dream. Goodnight."
+        "On a cold night in mid-December, Dad drove {name} away from the bright city to a wide, empty field. When he switched off the headlights, darkness poured over everything like ink. Only the wind whispered through the dry grass. Dad spread a mat on the ground and bundled {name} in two thick blankets, round as a dumpling. {name} giggled, and a puff of white breath drifted away.",
+        "\"Where are the shooting stars?\" {name} asked, eyes darting all over the sky. Dad chuckled. \"Patience. First your eyes have to make friends with the dark.\" So the two of them lay still and waited. Slowly the stars appeared, one, then ten, then hundreds, as if someone had scattered salt across black velvet. Far away a dog barked once, and then the night hushed again.",
+        "Dad raised a finger and traced the sky. \"See those two bright stars side by side? They're the twins of Gemini. Tonight's meteors all seem to start from there.\" {name} squinted and searched for a long time, until at last the pair appeared, like two friends holding hands. \"They look like they're whispering,\" {name} murmured. \"Maybe they're deciding how many meteors to send us,\" Dad said.",
+        "Just then, a silver streak flashed past, quick as a struck match. \"Whoa!\" {name} nearly sat straight up. Dad explained that a meteor is really a speck of space dust, smaller than a grain of sand, that zooms into our air, heats up, and burns into a line of light. {name} pulled out a small card and a stubby pencil and solemnly drew the very first mark.",
+        "After that, {name} stopped searching everywhere and watched patiently near the twins. One, two, three... Some meteors trailed long, glowing tails; others vanished in a blink. For each one, {name} added a mark, four straight lines and then a fifth slanting across, in neat little bundles. Warm cocoa from the thermos smelled sweet and sent a cozy glow all the way down.",
+        "The night grew deeper, and the wind fell silent. The field was so quiet that {name} could hear Dad's slow, steady breathing. {his} eyelids grew heavy, and the pencil wobbled. \"Thirteen...\" {name} mumbled. The blankets were so warm, and even the stars seemed to yawn. How they got back to the car, and how {name} ended up tucked in bed, became a soft, sleepy blur.",
+        "The next morning, {name} counted the card carefully. Fourteen marks! The last one was crooked, like a sleeping caterpillar. \"Who drew this one?\" Dad winked. \"Just before your eyes closed, you whispered 'fourteen,' and your hand drew it all on its own.\" {name} grinned and stuck the card on the fridge. That night at bedtime, {name} glanced at it once more and seemed to hear the twin stars whisper goodnight."
       ]
+    },
+    "guide": {
+      "zh": {
+        "questions": [
+          "在漆黑的田野裡，被毛毯裹得像飯糰一樣，你覺得會是什麼感覺？",
+          "那兩顆雙胞胎星好像在說悄悄話，你猜它們在聊些什麼？",
+          "如果十四顆流星裡有一顆專門為你而來，你想對它許什麼願望？"
+        ],
+        "tip": "今晚關燈後，和孩子靠在一起靜靜躺著，輪流小聲說出一個聽到的聲音，每說一個，就用指尖在對方手心輕輕畫一筆，看看睡著前能數到幾筆。"
+      },
+      "en": {
+        "questions": [
+          "What do you think it felt like to lie in the dark field, bundled up like a dumpling?",
+          "The twin stars looked like they were whispering. What do you imagine they were saying?",
+          "If one of the fourteen shooting stars came just for you, what wish would you make on it?"
+        ],
+        "tip": "Tonight, after the lights are off, lie close together and take turns whispering one quiet sound you can hear. For each sound, gently draw a mark on each other's palm with a fingertip and see how many you count before sleep comes."
+      }
     },
     "draft": true
   },
@@ -27553,7 +27427,7 @@
       "zh": [
         "冬天的早上，太陽暖暖的。{name}跟著阿公，走上山坡的小路。小路彎彎的，兩旁都是綠樹。「快到了嗎？」{name}問。阿公笑著指向前方：「你看，那就是我們的橘子園！」{name}走到阿公身邊，眼睛睜得好大。",
         "一排排橘子樹，站在山坡上。綠葉中間，掛滿圓圓的橘子。橘子亮亮的，像一盞盞小燈籠。風一吹，樹葉沙沙響。{name}深深吸一口氣，空氣裡有甜甜的香味。「好多橘子喔！」{name}開心地拍拍手。",
-        "阿公拿出一把小剪刀。剪刀的頭圓圓的，不會刺到人。「採橘子不能用力拉。」阿公說，「要剪短短的果蒂。」果蒂就是連著樹枝的小梗。阿公握住{his}小手，一起對準果蒂。喀嚓！一顆橘子落在{name}的手心。",
+        "阿公拿出一把小剪刀。剪刀的頭圓圓的，不會刺到人。「採橘子不能用力拉。」阿公說。他指著橘子上面連著樹枝的小梗，「從這裡剪，剪短短的。」阿公握住{his}小手，一起對準小梗。喀嚓！一顆橘子落在{name}的手心。",
         "{name}輕輕把橘子放進竹籃。「要像抱小貓一樣輕喔。」阿公說。橘子碰傷了，很快就會壞掉。{name}點點頭，又剪下一顆，再一顆。喀嚓、喀嚓！竹籃裡的橘子，慢慢變得滿滿的。",
         "忽然，{name}看到一顆最大的橘子。它掛得好高，踮起腳也摸不到。「阿公，我搆不到！」{name}喊。阿公伸出長長的手，輕輕把樹枝拉低。{name}對準果蒂，小心地剪。喀嚓！最大的橘子，穩穩地到手了。",
         "採累了，他們坐在樹下休息。{name}學阿公剝橘子，一片一片剝開皮。咬一口，酸酸甜甜的！橘子汁順著{his}下巴滴下來。阿公哈哈笑，拿手帕幫{name}擦一擦。枝頭的小鳥啾啾叫，好像也想吃。",
@@ -27563,13 +27437,31 @@
       "en": [
         "One winter morning, the sun felt warm. {name} walked up a hillside path with Grandpa. The path curved this way and that. Green trees stood on both sides. \"Are we almost there?\" {name} asked. Grandpa smiled and pointed. \"Look! There's our orange orchard!\"",
         "Rows of orange trees covered the hill. Round oranges hung between the green leaves. They glowed like little lanterns. The wind blew, and the leaves rustled softly. {name} took a deep breath. The air smelled sweet. \"So many oranges!\" {name} said, clapping happily.",
-        "Grandpa took out small scissors with round tips. \"Don't pull an orange,\" Grandpa said. \"Snip the stem instead.\" The stem is the tiny piece holding it to the branch. Grandpa held {his} hand, and they aimed together. Snip! An orange dropped into {name}'s palm.",
+        "Grandpa took out small scissors with round tips. \"Don't pull an orange,\" Grandpa said. He pointed to the tiny stem that held the orange to the branch. \"Snip right here instead.\" Grandpa held {his} hand, and they aimed together. Snip! An orange dropped into {name}'s palm.",
         "{name} laid the orange gently in the basket. \"Be gentle, like holding a kitten,\" said Grandpa. Bumped oranges spoil quickly. {name} nodded and snipped another. Then another! Snip, snip! Little by little, the basket filled up with bright oranges.",
         "Suddenly, {name} spotted the biggest orange of all. It hung very high. Even on tiptoe, {name} couldn't reach it. \"Grandpa, it's too high!\" Grandpa reached up and gently bent the branch down. {name} aimed and snipped carefully. Snip! The biggest orange was safe in hand.",
         "Tired from picking, they rested under a tree. {name} peeled an orange, just like Grandpa. One bite was sweet and a little sour! Juice dripped down {his} chin. Grandpa laughed and wiped it with his hankie. A bird chirped above. It wanted some too!",
         "Slowly, the sun slipped behind the hill. The sky turned orange too. Grandpa carried the basket. {name} held the biggest orange. On the way down, {name} said, \"We can't eat all these.\" \"What should we do?\" asked Grandpa. {name} thought. \"Let's share with our neighbors!\"",
         "At home, {name} and Grandpa knocked next door. Grandma Wang opened it and smiled. \"Oh, they smell lovely!\" Mr. Chen across the way got two oranges. Last, {name} gave Grandpa the biggest orange. Grandpa hugged {name} tight. \"This is the sweetest one today.\""
       ]
+    },
+    "guide": {
+      "zh": {
+        "questions": [
+          "剪下第一顆橘子，「喀嚓！」的時候，你覺得心裡怎麼樣？",
+          "那顆最大的橘子掛得好高，你覺得它有多大？用手比比看！",
+          "咬一口酸酸甜甜的橘子，你最喜歡吃什麼水果呢？"
+        ],
+        "tip": "今晚抱一抱，輕聲說「喀嚓、喀嚓」，聊聊故事裡最喜歡的一段。明天和{name}一起慢慢剝一顆橘子，聞聞香香的味道。"
+      },
+      "en": {
+        "questions": [
+          "When you snipped the first orange, how did it feel?",
+          "The biggest orange hung so high. How big do you think it was? Show me with your hands!",
+          "The orange was sweet and a little sour. What fruit do you like best?"
+        ],
+        "tip": "Tonight, cuddle up, whisper \"snip, snip,\" and share your favourite part of the story. Tomorrow, slowly peel an orange together with {name} and smell how sweet it is."
+      }
     },
     "draft": true
   },
@@ -27606,6 +27498,24 @@
         "Mom poured in cold milk. {name} stirred slowly, and the white milk turned pink. They each took a big sip. Now Mom had a pink milk mustache! {name} laughed and laughed. Out on the hills, the white strawberries were slowly turning red."
       ]
     },
+    "guide": {
+      "zh": {
+        "questions": [
+          "你最喜歡哪一顆草莓？紅紅圓圓的、大大的，還是像愛心的那顆？",
+          "如果你也有一顆愛心草莓，你想送給誰？",
+          "媽媽嘴邊的粉紅色鬍子，看起來像什麼呢？"
+        ],
+        "tip": "今晚關燈後，一起縮在被窩裡，假裝是睡午覺的白草莓，輕輕對彼此說：「你慢慢長大喔，晚安。」"
+      },
+      "en": {
+        "questions": [
+          "Which strawberry did you like best: the round shiny one, the giant one, or the heart one?",
+          "If you had a heart-shaped strawberry too, who would you give it to?",
+          "What did Mom's pink milk mustache look like to you?"
+        ],
+        "tip": "After lights out, curl up together under the covers like sleepy white strawberries, and whisper to each other, \"Take your time growing. Good night.\""
+      }
+    },
     "draft": true
   },
   {
@@ -27640,6 +27550,24 @@
         "Next stop, Grandma's rocking chair. \"Merry Christmas!\" Grandma gets a paper heart. Next stop, Grandpa is snoring. Snore, snore. \"Merry Christmas!\" Grandpa wakes up. He gets a paper snowflake. He nods like a reindeer. Everyone laughs.",
         "Wait, one more present! Who is it for? {name} hops out of the sleigh. \"Merry Christmas, Dad!\" Dad gets a paper reindeer. Dad hugs {name} tight. Rain still falls outside. Inside, it's warm and cozy."
       ]
+    },
+    "guide": {
+      "zh": {
+        "questions": [
+          "鈴鐺怎麼唱歌？你可以小小聲唱唱看嗎？",
+          "你想把哪個娃娃放進雪橇？",
+          "星星、愛心、雪花，你最喜歡哪一個？"
+        ],
+        "tip": "睡前抱著{name}，一起小小聲學爺爺「呼嚕，呼嚕」，再像馴鹿一樣輕輕點點頭。明天可以一起畫一隻紅鼻子馴鹿。"
+      },
+      "en": {
+        "questions": [
+          "How does the little bell sing? Can you sing it very softly?",
+          "Which toy would you put in the sleigh?",
+          "Star, heart, or snowflake: which one do you like best?"
+        ],
+        "tip": "At bedtime, cuddle {name} and whisper Grandpa's \"snore, snore\" together, then nod slowly like a sleepy reindeer. Tomorrow, you can draw a red-nosed reindeer together."
+      }
     },
     "draft": true
   },
@@ -27676,6 +27604,24 @@
         "Grandma Lin told them about Christmases long ago, when neighbors sang together and crowded into a little kitchen to bake gingerbread. The children listened, wide-eyed. When it was time to go, she set the card beside her tree. \"Come back next year!\" {name} nodded hard and hummed the song all the way home."
       ]
     },
+    "guide": {
+      "zh": {
+        "questions": [
+          "{name}要一個人唱第一句時，心砰砰跳，你覺得那是什麼感覺？",
+          "拜訪鄰居的時候，你最喜歡哪一層樓發生的事？",
+          "如果明年再去找林奶奶，你想在卡片上畫什麼？"
+        ],
+        "tip": "今晚關燈前，和孩子窩在一起，輕輕哼一首喜歡的歌，就像{name}回家路上那樣。明天可以一起畫一張小卡片，再慢慢想想要送給誰。"
+      },
+      "en": {
+        "questions": [
+          "When {name} had to sing the first line alone and {his} heart was thumping, what do you think that felt like?",
+          "When they visited the neighbors, which floor was your favorite part?",
+          "If you visited Grandma Lin again next year, what would you draw on the card?"
+        ],
+        "tip": "Tonight before lights out, cuddle up and softly hum a favorite song together, just like {name} on the way home. Tomorrow you could draw a little card together and take your time deciding who it's for."
+      }
+    },
     "draft": true
   },
   {
@@ -27709,6 +27655,24 @@
         "They sat together on the rug and opened the old letter in the lamplight. The handwriting was wobbly: \"I hope next year I'm brave enough to read aloud in front of everyone.\" {name} and Mom looked at each other and smiled. The new tin went gently onto the top shelf, and the old letter went under {his} pillow. The cocoa had cooled, Maomao began to purr, and even the wind grew quiet. {name} closed sleepy eyes and whispered, \"See you next year.\" Goodnight."
       ]
     },
+    "guide": {
+      "zh": {
+        "questions": [
+          "{name}想起小樂把海苔黏在門牙上，忍不住笑出聲。如果你也寫一封信給明年的自己，你會寫進哪個好朋友的哪件好笑小事？",
+          "{name}把下雨天、坐車時和睡前聽的歌都抄進信裡。你會抄下哪一首歌，聽到它時會想起什麼？",
+          "媽媽在書架後面發現去年的鐵盒時，你猜{name}心裡是什麼感覺？如果你也有一個鐵盒，你想放進什麼小東西？"
+        ],
+        "tip": "今晚關燈前，抱一抱，輕聲聊聊今年最想留住的一個小瞬間。明天再一起把它寫在小紙條上，放進一個盒子裡。"
+      },
+      "en": {
+        "questions": [
+          "{name} giggled remembering Lele with seaweed stuck to her tooth. If you wrote a letter to next year's you, which friend and which funny little moment would you put in it?",
+          "{name} wrote down the rainy-day song, the car-ride song, and the bedtime lullaby. Which song would you write down, and what does it remind you of?",
+          "When Mom found last year's tin behind the books, how do you think {name} felt? If you had a tin too, what small things would you put inside?"
+        ],
+        "tip": "Before lights out tonight, cuddle up and quietly share one little moment from this year you'd like to keep. Tomorrow, write it on a slip of paper together and tuck it into a box."
+      }
+    },
     "draft": true
   },
   {
@@ -27719,48 +27683,48 @@
     ],
     "setting": "city",
     "title": {
-      "zh": "{name}和發光的大馴鹿",
-      "en": "{name} and the Glowing Reindeer"
+      "zh": "{name}在燈光隧道裡的探險",
+      "en": "{name}'s Adventure in the Light Tunnel"
     },
     "paragraphs": {
       "zh": [
-        "聖誕節前的晚上，{name}和爸爸媽媽搭捷運來到城市的燈光節。廣場上掛滿星星燈，音樂叮叮噹噹響著，人多得像一條會流動的河。{name}興奮得踮起腳尖，好想馬上走進去看個清楚。",
-        "媽媽先停下來，指著入口旁一隻好大的發光馴鹿：「這裡人很多，如果走散了，我們就在馴鹿這裡會合。」爸爸也補充：「要是一時看不到我們，就先站著別動，我們會回來找你。」{name}抬頭看著馴鹿，用力點點頭。",
-        "「再來練習一次媽媽的電話。」媽媽說。{name}把那串數字一個一個念出來，念錯了就重來，最後一口氣念完了。媽媽笑著說：「需要幫忙的時候，可以找穿制服的工作人員，或是帶著小朋友的爸爸媽媽。」",
-        "一家人手牽手走進燈光隧道。頭頂的燈一下變藍、一下變紫，好像在海底散步。轉角有個會吹泡泡的雪人，{name}看得好入迷，不知不覺鬆開了媽媽的手，跟著飄起來的泡泡往前走了好幾步。",
-        "等{name}回過頭，身邊全是陌生的大衣和背包，怎麼找都看不到媽媽。心咚咚咚跳得好快，{name}好想鑽進人群裡去找。可是{he}深吸一口氣，想起爸爸的話，就在雪人旁邊停下腳步，站得穩穩的。",
-        "{name}站在原地左看右看。不遠處有一位姐姐穿著紅色制服，胸前別著寫著「安娜」的名牌，正在幫遊客指路。{name}鼓起勇氣走到她身邊，小聲說：「請問可以幫我嗎？我找不到媽媽了。」",
-        "安娜姐姐蹲下來，溫柔地問：「你記得媽媽的名字和電話嗎？」{name}點點頭，把練習過的數字清清楚楚念出來。安娜姐姐撥了電話，沒多久就笑了：「媽媽說她和爸爸在大馴鹿那裡等你，我陪你過去。」",
-        "大馴鹿在夜空下閃閃發亮，媽媽和爸爸正站在那裡揮手。{name}跑過去，被緊緊抱住。媽媽說：「你停下來，又找到工作人員幫忙，真棒。」{name}和安娜姐姐說謝謝，牽緊媽媽的手，一家人繼續去看燈。"
+        "聖誕節前的晚上，{name}和爸爸媽媽搭捷運來到城市廣場，參加聖誕燈光節。廣場上人好多，到處亮晶晶的。最遠的地方有一條長長的燈光隧道，閃著藍色、金色和粉紅色的光，像一條會發亮的大龍。",
+        "走進隧道前，媽媽蹲下來說：「我們先來練習一個探險規則。如果走散了，要怎麼做？」{name}想了想：「停下來，站在原地不亂跑！」爸爸點點頭：「然後呢？」「找掛著名牌的工作人員，或是帶著小孩的媽媽幫忙。」",
+        "媽媽笑著問：「那媽媽叫什麼名字？電話幾號？」{name}大聲說出媽媽的全名「林美華」，再一個數字一個數字，把手機號碼背了一遍。爸爸豎起大拇指：「探險隊員準備好了，出發！」{name}牽著媽媽的手，走進了光的隧道。",
+        "隧道裡好像星星都掉下來了。頭頂上有發光的雪花，旁邊有一隻會眨眼的燈光麋鹿。{name}看得入迷，忍不住放開媽媽的手，往麋鹿那邊靠近一步。等{he}回過頭來，身邊全是陌生的大衣和背包，媽媽和爸爸都不見了。",
+        "{name}的心怦怦跳，好想往前衝去找。可是剛才練習的規則跳進腦袋裡，{name}的雙腳像被釘住一樣，緊緊站在麋鹿旁邊。「停下來，站在原地。」{name}小聲說，深深吸一口氣，再慢慢吐出來，開始仔細往四周看。",
+        "就在麋鹿旁邊，有一位戴著紅帽子的姐姐，胸前掛著一張亮亮的名牌，上面寫著「工作人員 小雯」。{name}拉拉她的袖子說：「姐姐，我找不到媽媽了，可以幫我嗎？」小雯姐姐蹲下來，溫柔地說：「當然可以，你做得很好喔。」",
+        "「你知道媽媽的名字和電話嗎？」{name}點點頭，說出「林美華」，又把號碼一個一個背出來。小雯姐姐馬上撥電話：「林小姐您好，您的孩子在發光麋鹿這裡，我們一起等您。」掛上電話，她陪{name}數著頭頂上的雪花燈。",
+        "才數到第十二片雪花，就聽見熟悉的聲音：「{name}！」媽媽和爸爸急急忙忙從人群裡跑回來。媽媽緊緊抱住{name}：「你停在原地，還找對人幫忙，真是厲害的探險隊員！」大家向小雯姐姐說謝謝，然後手牽著手，一起走完閃閃發亮的隧道。"
       ],
       "en": [
-        "On the night before Christmas, {name} rode the train into the city with Mom and Dad to see the light festival. Star lights hung everywhere, music jingled, and the crowd moved like a big flowing river. {name} stood on tiptoe, eager to rush right in.",
-        "But Mom stopped first and pointed to a giant glowing reindeer by the gate. \"It's crowded tonight. If we get separated, we'll meet right here by the reindeer.\" Dad added, \"And if you can't see us, stand still. We'll come back for you.\" {name} nodded.",
-        "\"Let's practice my phone number one more time,\" said Mom. {name} said the numbers one by one, fixed a mistake, and then said them all in one go. Mom smiled. \"If you need help, look for a worker in a uniform, or a mom or dad with kids.\"",
-        "Holding hands, the family walked into a tunnel of lights. The lights turned blue, then purple, like strolling under the sea. Around a corner stood a snowman blowing bubbles. {name} was so amazed that {his} hand slipped from Mom's, and {he} followed the bubbles a few steps ahead.",
-        "When {name} turned around, there were only strangers' coats and backpacks. Mom was nowhere in sight. {name}'s heart thumped fast, and running into the crowd seemed tempting. Instead, {name} took a deep breath, remembered Dad's words, and stood very still beside the snowman.",
-        "Looking around from that spot, {name} noticed a young woman in a red uniform helping visitors. Her name badge said \"Anna.\" Feeling brave, {name} walked over to her and said quietly, \"Excuse me, can you help me? I can't find my mom.\"",
-        "Anna knelt down and asked gently, \"Do you know your mom's name and phone number?\" {name} nodded and said the practiced numbers clearly. Anna made the call, and soon she smiled. \"Your mom and dad are waiting by the big reindeer. I'll walk you there.\"",
-        "The reindeer sparkled against the night sky, and Mom and Dad were waving beside it. {name} ran over and got the biggest hug. \"You stopped, and you found a worker to help. Well done,\" said Mom. {name} thanked Anna, held Mom's hand tight, and the family went to see more lights."
+        "On a night just before Christmas, {name}, Mom, and Dad rode the train into the city for the Christmas Light Festival. The square was packed with people and sparkles everywhere. At the far end stood a long light tunnel, glowing blue, gold, and pink, like a shining dragon.",
+        "Before they went in, Mom crouched down. \"Let's practice an explorer rule. If we get separated, what do you do?\" {name} thought hard. \"Stop and stay right where I am!\" Dad nodded. \"And then?\" \"Ask a helper with a name badge, or a mom with kids.\"",
+        "Mom smiled. \"And what's my name and phone number?\" {name} said Mom's full name, Lin Meihua, then recited the phone number one digit at a time. Dad gave a thumbs-up. \"Our explorer is ready. Let's go!\" Holding Mom's hand, {name} stepped into the tunnel of light.",
+        "Inside, it looked as if the stars had fallen down. Glowing snowflakes hung overhead, and a light-up reindeer blinked its eyes. {name} was so amazed that {his} hand slipped out of Mom's to step closer. When {name} turned around, there were only strangers' coats and backpacks. Mom and Dad were gone.",
+        "{name}'s heart thumped. Running ahead to search felt so tempting. But the explorer rule popped into {his} head, and {name} planted both feet right beside the reindeer. \"Stop. Stay where you are,\" {name} whispered, breathing in deep and out slow, then looking carefully all around.",
+        "Right by the reindeer stood a young woman in a red hat. A bright badge on her coat said \"Staff: Wendy.\" {name} tugged her sleeve. \"Excuse me, I can't find my mom. Can you help?\" Wendy knelt down and said kindly, \"Of course. You did just the right thing.\"",
+        "\"Do you know your mom's name and phone number?\" {name} nodded, said \"Lin Meihua,\" and recited every digit. Wendy called right away. \"Hello, Ms. Lin, your child is safe with me by the glowing reindeer. We'll wait here for you.\" Then she and {name} counted the snowflake lights together.",
+        "They had only counted twelve snowflakes when a familiar voice called, \"{name}!\" Mom and Dad hurried out of the crowd. Mom hugged {name} tight. \"You stayed put and asked the right person. What a brave explorer!\" They thanked Wendy, then walked the rest of the sparkling tunnel hand in hand."
       ]
     },
     "theme": "getting-lost",
     "guide": {
       "zh": {
         "questions": [
-          "{name}找不到媽媽的時候，先做了什麼？為什麼站著不動很重要？",
-          "如果你在人很多的地方走散了，可以找誰幫忙？",
-          "你記得爸爸或媽媽的名字和電話嗎？可以念給我聽嗎？"
+          "{name}在隧道裡找不到媽媽時，先做了什麼？為什麼站在原地很重要？",
+          "如果你在人很多的地方看不到爸爸媽媽，你可以找誰幫忙？",
+          "你記得爸爸或媽媽的全名和電話號碼嗎？可以說說看嗎？"
         ],
-        "tip": "今晚和孩子玩「電話號碼接龍」，輪流念出爸媽的電話，直到能一口氣念完。下次出門前，也一起選好一個「會合地點」。"
+        "tip": "這個星期每天玩一次「電話號碼小考」：請孩子說出爸媽的全名和手機號碼，再一起演練「停下來、站好、找穿制服或掛名牌的人幫忙」。"
       },
       "en": {
         "questions": [
-          "What did {name} do first after losing sight of Mom? Why is standing still so helpful?",
-          "If you got separated from me in a busy place, who could you ask for help?",
-          "Do you know my name and phone number? Can you say them for me?"
+          "What did {name} do first after losing sight of Mom in the tunnel? Why was staying in one place a good idea?",
+          "If you couldn't see your grown-up in a busy place, who could you ask for help?",
+          "Do you know your mom's or dad's full name and phone number? Can you say them now?"
         ],
-        "tip": "Tonight, play a \"phone number relay\" where you take turns saying your number until your child can say it all in one go. Next time you go out, pick a meeting spot together before you go in."
+        "tip": "Play a quick \"phone number quiz\" once a day this week: have your child say your full name and phone number, then act out \"stop, stay put, and find someone in a uniform or with a name badge.\""
       }
     },
     "draft": true
@@ -27925,6 +27889,221 @@
           "When you feel angry, what words can you use to tell someone?"
         ],
         "tip": "Practice the plan once a day this week: stop, blow three slow 'hot soup' breaths, then say 'I'm angry because…'. When your child is really upset, breathe and count to three together first."
+      }
+    },
+    "draft": true
+  },
+  {
+    "id": "doctor-shots-cold-stethoscope-hello",
+    "style": "cute",
+    "ageBands": [
+      "2-4"
+    ],
+    "setting": "city",
+    "title": {
+      "zh": "{name}像小獅子說「啊——」",
+      "en": "{name} Says Ahh Like a Lion"
+    },
+    "paragraphs": {
+      "zh": [
+        "咳咳，咳咳。{name}咳嗽了。媽媽牽著{his}小手，走過熱鬧的大街。叭叭！公車開過去。「我們去看醫生喔。」媽媽說。診所就在街角。",
+        "候診室裡，有一個魚缸。小魚游來游去。{name}有一點擔心。聽診器會冰冰的嗎？小燈照耳朵，會怪怪的嗎？媽媽抱抱{him}：「我們一起看看。」",
+        "旁邊有個小男孩，叫樂樂。護士阿姨說：「樂樂，打針囉。」樂樂握緊爸爸的手。嗚哇！哭了一下下。「好了！」護士阿姨說。樂樂吸吸鼻子，笑了：「只有捏一下！」",
+        "護士阿姨貼上小熊貼紙。「這一針像盾牌，幫身體打敗細菌。」樂樂舉起手臂，好神氣！{name}看著，咯咯咯地笑了。",
+        "「{name}，輪到你囉！」林醫生笑咪咪。醫生拿起聽診器，放在手心裡。搓搓搓，搓搓搓。「搓一搓，暖一暖。」聽診器變暖暖的了。",
+        "「你先聽我的心跳。」{name}戴上聽診器。咚咚，咚咚！咚咚，咚咚！「醫生的心在跳舞！」{name}說。林醫生哈哈笑。換醫生聽{name}了。暖暖的，一點都不冰。",
+        "「吸——大口氣。吐——慢慢吐。」{name}的肚子，鼓得圓圓的。小燈照照耳朵，癢癢的。「張開嘴巴，說啊——」「啊——吼！」{name}像一隻小獅子。大家都笑了。",
+        "「今天不用打針喔。」林醫生說。「多喝溫開水，多休息，多睡覺。」「謝謝醫生！」{name}揮揮手。回到家，天黑了。{name}喝口溫開水，抱著小被被，呼呼睡著了。"
+      ],
+      "en": [
+        "Cough, cough! {name} has a cough. Mommy holds {his} hand. They walk down the busy street. Beep, beep! A bus rolls by. \"Let's see the doctor,\" says Mommy.",
+        "The waiting room has a fish tank. Little fish swim around. {name} feels a little worried. Will the stethoscope be cold? Will the ear light feel funny? Mommy hugs {him} tight.",
+        "A boy named Lele sits nearby. \"Time for your shot,\" says the nurse. Lele holds his daddy's hand. Waah! He cries a tiny bit. \"All done!\" Lele sniffs and smiles. \"Just a pinch!\"",
+        "The nurse gives Lele a bear sticker. \"Your shot is like a shield,\" she says. \"It helps your body fight germs.\" Lele lifts his arm. So strong! {name} giggles.",
+        "\"{name}, your turn!\" says Dr. Lin. She holds the stethoscope in her hands. Rub, rub, rub! \"Rub it warm, nice and warm.\" Now it feels cozy.",
+        "\"Listen to my heart first.\" Thump, thump! Thump, thump! \"Your heart is dancing!\" says {name}. Dr. Lin laughs. Now she listens to {name}. Warm, not cold at all!",
+        "\"Breathe in big. Breathe out slow.\" {name}'s tummy puffs up round. The little light tickles each ear. \"Now say ahh.\" \"Ahh... ROAR!\" Just like a lion! Everyone laughs.",
+        "\"No shot today,\" says Dr. Lin. \"Drink warm water. Rest and sleep lots.\" \"Thank you!\" says {name}. At home, evening comes. {name} sips warm water, hugs a blanket, and falls fast asleep."
+      ]
+    },
+    "theme": "doctor-shots",
+    "guide": {
+      "zh": {
+        "questions": [
+          "林醫生怎麼讓聽診器變暖暖的？",
+          "樂樂打針的時候握著誰的手？如果你有一點害怕，想握誰的手？",
+          "你可以像{name}一樣，說「啊——吼！」像小獅子嗎？"
+        ],
+        "tip": "今晚用玩具或湯匙玩「看醫生」遊戲，輪流當醫生聽心跳、說「啊——」；也可以練習一句話：「我可以害怕，我會握緊你的手。」"
+      },
+      "en": {
+        "questions": [
+          "How did Dr. Lin make the stethoscope warm?",
+          "Whose hand did Lele hold during his shot? Whose hand would you like to hold if you feel scared?",
+          "Can you say \"Ahh... ROAR!\" like a lion, just like {name}?"
+        ],
+        "tip": "Tonight, play \"doctor\" with a toy or spoon: take turns listening for heartbeats and saying \"ahh.\" Practice a phrase together: \"It's okay to feel scared, I'll hold your hand.\""
+      }
+    },
+    "draft": true
+  },
+  {
+    "id": "respecting-differences-party-food-choices",
+    "style": "inspiring",
+    "ageBands": [
+      "6-8"
+    ],
+    "setting": "school",
+    "title": {
+      "zh": "{name}和期末派對的小卡片",
+      "en": "{name} and the Party Picture Cards"
+    },
+    "paragraphs": {
+      "zh": [
+        "學期最後一天，教室裡好熱鬧。桌子拼成一張長長的餐桌，上面擺滿大家帶來的菜：香腸炒飯、炸雞塊、水餃、蔬菜捲，還有一大籃金黃的橘子。林老師拍拍手說：「期末派對開始囉！」{name}拿著盤子，開心地排進隊伍裡。",
+        "{name}夾了好多菜，回到座位時，看見隔壁的阿米娜盤子裡只有一小匙白飯。「妳不餓嗎？」{name}問。阿米娜小聲說：「我家信的宗教不吃豬肉。可是我分不出來哪些菜裡有豬肉，只好先拿白飯。」",
+        "坐在對面的阿哲探頭看了看，笑著說：「只吃白飯？好奇怪喔！」阿米娜的臉紅了，低下頭。{name}想了想，認真地說：「不奇怪呀，每個人家裡吃的東西本來就不一樣。」這時小禾也舉起手：「我只吃蔬菜，我也常常不知道該拿哪一盤。」",
+        "{name}看著長桌上的菜，心裡冒出一個點子：「如果每道菜前面都有小牌子，畫上裡面有什麼，大家就能自己選了！」小禾眼睛一亮：「有豬肉就畫一隻小豬！」阿米娜也抬起頭：「全是蔬菜的，就畫一片綠葉子。」",
+        "林老師聽了，笑著拿來彩色紙和蠟筆。{name}負責問：「這道菜是誰帶來的？裡面有什麼？」小禾一盤一盤寫菜名，阿米娜把小豬畫得圓滾滾的。{name}畫葉子時，第一片畫得歪歪扭扭，{he}擦掉重畫，第二片就漂亮多了。",
+        "阿哲走過來看了一會兒，有點不好意思地說：「我可以幫忙嗎？我知道雞塊是用雞肉做的。」{name}遞給他一支蠟筆：「好啊，那你畫一隻小雞！」沒多久，每道菜前面都立起一張可愛的小卡片，有小豬、小雞，也有綠葉子。",
+        "阿米娜拿著盤子，沿著長桌慢慢走，看著小卡片一道一道挑。她夾了蔬菜捲、玉米、雞塊和蛋餅；小禾也找到好幾盤畫著葉子的菜。其他同學都說：「有卡片真方便，一看就知道！」阿米娜的盤子很快就裝得滿滿的。",
+        "派對快結束時，阿米娜從籃子裡拿了一顆橘子，剝開來，香香的味道飄了出來。她把一半遞給{name}：「謝謝你們幫我。」{name}又分了幾瓣給小禾和阿哲。四個好朋友坐在一起，吃著甜甜的橘子，笑得好開心。"
+      ],
+      "en": [
+        "On the last day of the school year, the classroom buzzed with excitement. The desks were pushed into one long table, covered with sausage fried rice, chicken nuggets, dumplings, veggie rolls, and a big basket of mandarin oranges. \"Let the party begin!\" said Ms. Lin. {name} grabbed a plate and joined the line.",
+        "With a plate piled high, {name} sat down and noticed that Amina's plate held only a spoonful of plain rice. \"Aren't you hungry?\" {name} asked. Amina said softly, \"Because of our religion, my family doesn't eat pork. But I can't tell which dishes have pork in them, so I just took rice.\"",
+        "Across the table, Zhe leaned over and laughed. \"Only rice? That's so weird!\" Amina's cheeks turned pink, and she looked down. {name} thought for a moment and said, \"It's not weird. Every family eats different things.\" Then Ho raised a hand. \"I only eat vegetables. I never know which dishes I can take either.\"",
+        "{name} looked along the long table, and an idea popped up. \"What if every dish had a little card with a picture of what's inside? Then everyone could choose!\" Ho's eyes lit up. \"A little pig for pork!\" Amina lifted her head. \"And a green leaf for dishes that are all vegetables.\"",
+        "Ms. Lin smiled and brought colored paper and crayons. {name} went around asking, \"Who brought this dish? What's in it?\" Ho wrote the name of each dish, and Amina drew round, chubby pigs. {name}'s first leaf came out crooked, so {he} erased it and tried again. The second leaf looked much better.",
+        "Zhe wandered over and watched for a while. \"Can I help?\" he asked a little shyly. \"I know the nuggets are made of chicken.\" {name} handed him a crayon. \"Sure! You can draw a little chick!\" Soon a cheerful card stood in front of every dish: pigs, chicks, and green leaves.",
+        "Amina carried her plate slowly along the table, reading each card. She chose veggie rolls, corn, chicken nuggets, and egg pancakes. Ho found lots of dishes with leaves. Other classmates said, \"These cards are so handy! You can tell right away!\" Before long, Amina's plate was full.",
+        "As the party came to an end, Amina took a mandarin orange from the basket and peeled it. A sweet smell floated up. She handed half to {name}. \"Thank you all for helping me.\" {name} shared a few pieces with Ho and Zhe. The four friends sat together, eating sweet orange slices and smiling."
+      ]
+    },
+    "theme": "respecting-differences",
+    "guide": {
+      "zh": {
+        "questions": [
+          "阿哲說「好奇怪」的時候，{name}說了什麼？如果你看到有人被笑，你會怎麼做？",
+          "阿米娜、小禾和你吃的東西有什麼不一樣？你覺得大家吃得不一樣，有什麼有趣的地方？",
+          "你可以想一個辦法，讓班上每個人都能一起玩或一起吃嗎？"
+        ],
+        "tip": "這週吃飯時，和孩子聊聊一位朋友或家人喜歡吃、不吃的東西，一起畫一張小圖卡，練習說「原來你喜歡這個，好特別！」"
+      },
+      "en": {
+        "questions": [
+          "What did {name} say when Zhe called Amina's plate weird? What would you do if you saw someone being laughed at?",
+          "How are the foods Amina, Ho, and you eat different? What's interesting about people eating in different ways?",
+          "Can you think of a way to help everyone in your class join in a game or a meal?"
+        ],
+        "tip": "At a meal this week, talk with your child about what a friend or relative likes or doesn't eat, draw a little picture card together, and practice saying, \"Oh, you like that? How interesting!\""
+      }
+    },
+    "draft": true
+  },
+  {
+    "id": "winter-alishan-sea-of-clouds-sunrise",
+    "style": "adventure",
+    "ageBands": [
+      "6-8"
+    ],
+    "setting": "mountain",
+    "title": {
+      "zh": "{name}的阿里山日出",
+      "en": "{name}'s Alishan Sunrise"
+    },
+    "paragraphs": {
+      "zh": [
+        "天還黑漆漆的，鬧鐘就「鈴鈴鈴」響了起來。{name}揉揉眼睛，聽見媽媽小聲說：「起床囉，我們要去阿里山看日出！」爸爸替大家拿出毛線帽和手套，阿嬤則把一個保溫瓶裝進背包裡，神祕地眨眨眼睛說：「這是等一下的寶貝。」",
+        "他們跟著好多人走到小小的車站。一列紅色的森林小火車已經在等著，車燈亮亮的，像一隻剛睡醒的小動物。{name}牽著爸爸的手上車，坐在窗邊。火車「嘟——」一聲出發了，一彎又一彎地往山上慢慢爬，窗外的大樹黑黑的，好像還在打瞌睡。",
+        "「我們要去哪裡呀？」{name}問。阿嬤指著窗外說：「去祝山的觀日平台，那裡可以看到太陽從玉山後面爬起來。」火車搖搖晃晃，{name}的眼皮也跟著越來越重。可是一想到太陽，{he}又立刻坐得直直的，靠近冰涼的玻璃往外看。",
+        "到了山頂，冷風呼呼地吹過來。平台上已經站滿了人，大家都穿得圓滾滾的，安安靜靜地望著東邊。{name}緊緊跟在媽媽身邊，一張開嘴巴，就呼出一小朵白白的雲。「你看，我也會變出雲耶！」{name}笑著說，看著小白雲慢慢飄走。",
+        "可是天空還是灰灰的，太陽一點也沒有要出來的樣子。{name}的腳趾冷冰冰的，忍不住小聲問：「太陽是不是睡過頭了？」爸爸把{name}摟進溫暖的懷裡，教{him}原地輕輕跳一跳，再搓搓手。旁邊一位老爺爺笑著說：「再等一下下，它就快醒來囉。」",
+        "慢慢地，遠方的山邊出現一條細細的粉紅色，像有人用彩色筆輕輕畫了一筆。粉紅色越變越寬，又染上了橘色和金色。{name}往下一看，忍不住「哇」了一聲——山腳下鋪滿白白軟軟的雲，像一片安靜的大海，一座座山頂就像海上的小島。",
+        "突然，金色最亮的地方冒出一個小小的光點，接著，圓圓的太陽「咻」地跳了出來！「出來了！出來了！」{name}高高舉起雙手歡呼，平台上的人也一起拍手。陽光照在雲海上，閃閃發亮，剛才的寒冷好像一下子都被趕跑了。",
+        "這時，阿嬤打開那個保溫瓶，倒出一杯熱騰騰的薑茶，先輕輕吹了吹，才遞給{name}。{name}雙手捧著杯子，小口小口地喝，甜甜辣辣的味道一路暖到肚子裡。{he}靠在阿嬤身邊，看著金色的雲海說：「阿嬤，明天我還要早起！」大家都笑了。"
+      ],
+      "en": [
+        "It was still dark when the alarm went ring-ring-ring. {name} rubbed sleepy eyes and heard Mom whisper, \"Time to get up! We're going to watch the sunrise on Alishan.\" Dad passed out woolly hats and gloves for everyone. Grandma tucked a thermos into her bag and winked. \"A treasure for later.\"",
+        "They walked with lots of other people to a tiny station. A little red forest train was waiting, its headlights glowing like the eyes of a friendly animal just waking up. {name} held Dad's hand, climbed aboard, and took a window seat. Toot! The train wound slowly up the mountain, curve after curve. Outside, the big dark trees still looked sleepy, as if they were dozing.",
+        "\"Where are we going?\" {name} asked. Grandma pointed out the window. \"To the lookout on Zhushan. From there, we can watch the sun climb up behind Jade Mountain.\" The train rocked gently, and {his} eyelids began to droop. But thinking of the sun, {name} sat up straight and peered through the chilly glass.",
+        "At the top, an icy wind whooshed past. The lookout was already crowded with people bundled up round as dumplings, all quietly facing east. {name} stayed close beside Mom. With every breath, a little white cloud puffed out. \"Look, I can make clouds too!\" {name} giggled, watching one drift away.",
+        "But the sky stayed gray, and the sun didn't show up at all. {name} wiggled frosty toes and whispered, \"Did the sun sleep in?\" Dad pulled {name} into a warm hug and showed {him} how to hop in place and rub gloved hands together. An old man nearby smiled. \"Just a little longer. It's almost awake.\"",
+        "Slowly, a thin pink line appeared along the faraway mountains, as if someone had drawn it with a crayon. The pink grew wider, then turned orange and gold. {name} looked down and gasped. Below them lay a soft white sea of clouds, and the mountaintops poked through like tiny islands.",
+        "Suddenly, a bright dot peeked out where the gold shone most. Then the round sun popped right up! \"There it is! There it is!\" {name} cheered, arms high in the air. Everyone on the lookout clapped. Sunlight sparkled across the sea of clouds, and the cold seemed to melt away.",
+        "Grandma opened the thermos and poured a cup of steaming ginger tea. She blew on it gently before handing it to {name}. Holding the cup with both hands, {name} took small sips. Sweet and spicy, it warmed all the way down. \"Grandma, can we get up early again tomorrow?\" Everyone laughed."
+      ]
+    },
+    "guide": {
+      "zh": {
+        "questions": [
+          "火車窗外的大樹好像還在打瞌睡，你覺得它們正在做什麼夢？",
+          "{name}呼出一小朵白白的雲，你覺得那朵小雲會飄到哪裡去？",
+          "阿嬤的保溫瓶裡藏著熱薑茶，如果換你帶一個「等一下的寶貝」上山，你想裝什麼？"
+        ],
+        "tip": "今晚關燈後，和孩子依偎在一起，輪流小聲說出一種日出的顏色，再閉上眼睛想像太陽慢慢從雲海後面爬起來。"
+      },
+      "en": {
+        "questions": [
+          "The trees outside the train window seemed to be dozing. What do you think they were dreaming about?",
+          "When {name} puffed out a little white cloud, where do you think it floated off to?",
+          "Grandma's thermos hid warm ginger tea. If you could bring a secret treasure up the mountain, what would you pack?"
+        ],
+        "tip": "After lights out tonight, snuggle close and take turns whispering one sunrise color each, then close your eyes and imagine the sun slowly rising over a sea of clouds."
+      }
+    },
+    "draft": true
+  },
+  {
+    "id": "tidying-toys-coat-hook-mittens",
+    "style": "cute",
+    "ageBands": [
+      "2-4"
+    ],
+    "setting": "home",
+    "title": {
+      "zh": "{name}的手套回家了",
+      "en": "{name}'s Mittens Go Home"
+    },
+    "paragraphs": {
+      "zh": [
+        "冬天來了，好冷喔！{name}有一件外套、一頂帽子，還有兩隻手套。穿上它們，暖呼呼！",
+        "回到家，{name}脫呀脫。外套飛到沙發上，咻！帽子掉到地板上，咚！一隻手套在椅子下。一隻手套在玩具箱旁。到處都是，好亂喔！",
+        "每天都這麼亂。小貓球球鑽進帽子裡。{name}咯咯笑：「帽子變成貓咪床了！」",
+        "有一天早上，要出門了。外套？有。帽子？有。可是手套少了一隻！{name}和爸爸找呀找。",
+        "沙發下面？沒有。床底下？有了！原來是球球叼去的。手套灰灰的。「哈啾！」爸爸打噴嚏。",
+        "拍一拍，手套乾淨了，也沒有破。晚上，爸爸裝了掛鉤。掛鉤低低的，在門邊。旁邊貼了圖片。「這是它們的家喔！」還有一個小夾子，給{name}。",
+        "爸爸唱起整理歌：「外套外套，掛上去！」{name}掛好了。「帽子帽子，掛旁邊！」{name}掛好了。「手套手套，夾夾夾！」喀嚓！兩隻手套手牽手。{name}說：「積木也回家！」地上的積木，一塊一塊，排隊回到箱子裡。小火車也開回玩具箱。",
+        "第二天早上，東西都在家，乾乾淨淨。{name}第一個到門口！「爸爸，快來！」球球說：「喵～」"
+      ],
+      "en": [
+        "Winter is here. So cold! {name} has a coat, a hat, and two mittens. Warm and snug!",
+        "Back home, {name} takes them off. The coat flies to the sofa. Whoosh! The hat drops to the floor. Plop! One mitten hides under a chair. One sits by the toy box. What a mess!",
+        "Every day, the same mess. Then Puff the kitten curls up in the hat. \"My hat is a kitty bed!\" {name} giggles.",
+        "One morning, it is time to go out. Coat? Here. Hat? Here. But one mitten is missing! {name} and Dad look and look.",
+        "Under the sofa? No. Under the bed? Yes! Puff carried it there. The mitten is dusty. \"Achoo!\" sneezes Dad.",
+        "Pat, pat! The mitten is clean, and not torn. That night, Dad puts up a hook. It is low, by the door. Pictures go next to it. \"This is their home,\" says Dad. And a little clip for {name}!",
+        "Dad sings a tidy song. \"Coat, coat, up you go!\" {name} hangs it up. \"Hat, hat, on the hook!\" {name} hangs it too. \"Mittens, mittens, clip, clip, clip!\" Click! Now they hold hands. \"Blocks, go home too!\" says {name}. One by one, the blocks march back into their box. The little train chugs into the toy box too.",
+        "Next morning, everything is home and ready! {name} is at the door first. \"Come on, Dad!\" \"Meow!\" says Puff."
+      ]
+    },
+    "theme": "tidying-toys",
+    "guide": {
+      "zh": {
+        "questions": [
+          "手套不見的時候，{name}和爸爸在哪裡找到它？",
+          "爸爸和{name}一邊唱歌一邊做什麼？你想唱什麼整理歌？",
+          "你的玩具都住在哪裡？哪一個玩具最需要一個家？"
+        ],
+        "tip": "今晚收玩具時，和孩子一起編一句簡單的整理歌，例如「積木積木，回家囉！」，每天睡前唱一次。"
+      },
+      "en": {
+        "questions": [
+          "When the mitten was missing, where did {name} and Dad find it?",
+          "What did Dad and {name} do while they sang? What tidy song would you sing?",
+          "Where do your toys live? Which toy needs a home the most?"
+        ],
+        "tip": "Tonight, make up a tiny tidy-up song together, like \"Blocks, blocks, go home!\", and sing it each evening before bed."
       }
     },
     "draft": true

@@ -3558,15 +3558,7 @@
     "ageBands": ["6-8"],
     "style": "adventure",
     "setting": "city",
-    "premise": "The family visits a crowded Christmas light festival in the city. Before going in, they choose a meeting spot, the giant glowing reindeer, and {name} practices Mom's phone number. In the crowd {name} lets go of Mom's hand and cannot see her. {name} stops and stays put, then asks a staff member with a name badge for help. The staff call Mom, and they meet again by the reindeer."
-  },
-  {
-    "id": "strangers-mall-claw-machine-coins",
-    "theme": "strangers",
-    "ageBands": ["6-8"],
-    "style": "adventure",
-    "setting": "city",
-    "premise": "At a shopping mall, {name} watches the claw machines while Dad waits in a line a few steps away. A man {name} does not know offers free coins and says there is a better machine around the corner. {name} says, \"No thank you, I have to ask my dad,\" and walks straight back to Dad. Dad hugs {name} and they talk about the rule: never go anywhere with someone without asking your grown-up first."
+    "premise": "The family visits a crowded Christmas light festival with a long glowing light tunnel. First they practice the rule: if we get separated, stop and stay right where you are, then ask a staff member with a name badge or a mom with kids. Inside the tunnel {name} lets go of Mom's hand and cannot see her. {name} stops, stays put, and asks a staff member, who calls Mom. Mom hurries back to {name}."
   },
   {
     "id": "windows-balcony-foggy-window-drawing",
@@ -3617,14 +3609,6 @@
     "premise": "In cold season everyone in the family sneezes. {name} learns the sneeze plan: sneeze into the elbow or a tissue, throw the tissue in the bin, then wash hands with soap. Dad shows why with a little glitter on his hand that spreads to cups and toys. Washing makes the glitter go away. {name} teaches the plan to Grandma."
   },
   {
-    "id": "doctor-shots-ear-check-cold",
-    "theme": "doctor-shots",
-    "ageBands": ["2-4"],
-    "style": "cute",
-    "setting": "city",
-    "premise": "{name} has a cold and visits the doctor. {name} is scared of the small ear flashlight and the wooden tongue stick. The doctor lets {name} look into Teddy's ear first and say \"ahh\" with Teddy. Then it is {name}'s turn. It does not hurt at all, and the doctor says {name} will feel better soon with rest and warm water."
-  },
-  {
     "id": "dentist-xray-superhero-cape",
     "theme": "dentist",
     "ageBands": ["6-8"],
@@ -3662,7 +3646,7 @@
     "ageBands": ["2-4"],
     "style": "cute",
     "setting": "city",
-    "premise": "Every morning {name} rides the elevator in the apartment building with Mom. {name} is shy with the neighbors. Mom and {name} practice elevator manners: let people come out first, hold the door button for others, and say \"Good morning.\" One day {name} holds the door for the old man from upstairs and says good morning all alone."
+    "premise": "Each morning {name} rides the building's elevator with Mom, feeling shy with neighbors. Inside, {name} stands still and holds Mom's hand. Mom shows elevator manners: wait for people to come out first, press the door-open button for others, and say \"Good morning.\" One day an old neighbor with a shopping cart is slow to get in. {name} presses the door-open button and says good morning all alone."
   },
   {
     "id": "manners-year-end-restaurant-dinner",
@@ -3718,7 +3702,7 @@
     "ageBands": ["6-8"],
     "style": "adventure",
     "setting": "sea",
-    "premise": "In winter {name} and Grandpa visit wetlands near Tainan, where black-faced spoonbills come from far away. They use a telescope from the bird hide, keep quiet voices and stay far away so the birds can rest and eat. A guide explains that the birds need clean wetlands. {name} draws a spoonbill and promises to help keep the wetlands clean."
+    "premise": "In winter {name} and Mom visit wetlands near Tainan, where black-faced spoonbills rest after flying from far away. In the bird hide, a volunteer is doing the winter bird count with a little clicker. {name} watches quietly through the telescope and helps count the white birds sleeping on one leg, click by click. At the visitor center, the volunteer writes {name}'s number on the big count board."
   },
   {
     "id": "caring-for-nature-cloth-gift-wrap",
@@ -3769,14 +3753,6 @@
     "premise": "{name} promised to help Grandpa at his vegetable stall at the Saturday morning market. Then a friend invites {name} to a party at the same time. {name} keeps the promise, tells the friend honestly, and asks to come to the party later. At the market {name} helps weigh vegetables, and later still has fun at the party."
   },
   {
-    "id": "respecting-differences-sign-language-song",
-    "theme": "respecting-differences",
-    "ageBands": ["6-8"],
-    "style": "inspiring",
-    "setting": "school",
-    "premise": "A classmate in {name}'s class is Deaf and talks with sign language. For the class Christmas show, the classmate's mom teaches everyone to sign a song. {name} finds it hard at first, but learns to sign \"friend\" and \"thank you.\" On stage the whole class sings and signs together, and the audience waves their hands to clap."
-  },
-  {
     "id": "respecting-differences-grandpas-taiwanese",
     "theme": "respecting-differences",
     "ageBands": ["4-6"],
@@ -3812,7 +3788,7 @@
     "ageBands": ["8-10"],
     "style": "bedtime",
     "setting": "night_sky",
-    "premise": "In mid-December {name} and Dad go to a dark field outside the city to watch the Geminid meteor shower. Wrapped in blankets with warm tea, they lie on a mat and wait. Dad explains that meteors are tiny bits of space dust burning in the sky. {name} counts twelve shooting stars before falling asleep in the car on the way home."
+    "premise": "In mid-December {name} and Dad visit a dark field outside the city for the Geminid meteor shower. Wrapped in blankets, they find the twin stars of Gemini, where the meteors seem to start. Dad explains that meteors are tiny bits of space dust burning up. {name} makes a tally mark for each shooting star on a small card. The next morning, the card with fourteen marks goes on the fridge."
   },
   {
     "id": "winter-orange-orchard-picking",
@@ -3848,5 +3824,36 @@
     "style": "bedtime",
     "setting": "home",
     "premise": "On the last nights of the year, {name} writes a letter to the future self who will open it next December. {name} writes about best friends, favorite songs, a hard thing that got easier, and a wish. With Mom, {name} puts the letter, a photo and a ticket stub in a tin box and hides it on the top shelf, to open next year."
+  },
+  {
+    "id": "doctor-shots-cold-stethoscope-hello",
+    "theme": "doctor-shots",
+    "ageBands": ["2-4"],
+    "style": "cute",
+    "setting": "city",
+    "premise": "{name} has a cough and visits the clinic. {name} worries about the cold stethoscope and the little ear light. The doctor rubs the stethoscope in her hands to warm it and lets {name} listen to the doctor's own heart first: thump, thump. Then {name} takes big breaths for the doctor and says \"ahh\" like a lion. No shot today, only rest, warm water and lots of sleep."
+  },
+  {
+    "id": "respecting-differences-party-food-choices",
+    "theme": "respecting-differences",
+    "ageBands": ["6-8"],
+    "style": "inspiring",
+    "setting": "school",
+    "premise": "At the class year-end party, {name} notices that a classmate's plate is almost empty. The classmate explains that their family does not eat pork because of their religion, and another friend eats only vegetables. {name} and friends make little picture labels for each dish, like a pig or a leaf, so everyone can choose. The classmate's plate fills up, and they share a mandarin orange."
+  },
+  {
+    "id": "winter-alishan-sea-of-clouds-sunrise",
+    "ageBands": ["6-8"],
+    "style": "adventure",
+    "setting": "mountain",
+    "premise": "On a winter trip to Alishan, {name}'s family wakes up in the dark, puts on hats and gloves, and rides the little forest train up the mountain to watch the sunrise. They wait with many people in the cold, breathing little clouds. Slowly the sky turns pink and gold over a white sea of clouds below. {name} cheers when the sun pops up, then warms up with Grandma's thermos of ginger tea."
+  },
+  {
+    "id": "tidying-toys-coat-hook-mittens",
+    "theme": "tidying-toys",
+    "ageBands": ["2-4"],
+    "style": "cute",
+    "setting": "home",
+    "premise": "In winter {name} has a coat, a hat and two mittens. Every day they end up on the floor and the sofa, and one morning a mitten is missing when it is time to go out. Dad puts a low hook by the door with a picture of each thing. {name} learns to hang the coat, put the hat on top, and clip the mittens together. The next morning everything is ready, and {name} is out the door first."
   }
 ]

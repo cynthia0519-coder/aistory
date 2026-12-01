@@ -1,5 +1,5 @@
 # 排第六波節目表：python3 docs/production/wave6-plan.py（在 repo 根目錄跑），輸出 docs/production/wave6-production.json
-# 2027-11-01～12-30 的週一、三、四、六、日（週二、五是故事庫對話的集數），43 集：42 則 2026-12-01 新寫＋已上架沒做過節目的 sea-lighthouse-keeper-grandma
+# 2027-11-01～12-30 的週一、三、四、六、日（週二、五是故事庫對話的集數），43 集全部 2026-12-01 新寫（sea-lighthouse-keeper-grandma 和燈塔貓太像、陌生人主題題材用盡，都沒排）
 # 日期手動排：11 月入冬（電暖器、天黑早、寒流）、黑面琵鷺與橘子園放 11 月上旬、12 月楓紅與大湖草莓、雙子座流星雨 12/13、聖誕相關放 12/16–12/25、年終大掃除與跨年放最後一週；安全類不連排
 import json,re,datetime,collections
 s={x['id']:x for x in json.load(open('apps/client/public/library/stories.json'))}
@@ -17,12 +17,12 @@ ORDER='''11-01 courage-first-salon-haircut
 11-17 earthquake-bedtime-shake
 11-18 fear-of-dark-five-oclock-sunset
 11-20 honesty-board-game-extra-step
-11-21 doctor-shots-ear-check-cold
+11-21 doctor-shots-cold-stethoscope-hello
 11-22 medicine-not-a-doctor-kit-toy
 11-24 keeping-promises-saturday-market-helper
 11-25 trying-food-turnip-cake-crispy-edge
 11-27 manners-elevator-good-morning
-11-28 strangers-mall-claw-machine-coins
+11-28 tidying-toys-coat-hook-mittens
 11-29 perseverance-knitting-scarf-for-grandma
 12-01 dentist-xray-superhero-cape
 12-02 potty-night-light-path
@@ -34,10 +34,10 @@ ORDER='''11-01 courage-first-salon-haircut
 12-11 winter-strawberry-farm-dahu
 12-12 caring-for-nature-cloth-gift-wrap
 12-13 winter-geminid-meteor-night
-12-15 sea-lighthouse-keeper-grandma
+12-15 winter-alishan-sea-of-clouds-sunrise
 12-16 courage-christmas-play-one-line
 12-18 sockets-christmas-lights-plug
-12-19 respecting-differences-sign-language-song
+12-19 respecting-differences-party-food-choices
 12-20 getting-lost-christmas-light-festival
 12-22 new-sibling-handmade-gift-for-baby
 12-23 christmas-carols-for-building-neighbors
