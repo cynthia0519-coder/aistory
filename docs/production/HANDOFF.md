@@ -133,3 +133,6 @@
 - 封面 prompt 在 `wave6-cover-prompts.json`（播出順序；mumu ref MAHZNTKJt9I、bo null）。安全類 8 集（電暖器、聖誕燈插頭、藥、天黑過馬路、燈光隧道走失、霧窗、假老師訊息、睡覺地震）放進 Canva 前看全圖，只畫安全做法。Canva 頁數放圖前跟主控確認。
 - 算圖 `bash docs/production/render-loop.sh wave6`；上傳頁一頁最多 11 集：11/1–11/15、11/16–11/30、12/1–12/15、12/16–12/30（各約 10–11 集）。
 - 教訓：12 月播出的故事別寫「學期最後一天／期末」，台灣上學期 1 月才結束（派對、壁畫兩則已改成聖誕派對、年底）。
+- 封面 43/43、算圖 43/43（中英）、上傳頁全部完成（2026-12-15，封面 session）。Canva DAHY2Vv2sws 第 49–91 頁（舊 jpg 都在 repo）。上傳頁 4 頁：11/1–11/15（11 集）https://claude.ai/artifact/F5DhcTvUoiaMcosDFfjdLu ；11/16–11/30（10 集）https://claude.ai/artifact/AsTTnfJonQvebrdDGc9Xhe ；12/1–12/15（11 集）https://claude.ai/artifact/GBv7AtQm3rhApWaieJfdKT ；12/16–12/30（11 集）https://claude.ai/artifact/5pZDbWHs6st7F3WS5yrvJB 。檔案數都核對過（集數×8+1），stories.json 的 publishAt 都是播出日 19:30、非草稿。
+- 封面重畫：睡覺地震（床靠窗 → 床在左邊內牆、窗在最右、孩子用枕頭護頭）、電暖器（孩子離圈太近 → 電暖器和空圈在左、孩子在右邊地毯上）、聖誕派對食物小卡（牆上海報有字 → 牆上只有紙雪花）、年底送玩具箱（門上有「2B」「2C」門牌 → 門上無號碼）。安全類全圖核對：插頭那張爸爸握插頭本體、燈光隧道那張工作人員蹲下戴名牌。
+- 教訓：worker 會長時間停（一次 18 小時、一次將近 6 天），Canva 交易和 generate-image job 都會過期，醒來要重開交易、重生圖；放圖時開交易後一口氣連續 edit 完立刻 commit，不要拖。Canva 工具中途改版：edit-design 換成 edit-design-v2（傳 JS code，用 `update_fill({...})`）。render-loop 會被 worker 重啟一起殺掉，被殺時正在算的那集記成 FAIL（非真錯），改用 `setsid nohup ... < /dev/null & disown` 啟動。prompt 要特別寫「no door numbers / no posters」，AI 常自己加門牌和海報字。idle 前一定排 send_later，不要靠外部事件喚醒。
