@@ -28150,5 +28150,202 @@
     },
     "draft": false,
     "publishAt": "2027-11-28T19:30:00+08:00"
+  },
+  {
+    "id": "newyear-family-calendar-birthday-stickers",
+    "style": "cute",
+    "ageBands": [
+      "2-4"
+    ],
+    "setting": "home",
+    "title": {
+      "zh": "{name}的新年貼紙月曆",
+      "en": "{name}'s New Year Sticker Calendar"
+    },
+    "paragraphs": {
+      "zh": [
+        "新年第一天，早上亮亮的。媽媽拿來一本大月曆。好大，好大喔！媽媽把它掛在廚房牆上。掛高高，掛好囉！{name}抬頭看一看。「哇！好多小格子！」",
+        "媽媽拿出一張貼紙。「{name}，這是你的。」貼紙上有小蛋糕，圓圓的。有小太陽，亮亮的。還有小水餃，胖胖的。{name}笑咪咪：「好可愛喔！」",
+        "媽媽指著一個格子。「這天是爸爸生日。」{name}撕下一個蛋糕。{his}小手輕輕按。按一按，壓一壓。貼好了！爸爸拍拍手：「謝謝{name}！」",
+        "「這天是奶奶生日。」{name}又拿一個蛋糕。咦？蛋糕黏在手指上！甩一甩，甩不掉。再甩一甩，還是黏著。{name}咯咯笑。媽媽輕輕幫忙。啪！貼好了。",
+        "「這天是媽媽生日。」再貼上一個蛋糕。「那這天呢？」媽媽眨眨眼。「是{name}的生日！」{name}好開心。挑一個最大的蛋糕。按一按，壓一壓。",
+        "媽媽指著夏天的格子。「這天全家去旅行。」{name}貼上小太陽。太陽亮晶晶。爸爸說：「熱呼呼！」{name}也說：「熱呼呼！」兩個人一起笑。",
+        "「這天是過年喔。」{name}貼上小水餃。水餃胖嘟嘟。咕嚕咕嚕！是誰的肚子在叫？是{name}的小肚子！奶奶笑著說：「早餐快好囉。」",
+        "爸爸、媽媽、奶奶都來看。月曆好漂亮！有蛋糕，有太陽，有水餃。{name}再數一數蛋糕。「一個，兩個。三個，四個！」大家拍拍手。「好棒的一年！」全家一起吃早餐囉。"
+      ],
+      "en": [
+        "It is New Year's Day. The morning is bright. Mom brings a big calendar. So big, so big! She hangs it in the kitchen. Up, up it goes! {name} looks up. \"Wow! So many little squares!\"",
+        "Mom takes out a sticker sheet. \"{name}, these are for you.\" There are little cakes, round and sweet. There are little suns, bright and yellow. There are little dumplings, plump and round. {name} giggles. \"So cute!\"",
+        "Mom points to one square. \"This is Dad's birthday.\" {name} peels off a cake. Press, press, press goes {his} little hand. There! Dad claps. \"Thank you, {name}!\"",
+        "\"This is Grandma's birthday.\" {name} takes another cake. Oops! It sticks to a finger. Shake, shake. It won't come off! Shake again. Still stuck! {name} giggles. Mom helps gently. Pat! The cake is on.",
+        "\"This is Mom's birthday.\" Another cake goes on. \"And this one?\" Mom winks. \"It's {name}'s birthday!\" {name} feels so happy. {name} picks the biggest cake. Press, press, press!",
+        "Mom points to a summer square. \"This is our family trip.\" {name} sticks on a little sun. It shines so bright. Dad says, \"Hot, hot, hot!\" {name} says, \"Hot, hot, hot!\" They both laugh.",
+        "\"This is Lunar New Year.\" {name} sticks on a dumpling. It is plump and round. Rumble, rumble! Whose tummy is that? It's {name}'s tummy! Grandma smiles. \"Breakfast is almost ready.\"",
+        "Dad, Mom, and Grandma come to look. What a pretty calendar! Cakes, a sun, and a dumpling. {name} counts the cakes again. \"One, two. Three, four!\" Everyone claps. \"What a happy year!\" Then off they go to breakfast."
+      ]
+    },
+    "draft": true
+  },
+  {
+    "id": "losing-failing-ice-rink-first-fall",
+    "style": "inspiring",
+    "ageBands": [
+      "6-8"
+    ],
+    "setting": "city",
+    "title": {
+      "zh": "{name}第一次溜冰",
+      "en": "{name} Learns to Skate"
+    },
+    "paragraphs": {
+      "zh": [
+        "寒假的第一個星期六，爸爸帶{name}到城市裡的室內溜冰場。冰面亮晶晶的，像一大塊打磨過的玻璃。{name}戴好安全帽、手套和護膝，綁緊冰刀鞋，扶著牆邊的欄杆，心怦怦跳：「我也要像大家一樣，咻地滑過去！」",
+        "才滑第一圈，{name}的腳就往前一溜，「咚」一聲坐在冰上。冰涼涼的，鼻子也酸酸的。{name}小聲說：「我不要溜了，我想把冰刀鞋脫掉。」爸爸靠在欄杆旁，溫柔地說：「跌倒會失望，很正常。我們先一起深呼吸，好嗎？」",
+        "這時，穿著藍外套的林教練滑了過來。她笑著說：「你知道嗎？我剛學溜冰的時候，跌倒的次數多到數不清呢。」接著，她示範怎麼安全地跌倒：膝蓋先彎一彎，身體往旁邊慢慢坐下，雙手不要往後撐。",
+        "「站起來也有祕訣喔。」林教練轉身跪在冰上，先抬起一隻腳踩穩，雙手放在膝蓋上，用力一推，就站起來了。{name}吸一口氣，學著做一次，竟然真的站穩了！教練拍拍手：「看，你已經學會一個新本領了。」",
+        "旁邊有個叫小米的女孩，也是第一次來溜冰。教練說：「我們來玩個小遊戲，看誰先滑到那個橘色角錐。」{name}和小米一起出發，滑到一半，{name}又跌倒了，這是第二次。{name}照著教練的方法，彎膝、跪起、站穩。",
+        "小米先摸到角錐，開心得跳起來，結果也跌了一跤。{name}慢慢滑過去，對小米說：「你好厲害！先跪一隻腳，再推膝蓋站起來。」小米站起來後，兩個人一起擊掌，笑得好大聲。誰先到，好像一點也不重要了。",
+        "接下來，{name}又跌倒了兩次。一次是轉彎太急，一次是看小米看得太專心。每次跌倒，{name}都先深呼吸，再換個方法試試：膝蓋彎多一點，腳步小一點。爸爸在欄杆外比了一個大大的讚。",
+        "快要下課時，{name}站在一邊的牆旁，輕輕放開欄杆。左腳、右腳，左腳、右腳……{name}一路滑過冰面，穩穩地碰到另一邊的牆。小米和教練都在歡呼。{name}回頭看看冰面上的小刮痕，笑著說：「下次，我還要再來！」"
+      ],
+      "en": [
+        "On the first Saturday of winter vacation, Dad took {name} to an indoor ice rink in the city. The ice gleamed like a giant sheet of polished glass. {name} put on a helmet, gloves, and knee pads, laced up the skates, and held the rail. \"I'm going to zoom across, just like everyone else!\"",
+        "But on the very first lap, {name}'s feet slid forward, and thump! Down onto the cold ice. {name}'s nose felt prickly. \"I don't want to skate anymore. I want to take these skates off.\" Dad leaned over the rail and said gently, \"It's okay to feel disappointed. Let's take a big breath together first.\"",
+        "Just then, Coach Lin glided over in her blue jacket. She smiled. \"Guess what? When I first learned to skate, I fell more times than I could count.\" Then she showed how to fall safely: bend your knees, sit down slowly to the side, and keep your hands from reaching back.",
+        "\"Getting up has a secret too,\" said Coach Lin. She knelt on the ice, planted one foot, put both hands on that knee, and pushed. Up she stood! {name} took a breath and tried it. It worked! Coach Lin clapped. \"Look at that. You just learned a brand-new skill.\"",
+        "Nearby was a girl named Mia, who was also skating for the first time. \"Let's play a little game,\" said the coach. \"Who can reach the orange cone first?\" Off went {name} and Mia. Halfway there, {name} fell again. That made two. Bend, kneel, push, stand, just like the coach showed.",
+        "Mia touched the cone first and hopped with joy, then slipped and fell too. {name} glided over carefully. \"You were so fast! Kneel on one foot, then push on your knee.\" When Mia was up, they gave each other a high five and laughed. Who got there first didn't seem to matter at all.",
+        "After that, {name} fell two more times. Once was from turning too sharply, and once was from watching Mia too closely. Each time, {name} took a deep breath and tried something different: knees bent a little more, steps a little smaller. Outside the rail, Dad gave a big thumbs-up.",
+        "Near the end of class, {name} stood by one wall and slowly let go of the rail. Left foot, right foot, left foot, right foot... {name} glided all the way across and touched the other wall. Mia and the coach cheered. {name} looked back at the tiny scratches on the ice and grinned. \"I want to come back again!\""
+      ]
+    },
+    "theme": "losing-failing",
+    "guide": {
+      "zh": {
+        "questions": [
+          "{name}第一次跌倒、想脫掉冰刀鞋的時候，爸爸和教練做了什麼？",
+          "小米比{name}先到角錐，{name}怎麼對小米說？如果是你，你會怎麼做？",
+          "你有沒有試過一件很難、一直做不好的事？後來你換了什麼方法再試一次？"
+        ],
+        "tip": "這個星期，當孩子遇到挫折時，一起練習說「深呼吸，換個方法再試一次」，並分享一件你自己曾經失敗又重新嘗試的小事。"
+      },
+      "en": {
+        "questions": [
+          "What did Dad and the coach do when {name} fell the first time and wanted to take the skates off?",
+          "Mia reached the cone before {name}. What did {name} say to Mia? What would you do?",
+          "Can you think of something hard that you kept getting wrong? What different way did you try next?"
+        ],
+        "tip": "This week, when your child feels frustrated, practice the phrase \"Big breath, then try a new way\" together, and share a small time you failed and tried again yourself."
+      }
+    },
+    "draft": true
+  },
+  {
+    "id": "bedtime-routine-winter-bed-warmup-parade",
+    "style": "cute",
+    "ageBands": [
+      "2-4"
+    ],
+    "setting": "home",
+    "title": {
+      "zh": "{name}的暖床遊行",
+      "en": "{name}'s Warm-Up Parade"
+    },
+    "paragraphs": {
+      "zh": [
+        "冷冷的晚上，風呼呼吹。{name}洗好澡了，嘩啦嘩啦。換上睡衣，軟綿綿。刷好牙齒，刷刷刷。這是每天晚上的事。{name}走到床邊，停下來。",
+        "{name}摸一摸被子。哎呀，好冰喔！{name}縮縮小腳丫。「床太冷了，我不要上去。」{name}搖搖頭。小熊在床上看著。小兔和小鴨也看著。",
+        "爸爸走進來，笑咪咪。爸爸把手機關掉。螢幕黑黑，睡覺囉。「手機睡了，眼睛也要睡。」爸爸眨眨眼睛。「我們來辦暖床遊行吧！」",
+        "第一個是小熊。小熊慢慢鑽進被子裡。只露出圓圓的耳朵。{name}大聲數：「一、二、三！」小熊爬出來了。被子暖一點點了。{name}咯咯笑。",
+        "第二個是小兔。小兔鑽進去，蹦蹦蹦。長耳朵卡在外面。「一、二、三！」第三個是小鴨。小鴨鑽進去，搖搖搖。屁股翹得高高的。「一、二、三！」被子更暖了。",
+        "「最後一個是誰呀？」爸爸問。「是我！是我！」{name}舉起手。{name}穿上毛毛襪。一隻、兩隻，暖呼呼。{name}爬進被子裡。哇，好暖喔！",
+        "爸爸念一本故事書。燈光調得暗暗的。爸爸把被子邊邊塞好。塞塞塞，像小捲餅。爸爸輕輕說：「睡飽飽，長高高。」「明天有力氣玩。」",
+        "小熊、小兔、小鴨，排成一排。像小小的守衛。{name}打個大哈欠。眼睛慢慢閉上了。晚安，{name}。晚安，小守衛。"
+      ],
+      "en": [
+        "It is a cold night. The wind goes whoo, whoo. {name} has a bath. Splash, splash! Soft pajamas go on. Teeth get brushed. Scrub, scrub! Same steps, every night. Then {name} walks to the bed.",
+        "{name} touches the blanket. Oh! So cold! {name} pulls back {his} toes. \"The bed is too cold. I don't want to get in.\" Bear watches. Bunny and Duck watch too.",
+        "Dad comes in, smiling. He turns off his phone. The screen goes dark. \"The phone is sleeping. Our eyes can rest too.\" Dad winks. \"Let's have a warm-up parade!\"",
+        "Bear goes first. He wiggles under the blanket. Only his round ears peek out. {name} counts out loud, \"One, two, three!\" Out comes Bear. The bed is a little warmer. {name} giggles.",
+        "Bunny goes next. Hop, hop, hop! Her long ears poke out. \"One, two, three!\" Then Duck goes in. Wiggle, wiggle! His tail sticks way up. \"One, two, three!\" The bed is warmer still.",
+        "\"Who goes last?\" asks Dad. \"Me! Me!\" {name} raises a hand. On go fuzzy socks. One sock, two socks. Toasty! {name} climbs under the blanket. Ahh, so warm!",
+        "Dad reads a story. The lights go low. Dad tucks in the edges. Tuck, tuck, tuck, like a little burrito. \"Sleep tight, grow tall,\" Dad whispers. \"Then you can play tomorrow.\"",
+        "Bear, Bunny, and Duck sit in a row. They look like a tiny guard. {name} gives a big yawn. Eyes close slowly. Goodnight, {name}. Goodnight, little guard."
+      ]
+    },
+    "theme": "bedtime-routine",
+    "guide": {
+      "zh": {
+        "questions": [
+          "{name}上床前做了哪些事？你睡覺前也會做哪些事？",
+          "爸爸為什麼要把手機關掉？",
+          "你想讓哪個玩偶參加你的暖床遊行？"
+        ],
+        "tip": "今晚和孩子一起數一數睡前步驟：洗澡、睡衣、刷牙、故事、關暗燈，並讓一個玩偶先「暖床」三秒，把它變成固定的小儀式。"
+      },
+      "en": {
+        "questions": [
+          "What did {name} do before getting into bed? What do you do before bed?",
+          "Why did Dad turn off his phone?",
+          "Which stuffed animal would you pick for your own warm-up parade?"
+        ],
+        "tip": "Tonight, count the bedtime steps together: bath, pajamas, brush teeth, story, lights low. Then let one stuffed animal warm the bed for three seconds as your own little ritual."
+      }
+    },
+    "draft": true
+  },
+  {
+    "id": "hot-things-hot-spring-family-rules",
+    "style": "adventure",
+    "ageBands": [
+      "4-6"
+    ],
+    "setting": "mountain",
+    "title": {
+      "zh": "{name}的溫泉探險",
+      "en": "{name}'s Hot Spring Adventure"
+    },
+    "paragraphs": {
+      "zh": [
+        "冷冷的週末，北風呼呼吹。爸爸開車，媽媽唱歌。車子慢慢爬上高高的山。{name}看著窗外，忽然大叫：「看！山上在冒白煙！」媽媽笑著說：「那是溫泉的熱氣喔。」",
+        "溫泉池冒著白白的蒸氣。{name}好想馬上跳進去。媽媽牽起{his}小手：「等一等，先讓媽媽試試。」媽媽蹲下來，用手摸摸水。「這池太燙了，是給大人的。」她又摸摸旁邊那池：「這池暖暖的，剛剛好。」",
+        "「泡溫泉前，要先洗乾淨喔。」爸爸說。{name}和媽媽一起沖水，搓搓小手，洗洗腳丫。媽媽先走進池子。{name}坐在淺淺的台階上，緊緊靠著媽媽。暖暖的水碰到腳趾，{name}笑了：「好舒服喔！」",
+        "山上的雲飄過來，像一條白圍巾。樹上的小鳥啾啾叫。{name}和媽媽慢慢數到五十。媽媽說：「臉紅紅了，上去休息吧。」大家包上毛巾，坐在涼亭裡。爸爸遞來一瓶水，{name}咕嚕咕嚕喝光光。",
+        "肚子餓了，大家走進山邊的小餐廳。桌上的水壺嗚嗚叫，冒出熱氣。爸爸拿起水壺，小心倒茶。服務生端來一鍋熱湯，好香喔！{name}拿起湯匙。媽媽輕聲說：「等等，湯還很燙喔。」",
+        "這時，角落的電鍋噗噗響，冒出一團白煙。{name}想起溫泉的蒸氣，馬上往後退一步。「媽媽，電鍋在冒煙！」媽媽走過去看看：「飯煮好了。謝謝你叫媽媽，退後一步真棒！」",
+        "媽媽舀起一點湯，摸摸碗邊。「現在不太燙了，我們一起吹吹吧。」{name}和媽媽嘟起嘴巴，呼——呼——。熱氣慢慢飄走了。{name}喝了一小口，暖暖的湯滑進肚子。「好好喝！」爸爸也笑了。",
+        "天色慢慢變暗，大家坐上車回家。山上的溫泉還在冒著白煙。{name}靠著媽媽，小聲說：「今天的探險好暖和喔。」媽媽摸摸{his}頭：「下次再一起來，慢慢泡。」{name}甜甜地笑了。"
+      ],
+      "en": [
+        "It was a cold weekend, and the wind went whoosh. Dad drove, and Mom sang songs. The car climbed up a tall mountain. {name} looked outside and shouted, \"Look! The mountain is smoking!\" Mom smiled. \"That's steam from the hot spring.\"",
+        "The pools puffed soft white steam. {name} wanted to jump right in. Mom held {his} hand. \"Wait, let me check first.\" She knelt and felt the water. \"This pool is too hot. It's for grown-ups.\" She felt the next pool. \"This one is warm. Just right.\"",
+        "\"We wash before we soak,\" said Dad. {name} and Mom rinsed off together. They scrubbed hands and washed toes. Mom stepped into the pool first. {name} sat on the shallow step, right beside her. Warm water tickled {his} toes. \"So cozy!\"",
+        "Clouds drifted by like a white scarf. Little birds went tweet, tweet in the trees. {name} and Mom counted slowly to fifty. \"Your cheeks are pink. Time for a break,\" said Mom. Everyone wrapped up in towels. Dad passed {name} a bottle of water. Gulp, gulp!",
+        "Soon tummies rumbled, so they went to a small mountain café. The kettle on the table whistled and puffed steam. Dad lifted it and poured tea carefully. Then a big pot of soup arrived. It smelled so yummy! {name} picked up a spoon. \"Wait,\" Mom said softly. \"It's still very hot.\"",
+        "Just then, the rice cooker in the corner went puff, puff. A cloud of steam rose up. {name} remembered the hot spring steam and took a big step back. \"Mom, the rice cooker is steaming!\" Mom came to look. \"The rice is ready. Thank you for calling me, and for stepping back!\"",
+        "Mom scooped a little soup and touched the bowl. \"It's cooler now. Let's blow on it together.\" {name} and Mom puckered their lips. Whoo, whoo! The steam floated away. {name} took a tiny sip. The warm soup felt good inside. \"Yummy!\" Dad laughed too.",
+        "The sky grew dim, and they drove home. Behind them, the hot spring still puffed white steam. {name} leaned on Mom and whispered, \"That was a warm adventure.\" Mom patted {his} head. \"Next time, we'll come back and soak slowly together.\" {name} gave a sleepy, happy smile."
+      ]
+    },
+    "theme": "hot-things",
+    "guide": {
+      "zh": {
+        "questions": [
+          "電鍋冒煙的時候，{name}做了什麼？",
+          "湯還很燙的時候，{name}和媽媽一起做了什麼？",
+          "如果你看到家裡的水壺在冒熱氣，你會怎麼做？"
+        ],
+        "tip": "今晚吃飯時，和孩子玩「退一步、叫大人」的小遊戲：看到熱湯或冒煙的東西就說「燙燙的，退一步！」，等大人說可以了，再一起吹吹。"
+      },
+      "en": {
+        "questions": [
+          "What did {name} do when the rice cooker started steaming?",
+          "What did {name} and Mom do together when the soup was too hot?",
+          "What would you do if you saw the kettle at home puffing steam?"
+        ],
+        "tip": "At dinner tonight, play \"Step Back and Call\": when you spot hot soup or steam, say \"Hot, hot, step back!\" together, then wait until you say it's ready and blow on it as a team."
+      }
+    },
+    "draft": true
   }
 ]
