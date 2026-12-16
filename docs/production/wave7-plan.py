@@ -5,19 +5,19 @@ import json,re,datetime,collections
 s={x['id']:x for x in json.load(open('apps/client/public/library/stories.json'))}
 ORDER='''01-01 newyear-family-calendar-birthday-stickers
 01-02 losing-failing-ice-rink-first-fall
-01-03 bedtime-routine-winter-bed-warmup-parade
+01-03 bedtime-routine-winter-slippers-by-the-bed
 01-05 hot-things-hot-spring-family-rules
 01-06 empathy-cold-wave-neighbor-grandma-soup
-01-08 winter-hehuan-mountain-snow-day
+01-08 winter-harbor-mullet-roe-drying
 01-09 sharing-turns-new-kick-scooter-park
 01-10 trying-food-ginger-tea-cold-day
 01-12 responsibility-grandmas-chickens-winter-visit
-01-13 perseverance-paper-crane-for-sick-friend
-01-15 winter-plum-blossom-walk-grandpa
+01-13 perseverance-diabolo-first-trick
+01-15 winter-plum-blossom-fingerprint-painting
 01-16 crossing-road-parking-lot-reversing-car
 01-17 fear-of-dark-winter-power-cut-flashlight
 01-19 courage-semester-end-class-thank-you-speech
-01-20 keeping-promises-lend-friend-book-winter-break
+01-20 keeping-promises-last-pineapple-cake-for-grandpa
 01-22 lunar-new-year-spring-couplets-upside-down-fu
 01-23 manners-new-year-market-tasting-samples
 01-24 lunar-new-year-steamed-fa-gao-smile
@@ -26,8 +26,8 @@ ORDER='''01-01 newyear-family-calendar-birthday-stickers
 01-29 handwashing-red-envelope-money-hands
 01-30 hot-things-new-year-sparkler-water-bucket
 01-31 anger-new-year-card-game-big-cousin
-02-02 bedtime-routine-after-holiday-early-nights
-02-03 potty-new-year-road-trip-rest-stop
+02-02 bedtime-routine-firecracker-nights-soft-sounds
+02-03 potty-relatives-house-folding-seat
 02-05 spring-mountain-cherry-blossom-petals
 02-06 earthquake-elevator-press-all-buttons
 02-07 caring-for-nature-new-year-leftovers-no-waste
@@ -36,8 +36,8 @@ ORDER='''01-01 newyear-family-calendar-birthday-stickers
 02-12 courage-new-semester-new-classmate-hello
 02-13 teamwork-park-cleanup-after-lantern-festival
 02-14 gratitude-family-heart-cards-valentines-day
-02-16 online-safety-red-envelope-game-gift-code
-02-17 honesty-cracked-thermos-lid
+02-16 online-safety-new-year-chain-message-luck
+02-17 honesty-wet-toothbrush-pretend
 02-19 spring-first-butterfly-garden
 02-20 water-safety-bathtub-baby-brother
 02-21 forgiveness-friend-stepped-on-paper-lantern
@@ -59,7 +59,7 @@ for a in range(len(plan)):
     if ta in SAFETY and tb in SAFETY and gap<=1: print('WARN safety back-to-back',plan[a],plan[b])
 BAD=re.compile('唸|念|繪本|看書|字|讀|寫|學校|小學|考試|作業|功課|課本|教室|書包|班上|班長|上學|制服|開學|校門')
 NOMUMU={'new-sibling','starting-kindergarten','moving-house'}
-NOMUMU_IDS=set()  # 別的孩子是劇情重點，或沐沐家沒有這個角色（看完故事再補）
+NOMUMU_IDS={'sharing-turns-new-kick-scooter-park','forgiveness-friend-stepped-on-paper-lantern','water-safety-bathtub-baby-brother','handwashing-red-envelope-money-hands'}  # 別的孩子是劇情重點，或沐沐家沒有這個角色（看完故事再補）
 FORCE_MUMU=set()
 out=[]
 for d,i in plan:

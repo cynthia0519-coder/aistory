@@ -1,26 +1,27 @@
 {
-  "generatedAt": "2026-12-01T08:52:43.804Z",
+  "generatedAt": "2026-12-16T09:32:18.397Z",
   "summary": {
-    "stories": 512,
+    "stories": 555,
     "byStatus": {
-      "ok": 483,
+      "ok": 526,
       "check": 28,
       "fix": 1
     },
     "byCheckKind": {
-      "length": 351,
+      "length": 386,
       "duplicate_title": 26,
       "sensitive_pattern": 9
     },
     "byIssueKind": {
-      "repetition": 183,
-      "preachy": 46,
-      "logic": 152,
-      "quality": 101,
-      "taiwan_usage": 53,
-      "age_fit": 27,
-      "safety": 28,
+      "repetition": 194,
+      "preachy": 54,
+      "logic": 167,
+      "quality": 112,
+      "taiwan_usage": 58,
+      "age_fit": 29,
+      "safety": 30,
       "zh_en_mismatch": 13,
+      "length": 1,
       "guardrail": 6
     },
     "flagged": [
@@ -65,8 +66,10 @@
       "bullying-mean-nickname",
       "caring-for-nature-bring-your-own-cup",
       "caring-for-nature-cloth-gift-wrap",
+      "caring-for-nature-new-year-leftovers-no-waste",
       "christmas-wish-letter",
       "courage-first-salon-haircut",
+      "courage-new-semester-new-classmate-hello",
       "dentist-loose-tooth-brave-chair",
       "doctor-shots-grandpa-joke-helper",
       "earthquake-go-bag-captain",
@@ -74,22 +77,23 @@
       "earthquake-school-drill-day",
       "earthquake-turtle-drill",
       "empathy-cold-hands-spare-gloves",
+      "empathy-cold-wave-neighbor-grandma-soup",
       "empathy-elephant-and-mouse-fable",
       "fear-of-dark-frog-choir",
       "forest-mushroom-village",
       "forgiveness-the-told-secret",
       "getting-lost-sand-sculpture-beach",
-      "halloween-friendly-ghost-costume",
       "handwashing-soap-song-train",
       "honesty-spilled-paint-jar",
       "honesty-test-paper-signature",
       "hot-things-camping-fire-circle",
       "hot-things-soup-pot-steam",
       "hot-things-winter-heater-circle",
+      "keeping-promises-last-pineapple-cake-for-grandpa",
       "keeping-promises-plant-sitter",
       "losing-failing-calligraphy-blot",
       "losing-failing-class-election",
-      "losing-failing-relay-baton",
+      "losing-failing-ice-rink-first-fall",
       "losing-failing-summer-swim-test",
       "map-in-the-message-bottle",
       "medicine-grandpa-pill-box",
@@ -97,6 +101,7 @@
       "mumu-jerry-07-big-ship-trip",
       "mumu-jerry-08-big-dog-home",
       "mumu-jerry-14-bella-test-secret",
+      "new-sibling-baby-napping-quiet-signals",
       "new-sibling-crying-baby-concert",
       "new-sibling-night-market-lights",
       "online-safety-game-voice-chat",
@@ -119,17 +124,19 @@
       "sharing-turns-one-red-tricycle",
       "sharing-turns-pool-noodle",
       "sockets-dry-hands-dryer",
+      "spring-first-butterfly-garden",
       "strangers-family-password",
       "teamwork-dragon-dance-practice",
       "teamwork-the-class-play",
       "trying-food-bitter-melon-explorer",
       "typhoon-swollen-river",
+      "water-safety-bathtub-baby-brother",
       "water-safety-flooded-ditch",
       "water-safety-river-picnic",
       "windows-balcony-window-screen-cat",
       "winter-strawberry-farm-dahu"
     ],
-    "usd": 16.5557
+    "usd": 18.1548
   },
   "stories": {
     "goodnight-little-cloud": {
@@ -12985,14 +12992,14 @@
     "online-safety-fake-teacher-message": {
       "hash": "51bf87efe49c2d8c",
       "checks": [],
-      "model": "claude-opus-5-5",
-      "usd": 0.022648599999999998,
-      "status": "ok",
-      "reviewedAt": "2026-12-01T08:52:28.491Z",
       "llm": {
         "verdict": "ok",
         "issues": []
-      }
+      },
+      "model": "claude-opus-5-5",
+      "usd": 0.022648599999999998,
+      "status": "ok",
+      "reviewedAt": "2026-12-01T08:52:28.491Z"
     },
     "earthquake-bedtime-shake": {
       "hash": "c0441e04c4cd05fc",
@@ -13410,10 +13417,6 @@
           "note": "英文 429 words，6-8 歲 3 分鐘範圍是 300–420（太長）"
         }
       ],
-      "model": "claude-opus-5-5",
-      "usd": 0.025704599999999998,
-      "status": "ok",
-      "reviewedAt": "2026-12-01T08:52:33.833Z",
       "llm": {
         "verdict": "ok",
         "issues": [
@@ -13432,7 +13435,11 @@
             "note": "「大家各說想法、安靜的浩浩點子最好」與 class-play 的安靜孩子點子情節相近，可再做區隔"
           }
         ]
-      }
+      },
+      "model": "claude-opus-5-5",
+      "usd": 0.025704599999999998,
+      "status": "ok",
+      "reviewedAt": "2026-12-01T08:52:33.833Z"
     },
     "responsibility-night-before-school-bag": {
       "hash": "053a708130e3cd16",
@@ -13706,14 +13713,14 @@
     "getting-lost-christmas-light-festival": {
       "hash": "f4b6ea957c92b0cf",
       "checks": [],
-      "model": "claude-opus-5-5",
-      "usd": 0.0220126,
-      "status": "ok",
-      "reviewedAt": "2026-12-01T08:52:37.904Z",
       "llm": {
         "verdict": "ok",
         "issues": []
-      }
+      },
+      "model": "claude-opus-5-5",
+      "usd": 0.0220126,
+      "status": "ok",
+      "reviewedAt": "2026-12-01T08:52:37.904Z"
     },
     "potty-night-light-path": {
       "hash": "aeba1b95da0ecd0f",
@@ -13812,10 +13819,6 @@
     "respecting-differences-party-food-choices": {
       "hash": "5b6ec0b53e816f37",
       "checks": [],
-      "model": "claude-opus-5-5",
-      "usd": 0.027668599999999998,
-      "status": "ok",
-      "reviewedAt": "2026-12-01T08:52:43.796Z",
       "llm": {
         "verdict": "ok",
         "issues": [
@@ -13827,7 +13830,11 @@
             "note": "與越南同學春捲故事相近：都是食物不同被說「奇怪」，可留意兩篇不要排在一起"
           }
         ]
-      }
+      },
+      "model": "claude-opus-5-5",
+      "usd": 0.027668599999999998,
+      "status": "ok",
+      "reviewedAt": "2026-12-01T08:52:43.796Z"
     },
     "winter-alishan-sea-of-clouds-sunrise": {
       "hash": "484b63a866de883c",
@@ -13867,6 +13874,1211 @@
       "usd": 0.020892599999999997,
       "status": "ok",
       "reviewedAt": "2026-12-01T08:51:31.128Z"
+    },
+    "newyear-family-calendar-birthday-stickers": {
+      "hash": "ebacbaf07e46c50e",
+      "checks": [
+        {
+          "kind": "length",
+          "severity": "low",
+          "lang": "en",
+          "where": "story",
+          "note": "英文 263 words，2-4 歲 3 分鐘範圍是 150–250（太長）"
+        }
+      ],
+      "model": "claude-opus-5-5",
+      "usd": 0.0693286,
+      "status": "ok",
+      "reviewedAt": "2026-12-16T09:31:19.276Z",
+      "llm": {
+        "verdict": "ok",
+        "issues": [
+          {
+            "kind": "quality",
+            "severity": "low",
+            "lang": "both",
+            "where": "guide",
+            "note": "第2題「你覺得好不好笑？」是非題，可改成開放式，如「蛋糕黏在手指上，你會怎麼把它弄下來？」"
+          }
+        ]
+      }
+    },
+    "losing-failing-ice-rink-first-fall": {
+      "hash": "2404ad64911f5194",
+      "checks": [
+        {
+          "kind": "length",
+          "severity": "low",
+          "lang": "en",
+          "where": "story",
+          "note": "英文 421 words，6-8 歲 3 分鐘範圍是 300–420（太長）"
+        }
+      ],
+      "llm": {
+        "verdict": "ok",
+        "issues": [
+          {
+            "kind": "logic",
+            "severity": "low",
+            "lang": "both",
+            "where": "5",
+            "note": "「先跪一隻腳」「Kneel on one foot」與第3段動作不符，改成「先跪著，抬一隻腳踩穩」/「kneel, plant one foot」"
+          },
+          {
+            "kind": "preachy",
+            "severity": "low",
+            "lang": "both",
+            "where": "5",
+            "note": "「誰先到，好像一點也不重要了」略像旁白點題，可刪去，或改成小米說的話"
+          }
+        ]
+      },
+      "model": "claude-opus-5-5",
+      "usd": 0.0303486,
+      "status": "ok",
+      "reviewedAt": "2026-12-16T09:06:33.640Z"
+    },
+    "hot-things-hot-spring-family-rules": {
+      "hash": "a97f28fe47e19b5a",
+      "checks": [
+        {
+          "kind": "length",
+          "severity": "low",
+          "lang": "en",
+          "where": "story",
+          "note": "英文 368 words，4-6 歲 3 分鐘範圍是 250–350（太長）"
+        }
+      ],
+      "llm": {
+        "verdict": "ok",
+        "issues": []
+      },
+      "model": "claude-opus-5-5",
+      "usd": 0.030804599999999998,
+      "status": "ok",
+      "reviewedAt": "2026-12-16T09:06:51.511Z"
+    },
+    "sharing-turns-new-kick-scooter-park": {
+      "hash": "fc1bb35ef22ab48e",
+      "checks": [
+        {
+          "kind": "length",
+          "severity": "low",
+          "lang": "zh",
+          "where": "story",
+          "note": "中文 610 字，4-6 歲 3 分鐘範圍是 400–550（太長）"
+        }
+      ],
+      "llm": {
+        "verdict": "ok",
+        "issues": [
+          {
+            "kind": "repetition",
+            "severity": "low",
+            "lang": "both",
+            "where": "6",
+            "note": "「一個騎，一個喊」輪流模式和 one-red-tricycle「一個騎、一個按鈴」相近，可再加一點不同的玩法"
+          }
+        ]
+      },
+      "model": "claude-opus-5-5",
+      "usd": 0.0274166,
+      "status": "ok",
+      "reviewedAt": "2026-12-16T09:07:11.013Z"
+    },
+    "trying-food-ginger-tea-cold-day": {
+      "hash": "7f79f2936109eb6b",
+      "checks": [
+        {
+          "kind": "length",
+          "severity": "low",
+          "lang": "en",
+          "where": "story",
+          "note": "英文 353 words，4-6 歲 3 分鐘範圍是 250–350（太長）"
+        }
+      ],
+      "llm": {
+        "verdict": "ok",
+        "issues": []
+      },
+      "model": "claude-opus-5-5",
+      "usd": 0.024684599999999998,
+      "status": "ok",
+      "reviewedAt": "2026-12-16T09:07:17.323Z"
+    },
+    "responsibility-grandmas-chickens-winter-visit": {
+      "hash": "a655192b1930d95c",
+      "checks": [],
+      "llm": {
+        "verdict": "ok",
+        "issues": [
+          {
+            "kind": "safety",
+            "severity": "low",
+            "lang": "both",
+            "where": "2",
+            "note": "「奶奶去市場了」暗示6–8歲孩子獨自在家，第6段「不管奶奶在不在家」也是；可補一句爺爺或姑姑在家"
+          }
+        ]
+      },
+      "model": "claude-opus-5-5",
+      "usd": 0.026252599999999997,
+      "status": "ok",
+      "reviewedAt": "2026-12-16T09:07:25.077Z"
+    },
+    "crossing-road-parking-lot-reversing-car": {
+      "hash": "650196d79f627583",
+      "checks": [
+        {
+          "kind": "length",
+          "severity": "low",
+          "lang": "en",
+          "where": "story",
+          "note": "英文 364 words，4-6 歲 3 分鐘範圍是 250–350（太長）"
+        }
+      ],
+      "llm": {
+        "verdict": "ok",
+        "issues": []
+      },
+      "model": "claude-opus-5-5",
+      "usd": 0.026984599999999997,
+      "status": "ok",
+      "reviewedAt": "2026-12-16T09:07:45.952Z"
+    },
+    "fear-of-dark-winter-power-cut-flashlight": {
+      "hash": "551641e5f4769a65",
+      "checks": [],
+      "llm": {
+        "verdict": "ok",
+        "issues": [
+          {
+            "kind": "logic",
+            "severity": "low",
+            "lang": "both",
+            "where": "3",
+            "note": "媽媽第1段已拿著手電筒，第3段又去拿兩支，原本那支之後消失；可改成媽媽手上那支就是藍色的，只再拿黃色"
+          },
+          {
+            "kind": "preachy",
+            "severity": "low",
+            "lang": "both",
+            "where": "7",
+            "note": "「有手電筒，有手可以牽，黑黑的就沒那麼可怕了」像替讀者總結道理，可改成{name}安心地打個哈欠"
+          },
+          {
+            "kind": "age_fit",
+            "severity": "low",
+            "lang": "zh",
+            "where": "7",
+            "note": "「{name}揉揉眼睛說：「有手電筒…可怕了。」」句子偏長，可拆成兩三句"
+          }
+        ]
+      },
+      "model": "claude-opus-5-5",
+      "usd": 0.0310206,
+      "status": "ok",
+      "reviewedAt": "2026-12-16T09:07:57.861Z"
+    },
+    "courage-semester-end-class-thank-you-speech": {
+      "hash": "d3eb499d342007e0",
+      "checks": [
+        {
+          "kind": "length",
+          "severity": "low",
+          "lang": "en",
+          "where": "story",
+          "note": "英文 439 words，6-8 歲 3 分鐘範圍是 300–420（太長）"
+        }
+      ],
+      "llm": {
+        "verdict": "ok",
+        "issues": [
+          {
+            "kind": "quality",
+            "severity": "low",
+            "lang": "en",
+            "where": "5",
+            "note": "「The voice shook a little」為避開代名詞而顯得生硬，可改成「{name}'s voice shook a little」"
+          },
+          {
+            "kind": "repetition",
+            "severity": "low",
+            "lang": "zh",
+            "where": "6",
+            "note": "「眼睛彎得像兩道彎彎的月亮」重複「彎」，可改成「眼睛笑成兩道彎月」"
+          }
+        ]
+      },
+      "model": "claude-opus-5-5",
+      "usd": 0.0284926,
+      "status": "ok",
+      "reviewedAt": "2026-12-16T09:08:05.246Z"
+    },
+    "lunar-new-year-spring-couplets-upside-down-fu": {
+      "hash": "411f20806ca54485",
+      "checks": [
+        {
+          "kind": "length",
+          "severity": "low",
+          "lang": "en",
+          "where": "story",
+          "note": "英文 440 words，6-8 歲 3 分鐘範圍是 300–420（太長）"
+        }
+      ],
+      "model": "claude-opus-5-5",
+      "usd": 0.0784286,
+      "status": "ok",
+      "reviewedAt": "2026-12-16T09:31:31.222Z",
+      "llm": {
+        "verdict": "ok",
+        "issues": [
+          {
+            "kind": "logic",
+            "severity": "low",
+            "lang": "en",
+            "where": "5",
+            "note": "英文「'fu turned around'」不夠準確，倒福是上下顛倒，建議改成「'fu upside down'」以呼應標題和第 6 段"
+          },
+          {
+            "kind": "logic",
+            "severity": "low",
+            "lang": "both",
+            "where": "5",
+            "note": "爺爺說「這兩張都要貼」，但只寫到門口倒貼一張，可補一句另一張貼在哪裡"
+          }
+        ]
+      }
+    },
+    "manners-new-year-market-tasting-samples": {
+      "hash": "d83423fd433e2a1c",
+      "checks": [
+        {
+          "kind": "length",
+          "severity": "low",
+          "lang": "zh",
+          "where": "story",
+          "note": "中文 592 字，4-6 歲 3 分鐘範圍是 400–550（太長）"
+        }
+      ],
+      "llm": {
+        "verdict": "ok",
+        "issues": [
+          {
+            "kind": "quality",
+            "severity": "low",
+            "lang": "en",
+            "where": "0",
+            "note": "英文「the busy goods street」不自然，難懂是年貨大街，建議改成「the New Year market street」"
+          },
+          {
+            "kind": "repetition",
+            "severity": "low",
+            "lang": "both",
+            "where": "4",
+            "note": "「撞到人→說對不起→幫忙收拾」與早餐店、公車等篇相同，可考慮換個小意外"
+          }
+        ]
+      },
+      "model": "claude-opus-5-5",
+      "usd": 0.0284886,
+      "status": "ok",
+      "reviewedAt": "2026-12-16T09:08:33.042Z"
+    },
+    "lunar-new-year-steamed-fa-gao-smile": {
+      "hash": "7fc4064c1396a6ac",
+      "checks": [
+        {
+          "kind": "length",
+          "severity": "low",
+          "lang": "zh",
+          "where": "story",
+          "note": "中文 601 字，4-6 歲 3 分鐘範圍是 400–550（太長）"
+        },
+        {
+          "kind": "length",
+          "severity": "low",
+          "lang": "en",
+          "where": "story",
+          "note": "英文 412 words，4-6 歲 3 分鐘範圍是 250–350（太長）"
+        }
+      ],
+      "model": "claude-opus-5-5",
+      "usd": 0.07058460000000001,
+      "status": "ok",
+      "reviewedAt": "2026-12-16T09:31:38.027Z",
+      "llm": {
+        "verdict": "ok",
+        "issues": [
+          {
+            "kind": "logic",
+            "severity": "low",
+            "lang": "both",
+            "where": "5",
+            "note": "「發糕都裂開了」/「they had all split open」和後面「有一個平平的」矛盾，改成「好多發糕都裂開了」/「most of them」"
+          }
+        ]
+      }
+    },
+    "lunar-new-year-first-day-no-sweeping": {
+      "hash": "58f89ea66f6674a9",
+      "checks": [],
+      "model": "claude-opus-5-5",
+      "usd": 0.0653526,
+      "status": "ok",
+      "reviewedAt": "2026-12-16T09:31:42.957Z",
+      "llm": {
+        "verdict": "ok",
+        "issues": []
+      }
+    },
+    "handwashing-red-envelope-money-hands": {
+      "hash": "e6ce2e208c21849b",
+      "checks": [
+        {
+          "kind": "length",
+          "severity": "low",
+          "lang": "zh",
+          "where": "story",
+          "note": "中文 561 字，4-6 歲 3 分鐘範圍是 400–550（太長）"
+        }
+      ],
+      "llm": {
+        "verdict": "ok",
+        "issues": [
+          {
+            "kind": "preachy",
+            "severity": "low",
+            "lang": "both",
+            "where": "5",
+            "note": "媽媽一口氣說出『吃東西前、上完廁所、從外面玩回來，小手都要洗一洗』，像在背規則，可改成更口語的一句提醒"
+          },
+          {
+            "kind": "logic",
+            "severity": "low",
+            "lang": "both",
+            "where": "guide",
+            "note": "第3題問『為什麼這樣對朋友也很好』，但故事中是表哥，可改成『對家人和朋友』"
+          }
+        ]
+      },
+      "model": "claude-opus-5-5",
+      "usd": 0.0279886,
+      "status": "ok",
+      "reviewedAt": "2026-12-16T09:08:56.989Z"
+    },
+    "hot-things-new-year-sparkler-water-bucket": {
+      "hash": "29d500ccffd8580d",
+      "checks": [
+        {
+          "kind": "length",
+          "severity": "low",
+          "lang": "zh",
+          "where": "story",
+          "note": "中文 601 字，4-6 歲 3 分鐘範圍是 400–550（太長）"
+        }
+      ],
+      "llm": {
+        "verdict": "ok",
+        "issues": [
+          {
+            "kind": "taiwan_usage",
+            "severity": "low",
+            "lang": "zh",
+            "where": "1",
+            "note": "「大大走三步」不太自然，建議改成「往後退三大步」。"
+          },
+          {
+            "kind": "preachy",
+            "severity": "low",
+            "lang": "both",
+            "where": "7",
+            "note": "奶奶一口氣唸出「熱湯、水壺、爐子和電鍋，都交給大人喔」像在背規則，可改成只針對眼前的水壺說一句。"
+          },
+          {
+            "kind": "length",
+            "severity": "low",
+            "lang": "both",
+            "where": "7",
+            "note": "回家後的水壺、電鍋段落像硬補的主題，中文又偏長，可精簡這段，讓結尾更集中。"
+          }
+        ]
+      },
+      "model": "claude-opus-5-5",
+      "usd": 0.045775,
+      "status": "ok",
+      "reviewedAt": "2026-12-16T09:24:24.843Z"
+    },
+    "anger-new-year-card-game-big-cousin": {
+      "hash": "6a8d57d11c209e78",
+      "checks": [],
+      "llm": {
+        "verdict": "ok",
+        "issues": [
+          {
+            "kind": "logic",
+            "severity": "low",
+            "lang": "both",
+            "where": "6",
+            "note": "牌是「動物翻翻牌」，但「旁邊是香蕉」不是動物。可改成「旁邊是大象」，編成「猴子騎大象」。"
+          }
+        ]
+      },
+      "model": "claude-opus-5-5",
+      "usd": 0.0273686,
+      "status": "ok",
+      "reviewedAt": "2026-12-16T09:09:17.083Z"
+    },
+    "spring-mountain-cherry-blossom-petals": {
+      "hash": "fe7a7e0601d7eaa8",
+      "checks": [],
+      "model": "claude-opus-5-5",
+      "usd": 0.06679260000000001,
+      "status": "ok",
+      "reviewedAt": "2026-12-16T09:31:48.421Z",
+      "llm": {
+        "verdict": "ok",
+        "issues": [
+          {
+            "kind": "quality",
+            "severity": "low",
+            "lang": "both",
+            "where": "guide",
+            "note": "第3題『你喜歡粉紅色的花瓣嗎？』是是非題，可改成開放題，如『你最想把花瓣送給誰？』"
+          }
+        ]
+      }
+    },
+    "earthquake-elevator-press-all-buttons": {
+      "hash": "a22ae58161453647",
+      "checks": [],
+      "llm": {
+        "verdict": "ok",
+        "issues": [
+          {
+            "kind": "logic",
+            "severity": "low",
+            "lang": "both",
+            "where": "4",
+            "note": "「用書和手護住頭和脖子，另一隻手抓住桌腳」像需要三隻手，可改成一手拿書護頭頸、一手抓桌腳"
+          },
+          {
+            "kind": "preachy",
+            "severity": "low",
+            "lang": "both",
+            "where": "6",
+            "note": "媽媽「如果電梯卡住了…千萬不要搭電梯喔」連說兩條規則略像說教，可縮短或改成{name}提問引出"
+          },
+          {
+            "kind": "logic",
+            "severity": "low",
+            "lang": "both",
+            "where": "5",
+            "note": "「旁邊一位小妹妹在哭」突然出現，前段桌下未提到其他人，可在第3或4段先帶出走廊有其他住戶"
+          },
+          {
+            "kind": "quality",
+            "severity": "low",
+            "lang": "zh",
+            "where": "2",
+            "note": "「深深吸了一口長長的氣」語意重複，改成「深深吸了一口氣」"
+          }
+        ]
+      },
+      "model": "claude-opus-5-5",
+      "usd": 0.0349166,
+      "status": "ok",
+      "reviewedAt": "2026-12-16T09:09:55.835Z"
+    },
+    "caring-for-nature-new-year-leftovers-no-waste": {
+      "hash": "0f49b1c762794614",
+      "checks": [],
+      "llm": {
+        "verdict": "ok",
+        "issues": []
+      },
+      "model": "claude-opus-5-5",
+      "usd": 0.026536599999999997,
+      "status": "ok",
+      "reviewedAt": "2026-12-16T09:10:02.277Z"
+    },
+    "lantern-festival-riddle-lanterns": {
+      "hash": "b4840eec959fbc0b",
+      "checks": [
+        {
+          "kind": "length",
+          "severity": "low",
+          "lang": "zh",
+          "where": "story",
+          "note": "中文 713 字，6-8 歲 3 分鐘範圍是 500–700（太長）"
+        },
+        {
+          "kind": "length",
+          "severity": "low",
+          "lang": "en",
+          "where": "story",
+          "note": "英文 445 words，6-8 歲 3 分鐘範圍是 300–420（太長）"
+        }
+      ],
+      "model": "claude-opus-5-5",
+      "usd": 0.07471660000000001,
+      "status": "ok",
+      "reviewedAt": "2026-12-16T09:31:56.896Z",
+      "llm": {
+        "verdict": "ok",
+        "issues": [
+          {
+            "kind": "repetition",
+            "severity": "low",
+            "lang": "both",
+            "where": "5",
+            "note": "和 lantern-festival-rabbit 同為元宵節、和爸爸逛燈會、兔子燈籠，可考慮把獎品換成別的造型燈籠"
+          },
+          {
+            "kind": "logic",
+            "severity": "low",
+            "lang": "both",
+            "where": "2",
+            "note": "『{name}這才想到答案』但答案『桌子』從未說出，6 歲孩子可能聽不懂，建議讓{name}喊出「是桌子！」"
+          }
+        ]
+      }
+    },
+    "new-sibling-baby-napping-quiet-signals": {
+      "hash": "14ef7cfdc2d5d703",
+      "checks": [
+        {
+          "kind": "length",
+          "severity": "low",
+          "lang": "zh",
+          "where": "story",
+          "note": "中文 559 字，4-6 歲 3 分鐘範圍是 400–550（太長）"
+        },
+        {
+          "kind": "length",
+          "severity": "low",
+          "lang": "en",
+          "where": "story",
+          "note": "英文 355 words，4-6 歲 3 分鐘範圍是 250–350（太長）"
+        }
+      ],
+      "llm": {
+        "verdict": "ok",
+        "issues": [
+          {
+            "kind": "repetition",
+            "severity": "low",
+            "lang": "both",
+            "where": "7",
+            "note": "「豆豆第一個大笑臉」與 peekaboo-smile 的「第一個笑容」結尾雷同，可改成「笑出聲」或「抓住{name}手指」"
+          },
+          {
+            "kind": "taiwan_usage",
+            "severity": "low",
+            "lang": "zh",
+            "where": "5",
+            "note": "「小狗玩偶也被叫去排隊，一起安靜」略不自然，可改成「小狗玩偶也乖乖坐好，不出聲」"
+          }
+        ]
+      },
+      "model": "claude-opus-5-5",
+      "usd": 0.0291086,
+      "status": "ok",
+      "reviewedAt": "2026-12-16T09:10:20.014Z"
+    },
+    "courage-new-semester-new-classmate-hello": {
+      "hash": "1897c4b1ae6a2a70",
+      "checks": [
+        {
+          "kind": "length",
+          "severity": "low",
+          "lang": "zh",
+          "where": "story",
+          "note": "中文 580 字，4-6 歲 3 分鐘範圍是 400–550（太長）"
+        },
+        {
+          "kind": "length",
+          "severity": "low",
+          "lang": "en",
+          "where": "story",
+          "note": "英文 367 words，4-6 歲 3 分鐘範圍是 250–350（太長）"
+        }
+      ],
+      "llm": {
+        "verdict": "ok",
+        "issues": [
+          {
+            "kind": "taiwan_usage",
+            "severity": "low",
+            "lang": "zh",
+            "where": "4",
+            "note": "「{name}的心，慢慢不跳那麼快了」語感略生硬，可改成「{name}的心跳，慢慢沒那麼快了」"
+          }
+        ]
+      },
+      "model": "claude-opus-5-5",
+      "usd": 0.028264599999999997,
+      "status": "ok",
+      "reviewedAt": "2026-12-16T09:10:27.450Z"
+    },
+    "teamwork-park-cleanup-after-lantern-festival": {
+      "hash": "5c1d7a9f78322b59",
+      "checks": [],
+      "llm": {
+        "verdict": "ok",
+        "issues": [
+          {
+            "kind": "logic",
+            "severity": "low",
+            "lang": "both",
+            "where": "5",
+            "note": "「小安的手痠了」卻被安排去「拉推車」，同樣要用手臂，可改成「去長椅休息一下」或「幫忙撐袋口」"
+          }
+        ]
+      },
+      "model": "claude-opus-5-5",
+      "usd": 0.027952599999999998,
+      "status": "ok",
+      "reviewedAt": "2026-12-16T09:10:35.938Z"
+    },
+    "gratitude-family-heart-cards-valentines-day": {
+      "hash": "e1df903767f441c6",
+      "checks": [
+        {
+          "kind": "length",
+          "severity": "low",
+          "lang": "zh",
+          "where": "story",
+          "note": "中文 570 字，4-6 歲 3 分鐘範圍是 400–550（太長）"
+        },
+        {
+          "kind": "length",
+          "severity": "low",
+          "lang": "en",
+          "where": "story",
+          "note": "英文 357 words，4-6 歲 3 分鐘範圍是 250–350（太長）"
+        }
+      ],
+      "llm": {
+        "verdict": "ok",
+        "issues": [
+          {
+            "kind": "preachy",
+            "severity": "low",
+            "lang": "both",
+            "where": "7",
+            "note": "「送卡片，比收禮物還開心！」像旁白直接講道理，可改成{name}的動作或表情，例如笑得合不攏嘴"
+          },
+          {
+            "kind": "age_fit",
+            "severity": "low",
+            "lang": "zh",
+            "where": "5",
+            "note": "「趁大家不注意，{name}把卡片偷偷塞到每個盤子下面」約20字偏長，可拆成兩句"
+          }
+        ]
+      },
+      "model": "claude-opus-5-5",
+      "usd": 0.0259846,
+      "status": "ok",
+      "reviewedAt": "2026-12-16T09:10:42.570Z"
+    },
+    "spring-first-butterfly-garden": {
+      "hash": "0031664f4b07978b",
+      "checks": [
+        {
+          "kind": "length",
+          "severity": "low",
+          "lang": "zh",
+          "where": "story",
+          "note": "中文 409 字，2-4 歲 3 分鐘範圍是 250–400（太長）"
+        }
+      ],
+      "model": "claude-opus-5-5",
+      "usd": 0.0689086,
+      "status": "ok",
+      "reviewedAt": "2026-12-16T09:32:04.027Z",
+      "llm": {
+        "verdict": "ok",
+        "issues": [
+          {
+            "kind": "quality",
+            "severity": "low",
+            "lang": "en",
+            "where": "guide",
+            "note": "英文第2題『When the caterpillar stretched, how long can {name} stretch?』時態混用，可改成『How long can you stretch like the caterpillar?』"
+          }
+        ]
+      }
+    },
+    "water-safety-bathtub-baby-brother": {
+      "hash": "09b98846a49315e1",
+      "checks": [
+        {
+          "kind": "length",
+          "severity": "low",
+          "lang": "zh",
+          "where": "story",
+          "note": "中文 617 字，4-6 歲 3 分鐘範圍是 400–550（太長）"
+        },
+        {
+          "kind": "length",
+          "severity": "low",
+          "lang": "en",
+          "where": "story",
+          "note": "英文 373 words，4-6 歲 3 分鐘範圍是 250–350（太長）"
+        }
+      ],
+      "llm": {
+        "verdict": "ok",
+        "issues": [
+          {
+            "kind": "quality",
+            "severity": "low",
+            "lang": "en",
+            "where": "5",
+            "note": "英文「reached to jump toward it」語意不順，可改成「{name} leaned in to grab it」"
+          }
+        ]
+      },
+      "model": "claude-opus-5-5",
+      "usd": 0.032012599999999995,
+      "status": "ok",
+      "reviewedAt": "2026-12-16T09:24:34.210Z"
+    },
+    "forgiveness-friend-stepped-on-paper-lantern": {
+      "hash": "448dbb9ae4cb2ab4",
+      "checks": [],
+      "llm": {
+        "verdict": "ok",
+        "issues": []
+      },
+      "model": "claude-opus-5-5",
+      "usd": 0.0259246,
+      "status": "ok",
+      "reviewedAt": "2026-12-16T09:11:23.079Z"
+    },
+    "bullying-left-out-of-tag-game": {
+      "hash": "5775671d0de1d6cb",
+      "checks": [],
+      "llm": {
+        "verdict": "ok",
+        "issues": [
+          {
+            "kind": "taiwan_usage",
+            "severity": "low",
+            "lang": "zh",
+            "where": "5",
+            "note": "「你是在幫朋友找幫忙」語感稍彆扭，可改成「你是在幫朋友找人幫忙」"
+          }
+        ]
+      },
+      "model": "claude-opus-5-5",
+      "usd": 0.0223246,
+      "status": "ok",
+      "reviewedAt": "2026-12-16T09:11:28.366Z"
+    },
+    "respecting-differences-cousin-from-abroad-visit": {
+      "hash": "74c504f6f25e1d93",
+      "checks": [],
+      "llm": {
+        "verdict": "ok",
+        "issues": []
+      },
+      "model": "claude-opus-5-5",
+      "usd": 0.024052599999999997,
+      "status": "ok",
+      "reviewedAt": "2026-12-16T09:27:58.358Z"
+    },
+    "tidying-toys-block-bin-color-sort-game": {
+      "hash": "86b14e06d58b9936",
+      "checks": [
+        {
+          "kind": "length",
+          "severity": "low",
+          "lang": "zh",
+          "where": "story",
+          "note": "中文 424 字，2-4 歲 3 分鐘範圍是 250–400（太長）"
+        },
+        {
+          "kind": "length",
+          "severity": "low",
+          "lang": "en",
+          "where": "story",
+          "note": "英文 258 words，2-4 歲 3 分鐘範圍是 150–250（太長）"
+        }
+      ],
+      "llm": {
+        "verdict": "ok",
+        "issues": [
+          {
+            "kind": "preachy",
+            "severity": "low",
+            "lang": "both",
+            "where": "6",
+            "note": "爸爸說「積木住在家裡，不會被踩壞，也不會弄丟。明天想玩，一下就找到了。」像在講道理，可縮短成一句，或改由{name}發現"
+          },
+          {
+            "kind": "repetition",
+            "severity": "low",
+            "lang": "both",
+            "where": "2",
+            "note": "顏色標籤盒和收玩具歌，都和 treasure-sorting、toy-bedtime 相近，可加一個獨特的小趣味讓故事更有區別"
+          }
+        ]
+      },
+      "model": "claude-opus-5-5",
+      "usd": 0.0307126,
+      "status": "ok",
+      "reviewedAt": "2026-12-16T09:11:49.747Z"
+    },
+    "brushing-teeth-new-electric-toothbrush-buzz": {
+      "hash": "8d94bae3f35f4b3d",
+      "checks": [],
+      "llm": {
+        "verdict": "ok",
+        "issues": [
+          {
+            "kind": "repetition",
+            "severity": "low",
+            "lang": "both",
+            "where": "2",
+            "note": "第 2 段「幫小恐龍刷牙」與 brushing-teeth-dino-flossing 先幫恐龍刷牙的情節相近，可改成其他玩偶或刪減以免重複"
+          }
+        ]
+      },
+      "model": "claude-opus-5-5",
+      "usd": 0.0230806,
+      "status": "ok",
+      "reviewedAt": "2026-12-16T09:11:56.178Z"
+    },
+    "perseverance-riverside-bike-ride-uphill": {
+      "hash": "a2abb5fcd243a1f5",
+      "checks": [
+        {
+          "kind": "length",
+          "severity": "low",
+          "lang": "en",
+          "where": "story",
+          "note": "英文 433 words，6-8 歲 3 分鐘範圍是 300–420（太長）"
+        }
+      ],
+      "llm": {
+        "verdict": "ok",
+        "issues": [
+          {
+            "kind": "quality",
+            "severity": "low",
+            "lang": "zh",
+            "where": "guide",
+            "note": "Tip『把完成的小目標畫成一格格的路燈貼紙』語意不清，建議改成『每完成一個小目標，就在紙上畫一根路燈或貼一張貼紙』"
+          }
+        ]
+      },
+      "model": "claude-opus-5-5",
+      "usd": 0.029936599999999997,
+      "status": "ok",
+      "reviewedAt": "2026-12-16T09:12:03.696Z"
+    },
+    "empathy-cold-wave-neighbor-grandma-soup": {
+      "hash": "1c3ca42731effcdc",
+      "checks": [
+        {
+          "kind": "length",
+          "severity": "low",
+          "lang": "zh",
+          "where": "story",
+          "note": "中文 555 字，4-6 歲 3 分鐘範圍是 400–550（太長）"
+        },
+        {
+          "kind": "length",
+          "severity": "low",
+          "lang": "en",
+          "where": "story",
+          "note": "英文 361 words，4-6 歲 3 分鐘範圍是 250–350（太長）"
+        }
+      ],
+      "llm": {
+        "verdict": "ok",
+        "issues": [
+          {
+            "kind": "logic",
+            "severity": "low",
+            "lang": "both",
+            "where": "5",
+            "note": "「{name}看見她的被子薄薄的」但大家只在門口，沒寫進屋，可加一句「林奶奶請他們進屋坐」"
+          }
+        ]
+      },
+      "model": "claude-opus-5-5",
+      "usd": 0.0266886,
+      "status": "ok",
+      "reviewedAt": "2026-12-16T09:12:09.717Z"
+    },
+    "getting-lost-new-year-high-speed-rail": {
+      "hash": "b330414a0c924032",
+      "checks": [],
+      "llm": {
+        "verdict": "ok",
+        "issues": [
+          {
+            "kind": "repetition",
+            "severity": "low",
+            "lang": "both",
+            "where": "5",
+            "note": "與捷運月台篇同為月台走失、找制服站務員打電話，情節相近；可加入高鐵站特有細節（如服務台）做出區別"
+          },
+          {
+            "kind": "quality",
+            "severity": "low",
+            "lang": "en",
+            "where": "4",
+            "note": "「touched the card in the pocket」略生硬，可改為「in {his} pocket」"
+          }
+        ]
+      },
+      "model": "claude-opus-5-5",
+      "usd": 0.0291606,
+      "status": "ok",
+      "reviewedAt": "2026-12-16T09:12:18.682Z"
+    },
+    "bedtime-routine-winter-slippers-by-the-bed": {
+      "hash": "b1eb7e5f181c0f93",
+      "checks": [
+        {
+          "kind": "length",
+          "severity": "low",
+          "lang": "zh",
+          "where": "story",
+          "note": "中文 407 字，2-4 歲 3 分鐘範圍是 250–400（太長）"
+        },
+        {
+          "kind": "length",
+          "severity": "low",
+          "lang": "en",
+          "where": "story",
+          "note": "英文 273 words，2-4 歲 3 分鐘範圍是 150–250（太長）"
+        }
+      ],
+      "llm": {
+        "verdict": "ok",
+        "issues": [
+          {
+            "kind": "logic",
+            "severity": "low",
+            "lang": "zh",
+            "where": "guide",
+            "note": "提示寫「放好拖鞋和外套」，故事裡是「軟毛衣」，建議改成「拖鞋和毛衣」以保持一致"
+          }
+        ]
+      },
+      "model": "claude-opus-5-5",
+      "usd": 0.031244599999999997,
+      "status": "ok",
+      "reviewedAt": "2026-12-16T09:24:50.092Z"
+    },
+    "winter-harbor-mullet-roe-drying": {
+      "hash": "36fb2ccad3e660d2",
+      "checks": [],
+      "model": "claude-opus-5-5",
+      "usd": 0.07388460000000001,
+      "status": "ok",
+      "reviewedAt": "2026-12-16T09:32:12.796Z",
+      "llm": {
+        "verdict": "ok",
+        "issues": [
+          {
+            "kind": "repetition",
+            "severity": "low",
+            "lang": "both",
+            "where": "4",
+            "note": "「幫忙翻曬、最後品嚐」的結構和 autumn-hsinchu-persimmon-wind 的柿餅翻盤很像，可考慮強化烏魚子的獨特情節"
+          },
+          {
+            "kind": "logic",
+            "severity": "low",
+            "lang": "both",
+            "where": "1",
+            "note": "第1段寫烏魚子排在「長長的木板上」，第4段變成翻「木盤」，可統一說明是放在木盤裡、擺在木架上"
+          }
+        ]
+      }
+    },
+    "perseverance-diabolo-first-trick": {
+      "hash": "fe9619557c5516ac",
+      "checks": [],
+      "llm": {
+        "verdict": "ok",
+        "issues": [
+          {
+            "kind": "repetition",
+            "severity": "low",
+            "lang": "both",
+            "where": "7",
+            "note": "結構與跳繩故事相近（班上挑戰、同學都會、想放棄、小步驟數數、表演日數到十），可考慮加入扯鈴特有的細節做區隔"
+          }
+        ]
+      },
+      "model": "claude-opus-5-5",
+      "usd": 0.0281526,
+      "status": "ok",
+      "reviewedAt": "2026-12-16T09:25:05.691Z"
+    },
+    "winter-plum-blossom-fingerprint-painting": {
+      "hash": "c289ca35e3ecff75",
+      "checks": [],
+      "model": "claude-opus-5-5",
+      "usd": 0.0673606,
+      "status": "ok",
+      "reviewedAt": "2026-12-16T09:32:18.391Z",
+      "llm": {
+        "verdict": "ok",
+        "issues": [
+          {
+            "kind": "logic",
+            "severity": "low",
+            "lang": "both",
+            "where": "1",
+            "note": "第1段只拿出毛筆、白紙和粉紅顏料，第2段卻用「黑黑的墨」，第6段又點「小黃點」，可在第1段補上墨和黃色顏料"
+          }
+        ]
+      }
+    },
+    "potty-relatives-house-folding-seat": {
+      "hash": "c4a129ff149ca1a5",
+      "checks": [
+        {
+          "kind": "length",
+          "severity": "low",
+          "lang": "zh",
+          "where": "story",
+          "note": "中文 421 字，2-4 歲 3 分鐘範圍是 250–400（太長）"
+        },
+        {
+          "kind": "length",
+          "severity": "low",
+          "lang": "en",
+          "where": "story",
+          "note": "英文 268 words，2-4 歲 3 分鐘範圍是 150–250（太長）"
+        }
+      ],
+      "llm": {
+        "verdict": "ok",
+        "issues": [
+          {
+            "kind": "safety",
+            "severity": "low",
+            "lang": "both",
+            "where": "0",
+            "note": "「{name}吃一顆糖」：硬糖對 2–4 歲有噎到風險，建議改成吃一瓣橘子"
+          }
+        ]
+      },
+      "model": "claude-opus-5-5",
+      "usd": 0.0232926,
+      "status": "ok",
+      "reviewedAt": "2026-12-16T09:25:34.665Z"
+    },
+    "online-safety-new-year-chain-message-luck": {
+      "hash": "7bf929e6e9d5454a",
+      "checks": [
+        {
+          "kind": "length",
+          "severity": "low",
+          "lang": "zh",
+          "where": "story",
+          "note": "中文 818 字，8-10 歲 3 分鐘範圍是 600–800（太長）"
+        },
+        {
+          "kind": "length",
+          "severity": "low",
+          "lang": "en",
+          "where": "story",
+          "note": "英文 523 words，8-10 歲 3 分鐘範圍是 380–500（太長）"
+        }
+      ],
+      "llm": {
+        "verdict": "ok",
+        "issues": [
+          {
+            "kind": "preachy",
+            "severity": "low",
+            "lang": "both",
+            "where": "6",
+            "note": "林老師「提醒大家遇到奇怪、嚇人或要你保密的訊息，就先停下來」幾乎逐字重述重點訊息，可簡化成老師謝謝{name}即可"
+          },
+          {
+            "kind": "taiwan_usage",
+            "severity": "low",
+            "lang": "zh",
+            "where": "2",
+            "note": "「你一點麻煩都沒有」像翻譯腔，可改成「你沒有做錯，也不會被罵」"
+          },
+          {
+            "kind": "quality",
+            "severity": "low",
+            "lang": "zh",
+            "where": "title",
+            "note": "「不會帶來壞運的訊息」語意繞且不順，可改成「{name}和嚇人的連鎖訊息」"
+          }
+        ]
+      },
+      "model": "claude-opus-5-5",
+      "usd": 0.0361246,
+      "status": "ok",
+      "reviewedAt": "2026-12-16T09:25:45.262Z"
+    },
+    "honesty-wet-toothbrush-pretend": {
+      "hash": "3c167ac94f2feed1",
+      "checks": [],
+      "llm": {
+        "verdict": "ok",
+        "issues": [
+          {
+            "kind": "quality",
+            "severity": "low",
+            "lang": "en",
+            "where": "3",
+            "note": "英文「felt around with a tongue」不自然，建議改成「ran {his} tongue over {his} teeth」"
+          }
+        ]
+      },
+      "model": "claude-opus-5-5",
+      "usd": 0.0234166,
+      "status": "ok",
+      "reviewedAt": "2026-12-16T09:25:50.494Z"
+    },
+    "keeping-promises-last-pineapple-cake-for-grandpa": {
+      "hash": "24c4cf9fee853461",
+      "checks": [],
+      "llm": {
+        "verdict": "ok",
+        "issues": []
+      },
+      "model": "claude-opus-5-5",
+      "usd": 0.022176599999999998,
+      "status": "ok",
+      "reviewedAt": "2026-12-16T09:29:31.618Z"
+    },
+    "bedtime-routine-firecracker-nights-soft-sounds": {
+      "hash": "82e3adc68963d499",
+      "checks": [],
+      "llm": {
+        "verdict": "ok",
+        "issues": [
+          {
+            "kind": "repetition",
+            "severity": "low",
+            "lang": "both",
+            "where": "4",
+            "note": "「軟軟聲音遊戲」用輕柔聲音助眠，與 pajama-moon-bath 的「安靜遊戲」聽小聲音相近；鞭炮情境已有區隔，可再加強特色"
+          }
+        ]
+      },
+      "model": "claude-opus-5-5",
+      "usd": 0.027016599999999998,
+      "status": "ok",
+      "reviewedAt": "2026-12-16T09:29:56.962Z"
     }
   }
 }

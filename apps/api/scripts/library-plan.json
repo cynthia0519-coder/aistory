@@ -3872,12 +3872,12 @@
     "premise": "During winter vacation, {name} goes to an indoor ice rink for the first time, wearing a helmet, gloves and knee pads. {name} falls on the first lap and wants to take the skates off. The coach shows how to fall safely, bend the knees and get up from one knee. {name} falls three more times, gets up each time, and by the end glides from one side wall to the other without holding on."
   },
   {
-    "id": "bedtime-routine-winter-bed-warmup-parade",
+    "id": "bedtime-routine-winter-slippers-by-the-bed",
     "theme": "bedtime-routine",
     "ageBands": ["2-4"],
     "style": "cute",
     "setting": "home",
-    "premise": "On a cold night, {name} says the bed is too cold and does not want to get in. Dad starts a 'warm-up parade': each stuffed animal lies under the blanket for a few seconds while {name} counts, then {name} puts on warm socks and climbs in last. The blanket is cozy now, Dad tucks in the edges, and {name} falls asleep with the toys lined up like a little guard."
+    "premise": "On cold nights the floor feels icy, so {name} hides under the blanket and will not get up to brush teeth or go potty before sleep. Mom and {name} set up a 'warm corner' by the bed: fuzzy slippers lined up, a soft cardigan on the chair, a little lamp. Now {name} hops into the slippers, does each step in order, and races back to bed giggling."
   },
   {
     "id": "hot-things-hot-spring-family-rules",
@@ -3896,11 +3896,11 @@
     "premise": "A cold wave comes, and {name} notices the old grandma next door has not come out to sweep her doorway as usual. {name} tells Mom, and they knock on her door together with a thermos of warm soup. The grandma has a cold and is happy to see them. {name} brings her an extra blanket from home the next day, and when she is well again she waves from her doorway every morning."
   },
   {
-    "id": "winter-hehuan-mountain-snow-day",
+    "id": "winter-harbor-mullet-roe-drying",
     "ageBands": ["6-8"],
     "style": "adventure",
-    "setting": "snow",
-    "premise": "Snow is forecast on the high mountain, so the family leaves before sunrise in many layers and drives up slowly. At the top everything is white. {name} touches real snow for the first time, builds a small snowman with Dad, and learns to keep gloves dry and walk carefully on ice. Cold fingers warm up in the car with warm soy milk, and they drive down before dark."
+    "setting": "sea",
+    "premise": "In January, {name} visits Grandpa's old friend in a small fishing harbor. Rows of orange mullet roe dry in the winter sun on long boards. The fisherman explains that the mullet swim by only in the coldest weeks, so boats go out on freezing nights. {name} helps flip the trays carefully, hears stories of the sea, and tastes one thin slice with radish at dinner."
   },
   {
     "id": "sharing-turns-new-kick-scooter-park",
@@ -3927,19 +3927,19 @@
     "premise": "During winter vacation, {name} stays at Grandma's countryside house with one job: feed the chickens and change their water every morning. On the second cold morning {name} wants to stay in bed, then remembers the chickens are waiting and finds their water bowl almost empty. On the last day Grandma gives {name} a warm egg laid that morning, and {name} carries it home very carefully."
   },
   {
-    "id": "perseverance-paper-crane-for-sick-friend",
+    "id": "perseverance-diabolo-first-trick",
     "theme": "perseverance",
     "ageBands": ["6-8"],
     "style": "inspiring",
-    "setting": "home",
-    "premise": "{name}'s best friend has the flu and must stay home for a week. {name} wants to make a paper crane to send, but the folds keep going wrong and the paper tears. {name} takes a break, watches Mom fold slowly, and tries again with a new square. After many tries one crane finally stands up, a little crooked, and the friend's mom sends back a photo of the crane on the bedside table."
+    "setting": "school",
+    "premise": "For the class New Year show, everyone learns to spin a diabolo, the double-cup spinning top on a string. {name}'s diabolo keeps tipping over and falling. Classmates learn faster, and {name} wants to quit. The teacher shows how to pull with the right hand and keep the left hand still. {name} practices in short tries every day, and at the show the diabolo hums and spins for a full count of ten."
   },
   {
-    "id": "winter-plum-blossom-walk-grandpa",
+    "id": "winter-plum-blossom-fingerprint-painting",
     "ageBands": ["4-6"],
-    "style": "inspiring",
-    "setting": "mountain",
-    "premise": "In January, Grandpa takes {name} to a mountain where the plum trees bloom in the cold. The branches look bare and dark, but they are covered with tiny white flowers that smell sweet. Grandpa says plum flowers are brave because they bloom when it is coldest. {name} catches a falling petal, and they share a warm sweet potato on a bench, looking at a hillside that looks like it is covered in snow."
+    "style": "cute",
+    "setting": "home",
+    "premise": "In January, the plum tree in Grandpa's small courtyard blooms with tiny white and pink flowers in the cold air. {name} wants to keep them forever. Grandpa paints dark branches on paper with a brush, and {name} presses a fingertip in pink paint to make each flower, five dots at a time. A bee visits the real tree while they work. They hang the painting by the door for the New Year."
   },
   {
     "id": "crossing-road-parking-lot-reversing-car",
@@ -3966,12 +3966,12 @@
     "premise": "On the last day before winter break, the class is going to thank their teacher, and {name} is chosen to say the thank-you in front of everyone. {name}'s voice feels stuck at home practice. Dad says it is fine to look at a friend and speak slowly. On the day, {name} takes a breath, says the words a little shakily, and the teacher smiles so wide that {name} forgets to be nervous."
   },
   {
-    "id": "keeping-promises-lend-friend-book-winter-break",
+    "id": "keeping-promises-last-pineapple-cake-for-grandpa",
     "theme": "keeping-promises",
     "ageBands": ["6-8"],
     "style": "inspiring",
-    "setting": "school",
-    "premise": "Before winter break, {name} promises to lend a favorite comic book to a friend and bring it on the last day. That morning {name} is in a hurry and forgets it. {name} feels bad and asks Mom to help. They walk to the friend's building that afternoon and hand it over, and {name} learns to put promised things by the door the night before."
+    "setting": "home",
+    "premise": "Before Lunar New Year, a friend gives the family a box of pineapple cakes. {name} promises to save the last one for Grandpa, who arrives tomorrow and loves them. That night the cake sits on the table and smells so good, and a cousin says nobody would know. {name} puts it in a lunch box with a note: 'For Grandpa.' The next day Grandpa opens it, laughs, and shares it in two halves."
   },
   {
     "id": "lunar-new-year-spring-couplets-upside-down-fu",
@@ -4024,7 +4024,7 @@
     "ageBands": ["4-6"],
     "style": "inspiring",
     "setting": "park",
-    "premise": "On a Lunar New Year night, the family plays with sparklers in an open park. Dad first fills a bucket of water and explains: only a grown-up lights them, little kids hold one only with a grown-up's hand around theirs, arm stretched out, never pointing at anyone, and used sticks go in the water because they stay hot. {name} draws circles of light with Dad and drops each stick in the bucket."
+    "premise": "On the fourth night of Lunar New Year, the family watches sparklers in an open park. Dad fills a bucket of water first: sparklers are only for grown-ups, kids watch a few big steps away, and used sticks go in the water because they stay hot. Dad draws circles of light while {name} copies the shapes with a cool glow stick and counts each stick Dad drops in the bucket."
   },
   {
     "id": "anger-new-year-card-game-big-cousin",
@@ -4035,20 +4035,20 @@
     "premise": "At Grandma's house, {name}'s older cousin wins every round of a card game, and {name} gets so angry that {name} throws the cards. Everyone goes quiet. {name} walks to the balcony door, takes three slow breaths with Grandma, and comes back to pick up the cards. The cousin teaches a trick, and in the next game {name} loses again but laughs this time."
   },
   {
-    "id": "bedtime-routine-after-holiday-early-nights",
+    "id": "bedtime-routine-firecracker-nights-soft-sounds",
     "theme": "bedtime-routine",
     "ageBands": ["4-6"],
     "style": "bedtime",
     "setting": "home",
-    "premise": "After many late nights during Lunar New Year, {name} cannot fall asleep early and school starts again soon. Mom and {name} make a plan: each night, bedtime comes ten minutes earlier, with a warm bath, a story, and the lights low. The first night is hard, but by the end of the week {name} yawns at the right time and wakes up ready for the first day back."
+    "premise": "In the days after Lunar New Year, neighbors still set off firecrackers at night, and every pop makes {name} sit up in bed. Dad keeps the bedtime steps the same and adds a 'soft sounds' game: a quiet song, a fan humming, and counting the pops getting farther apart like the end of a rain. By the last pop, {name} is yawning, and the next nights get easier."
   },
   {
-    "id": "potty-new-year-road-trip-rest-stop",
+    "id": "potty-relatives-house-folding-seat",
     "theme": "potty",
     "ageBands": ["2-4"],
     "style": "cute",
-    "setting": "city",
-    "premise": "On the long drive home after Lunar New Year, the traffic is slow. {name} says it is too far to wait. Dad says the next rest stop is coming soon and they count the signs together. At the big rest stop, {name} uses the potty all by themself with Dad waiting outside the door, washes hands, and gets a little cheer from the whole family back in the car."
+    "setting": "home",
+    "premise": "During a New Year visit to Auntie's house, {name} needs to go potty, but Auntie's toilet is big and has no little seat. {name} feels scared it is too big. Mom smiles and takes out a folding potty seat and a small step stool from her bag. Mom stays right there in the bathroom, {name} climbs up, uses the potty, flushes and washes hands, and proudly tells Auntie, 'I did it!'"
   },
   {
     "id": "spring-mountain-cherry-blossom-petals",
@@ -4113,20 +4113,20 @@
     "premise": "On Valentine's Day, {name} learns it is a day to tell people you love them. {name} decides to make heart cards for everyone in the family, with a drawing of something each person does: Dad's pancakes, Mom's bedtime songs, Grandma's soup. {name} hides the cards under each person's plate at dinner. When everyone finds their card, the table is full of hugs."
   },
   {
-    "id": "online-safety-red-envelope-game-gift-code",
+    "id": "online-safety-new-year-chain-message-luck",
     "theme": "online-safety",
     "ageBands": ["8-10"],
     "style": "inspiring",
     "setting": "home",
-    "premise": "With red envelope money, {name} gets to play a game on the family tablet. A pop-up says: 'Free gift code! Enter a grown-up's phone number and password for 1,000 coins.' {name} is excited but remembers the rule: never type personal information, ask a grown-up first. Mom says it is a trick to steal information. They close and report it, and {name} warns a cousin."
+    "premise": "After Lunar New Year, {name} gets a message in the class group chat: 'Forward this to 10 friends in 10 minutes or you will have bad luck all year!' {name} feels worried and almost forwards it. Instead, {name} shows Dad. Dad explains chain messages are made to scare people and spread fast. {name} does not forward it, tells classmates it is not true, and the teacher reminds the class too."
   },
   {
-    "id": "honesty-cracked-thermos-lid",
+    "id": "honesty-wet-toothbrush-pretend",
     "theme": "honesty",
     "ageBands": ["4-6"],
     "style": "cute",
     "setting": "home",
-    "premise": "{name} plays with Dad's favorite thermos and drops it, and the lid cracks. {name} hides it behind the rice cooker and feels a heavy stone in the tummy all afternoon. At dinner, {name} tells Dad the truth. Dad says thank you for being honest, they glue the lid together, and {name} feels light again."
+    "premise": "{name} is sleepy and does not want to brush teeth, so {name} just wets the toothbrush under the tap and tells Mom, 'Done!' At bedtime, a tooth feels sticky and {name}'s tummy feels uneasy about the fib. {name} gets up and tells Mom the truth. Mom thanks {name} for being honest, and they brush together while counting, so the sticky feeling is gone."
   },
   {
     "id": "spring-first-butterfly-garden",
@@ -4141,7 +4141,7 @@
     "ageBands": ["4-6"],
     "style": "inspiring",
     "setting": "home",
-    "premise": "At bath time, {name} and baby brother are in the tub when the doorbell rings. Mom wraps the baby in a towel and takes both kids with her, because little children must never stay in the bath without a grown-up, even for a minute. Mom explains that a baby can slip under water quickly and quietly. {name} and Mom make a bath rule poster, and the next bath is full of bubbles."
+    "premise": "At bath time, {name} and baby brother Xiao-Hu are in the tub when the doorbell rings. Mom wraps the baby in a towel and takes both kids with her, because little children must never stay in the bath without a grown-up, even for a minute. Mom explains a baby can slip under water quickly and quietly. {name} and Mom make a bath rule poster, and the next bath is full of bubbles."
   },
   {
     "id": "forgiveness-friend-stepped-on-paper-lantern",
@@ -4165,7 +4165,7 @@
     "ageBands": ["6-8"],
     "style": "inspiring",
     "setting": "home",
-    "premise": "{name}'s cousin, who lives in another country, visits for a week and speaks mostly English. At first {name} finds it strange that the cousin eats with a fork and does not understand jokes. They teach each other words, and {name} learns that the cousin's school, snacks and games are different, not wrong. On the last day they make a picture dictionary together and promise to video call."
+    "premise": "In winter vacation after Lunar New Year, {name}'s cousin from another country visits for a week and speaks mostly English. At first {name} finds it strange that the cousin eats with a fork and does not get jokes. They teach each other words, and {name} learns the cousin's school, snacks and games are different, not wrong. On the last day they make a picture dictionary and promise to video call."
   },
   {
     "id": "tidying-toys-block-bin-color-sort-game",
