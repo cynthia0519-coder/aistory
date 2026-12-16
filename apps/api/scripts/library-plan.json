@@ -3855,5 +3855,340 @@
     "style": "cute",
     "setting": "home",
     "premise": "In winter {name} has a coat, a hat and two mittens. Every day they end up on the floor and the sofa, and one morning a mitten is missing when it is time to go out. Dad puts a low hook by the door with a picture of each thing. {name} learns to hang the coat, put the hat on top, and clip the mittens together. The next morning everything is ready, and {name} is out the door first."
+  },
+  {
+    "id": "newyear-family-calendar-birthday-stickers",
+    "ageBands": ["2-4"],
+    "style": "cute",
+    "setting": "home",
+    "premise": "On New Year's Day, Mom hangs a big new calendar in the kitchen. {name} gets stickers: a cake for every birthday, a sun for the family trip, a dumpling for Lunar New Year. Mom points to each square and {name} presses the stickers on carefully, one by one. Then the whole family looks at the colorful year ahead, and {name} counts the cakes again before breakfast."
+  },
+  {
+    "id": "losing-failing-ice-rink-first-fall",
+    "theme": "losing-failing",
+    "ageBands": ["6-8"],
+    "style": "inspiring",
+    "setting": "city",
+    "premise": "During winter vacation, {name} goes to an indoor ice rink for the first time, wearing a helmet, gloves and knee pads. {name} falls on the first lap and wants to take the skates off. The coach shows how to fall safely, bend the knees and get up from one knee. {name} falls three more times, gets up each time, and by the end glides from one side wall to the other without holding on."
+  },
+  {
+    "id": "bedtime-routine-winter-bed-warmup-parade",
+    "theme": "bedtime-routine",
+    "ageBands": ["2-4"],
+    "style": "cute",
+    "setting": "home",
+    "premise": "On a cold night, {name} says the bed is too cold and does not want to get in. Dad starts a 'warm-up parade': each stuffed animal lies under the blanket for a few seconds while {name} counts, then {name} puts on warm socks and climbs in last. The blanket is cozy now, Dad tucks in the edges, and {name} falls asleep with the toys lined up like a little guard."
+  },
+  {
+    "id": "hot-things-hot-spring-family-rules",
+    "theme": "hot-things",
+    "ageBands": ["4-6"],
+    "style": "adventure",
+    "setting": "mountain",
+    "premise": "On a cold weekend the family visits a hot spring. {name} wants to jump into the steaming pool, but Mom first feels the water and picks the warm, not hot, pool. They wash first, {name} sits on the shallow step right beside Mom, and after a short soak they get out to cool down and drink water. {name} learns hot water is enjoyed slowly, always with a grown-up."
+  },
+  {
+    "id": "empathy-cold-wave-neighbor-grandma-soup",
+    "theme": "empathy",
+    "ageBands": ["4-6"],
+    "style": "inspiring",
+    "setting": "city",
+    "premise": "A cold wave comes, and {name} notices the old grandma next door has not come out to sweep her doorway as usual. {name} tells Mom, and they knock on her door together with a thermos of warm soup. The grandma has a cold and is happy to see them. {name} brings her an extra blanket from home the next day, and when she is well again she waves from her doorway every morning."
+  },
+  {
+    "id": "winter-hehuan-mountain-snow-day",
+    "ageBands": ["6-8"],
+    "style": "adventure",
+    "setting": "snow",
+    "premise": "Snow is forecast on the high mountain, so the family leaves before sunrise in many layers and drives up slowly. At the top everything is white. {name} touches real snow for the first time, builds a small snowman with Dad, and learns to keep gloves dry and walk carefully on ice. Cold fingers warm up in the car with warm soy milk, and they drive down before dark."
+  },
+  {
+    "id": "sharing-turns-new-kick-scooter-park",
+    "theme": "sharing-turns",
+    "ageBands": ["4-6"],
+    "style": "cute",
+    "setting": "park",
+    "premise": "{name} brings a shiny new kick scooter to the park. Another child watches it again and again and asks for a turn, and {name} holds the handle tightly. Dad suggests a lap rule: one lap each around the flower bed. {name} gives the scooter, waits, cheers for the other child, then rides again, and the two end up taking turns until the street lights come on."
+  },
+  {
+    "id": "trying-food-ginger-tea-cold-day",
+    "theme": "trying-food",
+    "ageBands": ["4-6"],
+    "style": "cute",
+    "setting": "home",
+    "premise": "On a cold, rainy day, Grandma makes brown sugar ginger tea and says it warms the body. {name} smells it and says it is too spicy. Grandma lets {name} help drop in the brown sugar and blow on the cup. {name} tries a tiny sip, feels warmth spread down to the toes, and asks for half a cup more."
+  },
+  {
+    "id": "responsibility-grandmas-chickens-winter-visit",
+    "theme": "responsibility",
+    "ageBands": ["6-8"],
+    "style": "inspiring",
+    "setting": "home",
+    "premise": "During winter vacation, {name} stays at Grandma's countryside house with one job: feed the chickens and change their water every morning. On the second cold morning {name} wants to stay in bed, then remembers the chickens are waiting and finds their water bowl almost empty. On the last day Grandma gives {name} a warm egg laid that morning, and {name} carries it home very carefully."
+  },
+  {
+    "id": "perseverance-paper-crane-for-sick-friend",
+    "theme": "perseverance",
+    "ageBands": ["6-8"],
+    "style": "inspiring",
+    "setting": "home",
+    "premise": "{name}'s best friend has the flu and must stay home for a week. {name} wants to make a paper crane to send, but the folds keep going wrong and the paper tears. {name} takes a break, watches Mom fold slowly, and tries again with a new square. After many tries one crane finally stands up, a little crooked, and the friend's mom sends back a photo of the crane on the bedside table."
+  },
+  {
+    "id": "winter-plum-blossom-walk-grandpa",
+    "ageBands": ["4-6"],
+    "style": "inspiring",
+    "setting": "mountain",
+    "premise": "In January, Grandpa takes {name} to a mountain where the plum trees bloom in the cold. The branches look bare and dark, but they are covered with tiny white flowers that smell sweet. Grandpa says plum flowers are brave because they bloom when it is coldest. {name} catches a falling petal, and they share a warm sweet potato on a bench, looking at a hillside that looks like it is covered in snow."
+  },
+  {
+    "id": "crossing-road-parking-lot-reversing-car",
+    "theme": "crossing-road",
+    "ageBands": ["4-6"],
+    "style": "inspiring",
+    "setting": "city",
+    "premise": "In a busy parking lot before Lunar New Year, {name} wants to run ahead. Dad holds {name}'s hand and points to a car with white lights on at the back: it is backing up, and the driver may not see small children. They stop, wait, and walk along the side, never behind parked cars. {name} becomes the 'white light spotter' and helps find a safe path to the door."
+  },
+  {
+    "id": "fear-of-dark-winter-power-cut-flashlight",
+    "theme": "fear-of-dark",
+    "ageBands": ["4-6"],
+    "style": "bedtime",
+    "setting": "home",
+    "premise": "On a windy winter night, the power goes out and the whole home is dark. {name} is scared and calls for Mom. Mom comes with a flashlight, they find the family's emergency flashlights, and nobody lights candles. They make shadow animals on the ceiling and listen to the wind until {name} is calm. When the lights come back on, {name} says the dark was not so bad with a flashlight and a hand to hold."
+  },
+  {
+    "id": "courage-semester-end-class-thank-you-speech",
+    "theme": "courage",
+    "ageBands": ["6-8"],
+    "style": "inspiring",
+    "setting": "school",
+    "premise": "On the last day before winter break, the class is going to thank their teacher, and {name} is chosen to say the thank-you in front of everyone. {name}'s voice feels stuck at home practice. Dad says it is fine to look at a friend and speak slowly. On the day, {name} takes a breath, says the words a little shakily, and the teacher smiles so wide that {name} forgets to be nervous."
+  },
+  {
+    "id": "keeping-promises-lend-friend-book-winter-break",
+    "theme": "keeping-promises",
+    "ageBands": ["6-8"],
+    "style": "inspiring",
+    "setting": "school",
+    "premise": "Before winter break, {name} promises to lend a favorite comic book to a friend and bring it on the last day. That morning {name} is in a hurry and forgets it. {name} feels bad and asks Mom to help. They walk to the friend's building that afternoon and hand it over, and {name} learns to put promised things by the door the night before."
+  },
+  {
+    "id": "lunar-new-year-spring-couplets-upside-down-fu",
+    "ageBands": ["6-8"],
+    "style": "inspiring",
+    "setting": "home",
+    "premise": "Before Lunar New Year, Grandpa writes spring couplets with a big brush on red paper. {name} practices one big word, 'fu', meaning good luck. The first try is wobbly, but Grandpa says good luck is not about perfect strokes. They stick it on the door upside down, because 'fu turned around' sounds like 'good luck has arrived', and {name} tells every visitor the secret."
+  },
+  {
+    "id": "manners-new-year-market-tasting-samples",
+    "theme": "manners",
+    "ageBands": ["4-6"],
+    "style": "cute",
+    "setting": "city",
+    "premise": "Mom takes {name} to a crowded New Year goods street full of candy, dried fruit and sausages. Shop owners offer small tastes, and {name} wants to grab a handful. Mom shows how to take one piece, say thank you, and step aside so others can taste. {name} tries it at every stall, and one owner smiles and says {name} is the most polite customer of the day."
+  },
+  {
+    "id": "lunar-new-year-steamed-fa-gao-smile",
+    "ageBands": ["4-6"],
+    "style": "cute",
+    "setting": "home",
+    "premise": "Before Lunar New Year, Grandma steams fa gao, a sweet cake that should split open on top like a smile for good luck. {name} helps stir the batter and pour it into paper cups. When the lid comes off, most cakes are smiling, but one stays flat. {name} feels sad for it, and Grandma says every cake tastes sweet, smile or not. {name} picks the flat one to eat first, and it is delicious."
+  },
+  {
+    "id": "lunar-new-year-first-day-no-sweeping",
+    "ageBands": ["2-4"],
+    "style": "cute",
+    "setting": "home",
+    "premise": "On the first morning of Lunar New Year, Grandma says a fun old custom: no sweeping today, so the good luck stays in the house. Then {name} spills a bowl of peanut candy on the floor and runs for the broom. Everyone laughs, and the whole family picks up the candy by hand, one piece each. {name} finds the last piece under the table and shouts that the luck is safe."
+  },
+  {
+    "id": "getting-lost-new-year-high-speed-rail",
+    "theme": "getting-lost",
+    "ageBands": ["4-6"],
+    "style": "adventure",
+    "setting": "city",
+    "premise": "On the second day of Lunar New Year, the family takes the high-speed train to Mom's hometown, and the station is crowded. Mom puts a card with her phone number in {name}'s pocket and says: if we get separated, stand still and ask a station worker in uniform. On the platform {name} loses sight of Mom, stays still, and tells a worker, who calls Mom. Mom comes quickly and hugs {name}."
+  },
+  {
+    "id": "handwashing-red-envelope-money-hands",
+    "theme": "handwashing",
+    "ageBands": ["4-6"],
+    "style": "cute",
+    "setting": "home",
+    "premise": "During Lunar New Year, {name} receives red envelopes and loves counting the coins and bills again and again. Then {name} reaches straight for the candy tray. Mom says money passes through many hands, so they look at the coins under a magnifying glass and see the dirt. {name} washes with soap while singing a new year song, then picks a candy with clean hands."
+  },
+  {
+    "id": "hot-things-new-year-sparkler-water-bucket",
+    "theme": "hot-things",
+    "ageBands": ["4-6"],
+    "style": "inspiring",
+    "setting": "park",
+    "premise": "On a Lunar New Year night, the family plays with sparklers in an open park. Dad first fills a bucket of water and explains: only a grown-up lights them, little kids hold one only with a grown-up's hand around theirs, arm stretched out, never pointing at anyone, and used sticks go in the water because they stay hot. {name} draws circles of light with Dad and drops each stick in the bucket."
+  },
+  {
+    "id": "anger-new-year-card-game-big-cousin",
+    "theme": "anger",
+    "ageBands": ["6-8"],
+    "style": "inspiring",
+    "setting": "home",
+    "premise": "At Grandma's house, {name}'s older cousin wins every round of a card game, and {name} gets so angry that {name} throws the cards. Everyone goes quiet. {name} walks to the balcony door, takes three slow breaths with Grandma, and comes back to pick up the cards. The cousin teaches a trick, and in the next game {name} loses again but laughs this time."
+  },
+  {
+    "id": "bedtime-routine-after-holiday-early-nights",
+    "theme": "bedtime-routine",
+    "ageBands": ["4-6"],
+    "style": "bedtime",
+    "setting": "home",
+    "premise": "After many late nights during Lunar New Year, {name} cannot fall asleep early and school starts again soon. Mom and {name} make a plan: each night, bedtime comes ten minutes earlier, with a warm bath, a story, and the lights low. The first night is hard, but by the end of the week {name} yawns at the right time and wakes up ready for the first day back."
+  },
+  {
+    "id": "potty-new-year-road-trip-rest-stop",
+    "theme": "potty",
+    "ageBands": ["2-4"],
+    "style": "cute",
+    "setting": "city",
+    "premise": "On the long drive home after Lunar New Year, the traffic is slow. {name} says it is too far to wait. Dad says the next rest stop is coming soon and they count the signs together. At the big rest stop, {name} uses the potty all by themself with Dad waiting outside the door, washes hands, and gets a little cheer from the whole family back in the car."
+  },
+  {
+    "id": "spring-mountain-cherry-blossom-petals",
+    "ageBands": ["2-4"],
+    "style": "cute",
+    "setting": "park",
+    "premise": "In February, the mountain cherry trees bloom bright pink. {name} and Mom walk under the branches and the petals fall like pink snow. {name} tries to catch them, lies on the picnic blanket to watch them float, and puts one petal in a pocket to show Dad. On the way home, {name} sleeps in the car with a pink petal still on the hat."
+  },
+  {
+    "id": "earthquake-elevator-press-all-buttons",
+    "theme": "earthquake",
+    "ageBands": ["6-8"],
+    "style": "inspiring",
+    "setting": "city",
+    "premise": "{name} and Mom are in an elevator when the building starts to shake. Mom stays calm, presses every floor button, and they protect their heads. When the doors open at the next floor, they get out and use the stairs. Mom explains: in an earthquake, leave the elevator at the first stop, never ride it while shaking, and if stuck, press the emergency button and wait for help."
+  },
+  {
+    "id": "caring-for-nature-new-year-leftovers-no-waste",
+    "theme": "caring-for-nature",
+    "ageBands": ["4-6"],
+    "style": "inspiring",
+    "setting": "home",
+    "premise": "After Lunar New Year, the fridge is full of leftover dishes, and {name} wants to throw them away and eat noodles. Dad says food took many people's work and the earth's water to grow. Together they turn leftovers into fried rice and soup, and {name} gets to give each new dish a funny name. The plates are empty by the end, and {name} draws a smiley face on the empty fridge shelf."
+  },
+  {
+    "id": "lantern-festival-riddle-lanterns",
+    "ageBands": ["6-8"],
+    "style": "adventure",
+    "setting": "city",
+    "premise": "On Lantern Festival night, the street is full of glowing lanterns, and some have riddles hanging from them. {name} and Dad try to guess, and {name} gets the first ones wrong. Then {name} solves a riddle about the moon all alone, and the stall gives a small prize. At home they eat sweet rice balls, and {name} makes a new riddle for the family to guess."
+  },
+  {
+    "id": "new-sibling-baby-napping-quiet-signals",
+    "theme": "new-sibling",
+    "ageBands": ["4-6"],
+    "style": "cute",
+    "setting": "home",
+    "premise": "{name}'s baby brother sleeps a lot, and {name} wants to play loudly. When the baby wakes and cries, {name} feels it is unfair. Mom and {name} invent secret quiet signals: a finger on the lips means nap time, a thumbs-up means play time. {name} becomes the nap guard, playing quiet games during naps, and gets the baby's first big smile when he wakes up."
+  },
+  {
+    "id": "courage-new-semester-new-classmate-hello",
+    "theme": "courage",
+    "ageBands": ["4-6"],
+    "style": "inspiring",
+    "setting": "school",
+    "premise": "When kindergarten starts again after winter break, there is a new child in {name}'s class who stands alone by the window. {name} wants to say hello but feels shy. {name} remembers what it feels like to be new, walks over, and shows a favorite toy. The new classmate smiles, and by lunchtime the two are building a tower together."
+  },
+  {
+    "id": "teamwork-park-cleanup-after-lantern-festival",
+    "theme": "teamwork",
+    "ageBands": ["6-8"],
+    "style": "inspiring",
+    "setting": "park",
+    "premise": "The morning after the Lantern Festival, the park is full of paper cups, sticks and broken lanterns. {name} and the neighbors' kids clean up with grown-ups, wearing gloves. At first everyone picks up in different places and gets tired. They split into teams for paper, plastic and big things, and the park is clean before lunch. The park keeper thanks them, and they rest on the grass."
+  },
+  {
+    "id": "gratitude-family-heart-cards-valentines-day",
+    "theme": "gratitude",
+    "ageBands": ["4-6"],
+    "style": "cute",
+    "setting": "home",
+    "premise": "On Valentine's Day, {name} learns it is a day to tell people you love them. {name} decides to make heart cards for everyone in the family, with a drawing of something each person does: Dad's pancakes, Mom's bedtime songs, Grandma's soup. {name} hides the cards under each person's plate at dinner. When everyone finds their card, the table is full of hugs."
+  },
+  {
+    "id": "online-safety-red-envelope-game-gift-code",
+    "theme": "online-safety",
+    "ageBands": ["8-10"],
+    "style": "inspiring",
+    "setting": "home",
+    "premise": "With red envelope money, {name} gets to play a game on the family tablet. A pop-up says: 'Free gift code! Enter a grown-up's phone number and password for 1,000 coins.' {name} is excited but remembers the rule: never type personal information, ask a grown-up first. Mom says it is a trick to steal information. They close and report it, and {name} warns a cousin."
+  },
+  {
+    "id": "honesty-cracked-thermos-lid",
+    "theme": "honesty",
+    "ageBands": ["4-6"],
+    "style": "cute",
+    "setting": "home",
+    "premise": "{name} plays with Dad's favorite thermos and drops it, and the lid cracks. {name} hides it behind the rice cooker and feels a heavy stone in the tummy all afternoon. At dinner, {name} tells Dad the truth. Dad says thank you for being honest, they glue the lid together, and {name} feels light again."
+  },
+  {
+    "id": "spring-first-butterfly-garden",
+    "ageBands": ["2-4"],
+    "style": "cute",
+    "setting": "park",
+    "premise": "At the end of winter, {name} finds a little green caterpillar on a lemon tree leaf in the community garden. Every few days, {name} and Grandma visit to watch it eat and grow, without touching. One day there is only a small case hanging on a branch. A week later, a butterfly opens its wings right there, and {name} waves goodbye as it flies over the flowers."
+  },
+  {
+    "id": "water-safety-bathtub-baby-brother",
+    "theme": "water-safety",
+    "ageBands": ["4-6"],
+    "style": "inspiring",
+    "setting": "home",
+    "premise": "At bath time, {name} and baby brother are in the tub when the doorbell rings. Mom wraps the baby in a towel and takes both kids with her, because little children must never stay in the bath without a grown-up, even for a minute. Mom explains that a baby can slip under water quickly and quietly. {name} and Mom make a bath rule poster, and the next bath is full of bubbles."
+  },
+  {
+    "id": "forgiveness-friend-stepped-on-paper-lantern",
+    "theme": "forgiveness",
+    "ageBands": ["4-6"],
+    "style": "inspiring",
+    "setting": "home",
+    "premise": "{name} made a paper lantern for the Lantern Festival, and a friend running past steps on it by accident. The lantern is squashed, and {name} cries and says 'go away'. The friend says sorry and looks very sad. After calming down, {name} forgives the friend, and the two fix the lantern with tape and stickers, making it even funnier than before."
+  },
+  {
+    "id": "bullying-left-out-of-tag-game",
+    "theme": "bullying",
+    "ageBands": ["6-8"],
+    "style": "inspiring",
+    "setting": "school",
+    "premise": "In the new semester, a group of kids tells one classmate 'you can't play tag with us' every recess. {name} sees the classmate sitting alone again and feels uneasy. {name} invites the classmate to play, and when the group says no, {name} tells the teacher. The class makes a new rule: anyone who wants to play can join, and the next game is bigger and louder than ever."
+  },
+  {
+    "id": "respecting-differences-cousin-from-abroad-visit",
+    "theme": "respecting-differences",
+    "ageBands": ["6-8"],
+    "style": "inspiring",
+    "setting": "home",
+    "premise": "{name}'s cousin, who lives in another country, visits for a week and speaks mostly English. At first {name} finds it strange that the cousin eats with a fork and does not understand jokes. They teach each other words, and {name} learns that the cousin's school, snacks and games are different, not wrong. On the last day they make a picture dictionary together and promise to video call."
+  },
+  {
+    "id": "tidying-toys-block-bin-color-sort-game",
+    "theme": "tidying-toys",
+    "ageBands": ["2-4"],
+    "style": "cute",
+    "setting": "home",
+    "premise": "{name}'s blocks are all over the floor, and {name} does not want to clean up. Dad makes three bins with colored tape and turns tidying into a game: red blocks go to the red bin, blue to blue, and yellow to yellow, before a song ends. {name} races the song, and the floor is clear before the last line. Now {name} asks to play the 'color sort game' every evening."
+  },
+  {
+    "id": "brushing-teeth-new-electric-toothbrush-buzz",
+    "theme": "brushing-teeth",
+    "ageBands": ["2-4"],
+    "style": "cute",
+    "setting": "home",
+    "premise": "{name} gets a new electric toothbrush, but the buzzing sound feels strange and ticklish. Mom lets {name} first hold it, then brush a toy dinosaur's teeth. {name} tries it on one tooth, then the top, then the bottom, while counting with the little light. When it stops, {name} smiles in the mirror and says the teeth feel very shiny."
+  },
+  {
+    "id": "perseverance-riverside-bike-ride-uphill",
+    "theme": "perseverance",
+    "ageBands": ["6-8"],
+    "style": "inspiring",
+    "setting": "park",
+    "premise": "On a long weekend, the family rides bikes along the riverside path. At the end there is a short slope up to the bridge, and {name} has to stop halfway, tired and frustrated. Dad says to use a lower gear and pedal slowly. {name} tries three times, wheels wobbling, and on the fourth try reaches the top and sees the whole river shining below."
   }
 ]
